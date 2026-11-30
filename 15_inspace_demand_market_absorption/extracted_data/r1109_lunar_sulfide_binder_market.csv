@@ -1,0 +1,87 @@
+source_id,item,value,unit,location_in_source,notes
+katzer_kobaka_2024_lunar_sulfur_concrete_mix,SC_LHS30 sulfur binder fraction,0.3,kg/kg,printed p. 203 Table 2 SC_LHS30 column,Elemental sulfur binder; balance lunar-highlands simulant.
+katzer_kobaka_2024_lunar_sulfur_concrete_mix,SC_LHS30 specimen apparent density,2430,kg/m3,printed p. 204 Table 3 SC_LHS30 column,From 2.43 g/cm3.
+katzer_kobaka_2024_lunar_sulfur_concrete_mix,SC_LHS30 specimen compressive strength,44.1,MPa,printed p. 204 Table 3 SC_LHS30 column,Highest of the reported tested mixes.
+patino_etal_2023_seismic_lunar_sulfur_concrete_habitat,Notional habitat concrete wall thickness,0.35,m,accepted manuscript pp. 4–5 Eq. (1) and Figure 2,Concept uses in-situ material.
+patino_etal_2023_seismic_lunar_sulfur_concrete_habitat,Notional habitat assumed sulfur concrete density,2330,kg/m3,accepted manuscript p. 6 Table 1,Design assumption; not a measured habitat.
+lunar_sulfide_valuation_and_market_keys_code_2026,C-class pyrrhotite content,0.035,kg/kg,AsteroidCatalog detailed phase table row C,Composition scenario.
+lunar_sulfide_valuation_and_market_keys_code_2026,Modeled sulfur in pyrrhotite,0.396,kg/kg,Spacevalue lunar Stage 2 yields_json,Theoretical elemental yield before recovery.
+,Lunar pyrrhotite phase value from yield pricing,14797.3045,USD/kg of raw phase,"Pinned _phase_value replay, lunar fixture",No flown refinery; phase sale key remains structural.
+lunar_sulfide_valuation_and_market_keys_code_2026,C-class pentlandite content,0.015,kg/kg,AsteroidCatalog detailed phase table row C,Composition scenario.
+lunar_sulfide_valuation_and_market_keys_code_2026,Modeled sulfur in pentlandite,0.332,kg/kg,Spacevalue lunar Stage 2 yields_json,Theoretical elemental yield before recovery.
+,Lunar pentlandite phase value from yield pricing,20004.6131,USD/kg of raw phase,"Pinned _phase_value replay, lunar fixture",No flown refinery; phase sale key remains structural.
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, sulfur ceiling",2500.0,kg/yr,Stage 2 1.22.1 lunar_surface fixture; annual_market_kg,in-space chemical
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, sulfur row price",4616.705533239765,USD/kg,Stage 2 1.22.1 lunar_surface fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, pyrrhotite ceiling",12500.0,kg/yr,Stage 2 1.22.1 lunar_surface fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, pyrrhotite row price",14243.732486858999,USD/kg,Stage 2 1.22.1 lunar_surface fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, pentlandite ceiling",12500.0,kg/yr,Stage 2 1.22.1 lunar_surface fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, pentlandite row price",14243.732486858999,USD/kg,Stage 2 1.22.1 lunar_surface fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, sulfur ceiling",5000.0,kg/yr,Stage 2 1.22.1 cislunar fixture; annual_market_kg,in-space chemical
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, sulfur row price",517.6700342346197,USD/kg,Stage 2 1.22.1 cislunar fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, pyrrhotite ceiling",25000.0,kg/yr,Stage 2 1.22.1 cislunar fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, pyrrhotite row price",1946.625989843565,USD/kg,Stage 2 1.22.1 cislunar fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, pentlandite ceiling",25000.0,kg/yr,Stage 2 1.22.1 cislunar fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, pentlandite row price",1946.625989843565,USD/kg,Stage 2 1.22.1 cislunar fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, sulfur ceiling",1000.0,kg/yr,Stage 2 1.22.1 mars_surface fixture; annual_market_kg,in-space chemical
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, sulfur row price",9109.368400837062,USD/kg,Stage 2 1.22.1 mars_surface fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, pyrrhotite ceiling",5000.0,kg/yr,Stage 2 1.22.1 mars_surface fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, pyrrhotite row price",27721.72108965089,USD/kg,Stage 2 1.22.1 mars_surface fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, pentlandite ceiling",5000.0,kg/yr,Stage 2 1.22.1 mars_surface fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, pentlandite row price",27721.72108965089,USD/kg,Stage 2 1.22.1 mars_surface fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, sulfur ceiling",3000.0,kg/yr,Stage 2 1.22.1 mars_orbit fixture; annual_market_kg,in-space chemical
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, sulfur row price",709.4298646372685,USD/kg,Stage 2 1.22.1 mars_orbit fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, pyrrhotite ceiling",15000.0,kg/yr,Stage 2 1.22.1 mars_orbit fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, pyrrhotite row price",2521.9054810515117,USD/kg,Stage 2 1.22.1 mars_orbit fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, pentlandite ceiling",15000.0,kg/yr,Stage 2 1.22.1 mars_orbit fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, pentlandite row price",2521.9054810515117,USD/kg,Stage 2 1.22.1 mars_orbit fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, sulfur ceiling",2230.0,kg/yr,Stage 2 1.22.1 geo fixture; annual_market_kg,in-space chemical
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, sulfur row price",217.11718088729248,USD/kg,Stage 2 1.22.1 geo fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, pyrrhotite ceiling",11150.0,kg/yr,Stage 2 1.22.1 geo fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, pyrrhotite row price",198.76484230641177,USD/kg,Stage 2 1.22.1 geo fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, pentlandite ceiling",11150.0,kg/yr,Stage 2 1.22.1 geo fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, pentlandite row price",198.76484230641177,USD/kg,Stage 2 1.22.1 geo fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, sulfur ceiling",25000.0,kg/yr,Stage 2 1.22.1 leo fixture; annual_market_kg,in-space chemical
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, sulfur row price",49.51588713970645,USD/kg,Stage 2 1.22.1 leo fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, pyrrhotite ceiling",125000.0,kg/yr,Stage 2 1.22.1 leo fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, pyrrhotite row price",542.1635485588258,USD/kg,Stage 2 1.22.1 leo fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, pentlandite ceiling",125000.0,kg/yr,Stage 2 1.22.1 leo fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, pentlandite row price",542.1635485588258,USD/kg,Stage 2 1.22.1 leo fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, sulfur ceiling",4080.0,kg/yr,Stage 2 1.22.1 gto fixture; annual_market_kg,in-space chemical
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, sulfur row price",52.43764110007487,USD/kg,Stage 2 1.22.1 gto fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, pyrrhotite ceiling",20400.0,kg/yr,Stage 2 1.22.1 gto fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, pyrrhotite row price",34.08530251919416,USD/kg,Stage 2 1.22.1 gto fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, pentlandite ceiling",20400.0,kg/yr,Stage 2 1.22.1 gto fixture; annual_market_kg,in-space structural
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, pentlandite row price",34.08530251919416,USD/kg,Stage 2 1.22.1 gto fixture; price_usd_per_kg,used in space
+lunar_sulfide_valuation_and_market_keys_code_2026,"earth_surface, sulfur ceiling",83000000000.0,kg/yr,Stage 2 1.22.1 earth_surface fixture; annual_market_kg,sulfur
+lunar_sulfide_valuation_and_market_keys_code_2026,"earth_surface, sulfur row price",0.1,USD/kg,Stage 2 1.22.1 earth_surface fixture; price_usd_per_kg,Earth reference price.
+lunar_sulfide_valuation_and_market_keys_code_2026,"earth_surface, pyrrhotite ceiling",1000000000000000.0,kg/yr,Stage 2 1.22.1 earth_surface fixture; annual_market_kg,pyrrhotite
+lunar_sulfide_valuation_and_market_keys_code_2026,"earth_surface, pentlandite ceiling",1000000000000000.0,kg/yr,Stage 2 1.22.1 earth_surface fixture; annual_market_kg,pentlandite
+,Sulfur contained in modeled sulfides per tonne of C-class feed,18.84,kg,1000 kg x sum(phase fraction x yield),Upper bound before recovery.
+,Sulfur content of isolated C-class sulfide mix,0.3768,kg/kg,mass weighted modeled sulfur contents,35:15 pyrrhotite to pentlandite by mass.
+,Sulfur contained in mix at lunar structural mass cap,4710,kg,12500 kg x mixture grade,Whole structural allowance assigned to this illustrative feed.
+,Sulfide feed to supply lunar chemical allowance at unity sulfur recovery,6634.820,kg,2500 kg divided by mix grade,Assumes all chemical allowance used by binder and feed has this grade.
+,Sulfide feed to supply lunar chemical allowance at 50% sulfur recovery,13269.639,kg,2500 kg divided by half mix grade,Recovery sensitivity point.
+,Minimum sulfur recovery to fill chemical allowance from sulfide mix at structural allowance,0.530786,fraction,2500 kg divided by hypothetical contained sulfur mass,"Combined hypothetical supply and demand boundary, not a tested process."
+,Sulfur binder input per cubic metre of SC_LHS30,729.0,kg/m3,0.30 x 2430 kg/m3,Specimen mix extrapolation; no production losses.
+,Concrete volume at full annual chemical allowance going solely to sulfur binder,3.429355,m3/yr,2500 kg/yr divided by 729 kg/m3,No measured demand or throughput implied.
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, sulfur utility factor",0.1,fraction,Stage 2 1.22.1 lunar_surface fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, pyrrhotite utility factor",0.3,fraction,Stage 2 1.22.1 lunar_surface fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"lunar_surface, pentlandite utility factor",0.3,fraction,Stage 2 1.22.1 lunar_surface fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, sulfur utility factor",0.1,fraction,Stage 2 1.22.1 cislunar fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, pyrrhotite utility factor",0.3,fraction,Stage 2 1.22.1 cislunar fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"cislunar, pentlandite utility factor",0.3,fraction,Stage 2 1.22.1 cislunar fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, sulfur utility factor",0.05,fraction,Stage 2 1.22.1 mars_surface fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, pyrrhotite utility factor",0.15,fraction,Stage 2 1.22.1 mars_surface fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_surface, pentlandite utility factor",0.15,fraction,Stage 2 1.22.1 mars_surface fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, sulfur utility factor",0.1,fraction,Stage 2 1.22.1 mars_orbit fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, pyrrhotite utility factor",0.3,fraction,Stage 2 1.22.1 mars_orbit fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"mars_orbit, pentlandite utility factor",0.3,fraction,Stage 2 1.22.1 mars_orbit fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, sulfur utility factor",0.05,fraction,Stage 2 1.22.1 geo fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, pyrrhotite utility factor",0.05,fraction,Stage 2 1.22.1 geo fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"geo, pentlandite utility factor",0.05,fraction,Stage 2 1.22.1 geo fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, sulfur utility factor",0.1,fraction,Stage 2 1.22.1 leo fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, pyrrhotite utility factor",0.3,fraction,Stage 2 1.22.1 leo fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"leo, pentlandite utility factor",0.3,fraction,Stage 2 1.22.1 leo fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, sulfur utility factor",0.05,fraction,Stage 2 1.22.1 gto fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, pyrrhotite utility factor",0.05,fraction,Stage 2 1.22.1 gto fixture; in_space_utility,Fraction of its launch-cost-avoided basis.
+lunar_sulfide_valuation_and_market_keys_code_2026,"gto, pentlandite utility factor",0.05,fraction,Stage 2 1.22.1 gto fixture; in_space_utility,Fraction of its launch-cost-avoided basis.

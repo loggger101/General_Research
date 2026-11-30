@@ -1,0 +1,23 @@
+source_id,item,value,unit,location_in_source,notes
+usgs_mineral_commodity_summaries_2025,2024 US crushed stone average unit value as estimated in 2025 edition,17.5,USD/metric t,"printed p. 166 (PDF p. 170) Stone (Crushed), salient statistics price row",All crushed-stone types.
+usgs_mineral_commodity_summaries_2026,2025 US crushed stone average unit value,18.5,USD/metric t,"printed p. 176 (PDF p. 180) Stone (Crushed), salient statistics price row",All crushed-stone types; Spacevalue code comparator.
+usgs_mineral_commodity_summaries_2026,2025 US crushed stone production,1500000000.0,metric t/yr,"printed p. 176 (PDF p. 180) Stone (Crushed), Domestic Production and Use",Approximate.
+usgs_mineral_commodity_summaries_2026,2025 US limestone plus dolomite share of crushed stone,70,percent,"printed p. 176 (PDF p. 180) Stone (Crushed), Domestic Production and Use",Approximate.
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US limestone sold or used,993000,thousand metric t,T2!M8 and T10!C54,Includes unidentified limestone-dolomite reported together.
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US dolomite sold or used,73800,thousand metric t,T2!M9 and T10!I54,Identified dolomite.
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US limestone average unit value,14.28,USD/metric t,T2!Q8 and T10!G54,All end uses.
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US dolomite average unit value,15.24,USD/metric t,T2!Q9 and T10!M54,All end uses.
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US limestone coarse concrete aggregate sold or used,22700,thousand metric t,T10!C15,Reported for coarse concrete aggregate.
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US dolomite coarse concrete aggregate sold or used,792,thousand metric t,T10!I15,Reported for coarse concrete aggregate.
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US limestone coarse concrete aggregate unit value,14.58,USD/metric t,T10!G15,"Concrete aggregate, coarse."
+usgs_myb_2023_crushed_stone_type_and_end_use,2023 US dolomite coarse concrete aggregate unit value,14.15,USD/metric t,T10!M15,"Concrete aggregate, coarse."
+spacevalue_earth_carbonates_aggregate_market_path_2026,Spacevalue Earth-surface carbonate price,0.02,USD/kg,"Earth-surface fixture row carbonates, pipeline 1.22.1",Reference price date is 2025-01-31.
+spacevalue_earth_carbonates_aggregate_market_path_2026,Spacevalue Earth-surface carbonate ceiling,1000000000000000.0,kg/yr,"Earth-surface fixture row carbonates, pipeline 1.22.1",annual_market_kg falls back to _UNLIMITED_MARKET_KG.
+spacevalue_earth_carbonates_aggregate_market_path_2026,AsteroidCatalog C-class carbonate phase mass fraction,0.03,fraction,"reference/mineral_phases.csv row C, carbonates",Accessory component mass fraction.
+,2023 US limestone and dolomite total sold or used,1066800000000.0,kg/yr,T2 quantities added and converted,National producer throughput comparator.
+,Published carbonate ceiling divided by US 2023 limestone and dolomite total,937.383,x,1e15 / 1.0668e12,Scale comparison.
+,Carbonate content in a one-tonne C-class load,30,kg,0.03 times 1000 kg,Fixed composition fixture.
+,Earth-surface gross carbonate contribution at published price,0.6,USD,Pinned _capped_sale_value with a one-year window,30 kg under the existing cap.
+,Gross carbonate contribution at the 2025 US crushed-stone average,0.555,USD,30 kg times USD 0.0185/kg,Price sensitivity.
+,Gross carbonate contribution at the 2023 US limestone coarse concrete aggregate value,0.4374,USD,30 kg times USD 0.01458/kg,Price sensitivity.
+,Gross carbonate contribution at the 2023 US dolomite coarse concrete aggregate value,0.4245,USD,30 kg times USD 0.01415/kg,Price sensitivity.

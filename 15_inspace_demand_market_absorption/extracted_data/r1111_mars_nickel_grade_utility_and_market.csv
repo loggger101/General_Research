@@ -1,0 +1,39 @@
+source_id,item,value,unit,location_in_source,notes
+schroder_etal_2008_meridiani_iron_meteorite_nickel_apxs,Heat Shield Rock APXS nickel grade,0.07,kg/kg,"paragraph 12, APXS composition",IAB iron meteorite.
+chappelow_golombek_2010_meridiani_meteorite_mass,Heat Shield Rock mass estimate lower,50,kg,section 1 paragraph 6,Approximate.
+chappelow_golombek_2010_meridiani_meteorite_mass,Heat Shield Rock mass estimate upper,60,kg,section 1 paragraph 6,Approximate.
+hoffman_etal_2023_moxie_nickel_ceramic_cathode,MOXIE total oxygen produced by the 18-month report,82.8,g,"reported results, before final mission runs",Performance of an instrument with a nickel-ceramic cathode. This is oxygen output.
+,"Conditional contained nickel in Heat Shield Rock, low",3.5,kg,50 kg x measured 7 wt%,Assumes measured grade is representative; before any recovery.
+,"Conditional contained nickel in Heat Shield Rock, high",4.2,kg,60 kg x measured 7 wt%,Assumes measured grade is representative; before any recovery.
+mars_nickel_utility_and_asteroid_alloy_path_2026,Mars surface iron utility comparator,0.4,fraction,fixture row iron,Same structural allowance as nickel.
+,Mars surface launch premium recovered from the nickel and iron rows,186307.050274,USD/kg,(gross modeled price minus terrestrial price) / utility,Same inferred value from the iron row.
+,Mars nickel price with 0.40 illustrative utility,74307.84,USD/kg,Use-in-space equation; change utility alone,Processing and original route held fixed.
+,Ni contribution at current assumed M-class phases per tonne of feed,44.4235,kg,1000 x sum(phase fraction x nickel yield),"Kamacite and taenite only, before recovery."
+,M-class fixture nickel yield-credit change under utility sensitivity,2482923.37,USD per t of feed,Contained nickel mass times change in modeled unit value,"Contained-element comparison only, no throughput or sale assumed."
+mars_nickel_utility_and_asteroid_alloy_path_2026,M-class kamacite feed fraction,0.4334,kg/kg,AsteroidCatalog detailed phase export,Catalog analogue assumption.
+mars_nickel_utility_and_asteroid_alloy_path_2026,kamacite modeled nickel mass fraction,0.065,kg/kg,Spacevalue fixture row yields_json,Modeled contained yield.
+mars_nickel_utility_and_asteroid_alloy_path_2026,M-class taenite feed fraction,0.054175,kg/kg,AsteroidCatalog detailed phase export,Catalog analogue assumption.
+mars_nickel_utility_and_asteroid_alloy_path_2026,taenite modeled nickel mass fraction,0.3,kg/kg,Spacevalue fixture row yields_json,Modeled contained yield.
+mars_nickel_utility_and_asteroid_alloy_path_2026,leo nickel in_space_utility,0.7,fraction,"Stage 2 leo nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,leo nickel price_usd_per_kg,1573.5154356985322,USD/kg,"Stage 2 leo nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,leo nickel annual_market_kg,125000.0,kg/yr,"Stage 2 leo nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,gto nickel in_space_utility,0.15,fraction,"Stage 2 gto nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,gto nickel price_usd_per_kg,560.2806975796373,USD/kg,"Stage 2 gto nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,gto nickel annual_market_kg,20400.0,kg/yr,"Stage 2 gto nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,geo nickel in_space_utility,0.15,fraction,"Stage 2 geo nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,geo nickel price_usd_per_kg,1054.31931694129,USD/kg,"Stage 2 geo nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,geo nickel annual_market_kg,11150.0,kg/yr,"Stage 2 geo nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,cislunar nickel in_space_utility,0.7,fraction,"Stage 2 cislunar nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,cislunar nickel price_usd_per_kg,4850.594465362924,USD/kg,"Stage 2 cislunar nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,cislunar nickel annual_market_kg,25000.0,kg/yr,"Stage 2 cislunar nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,lunar_surface nickel in_space_utility,0.7,fraction,"Stage 2 lunar_surface nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,lunar_surface nickel price_usd_per_kg,33543.84295839894,USD/kg,"Stage 2 lunar_surface nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,lunar_surface nickel annual_market_kg,12500.0,kg/yr,"Stage 2 lunar_surface nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,mars_orbit nickel in_space_utility,0.7,fraction,"Stage 2 mars_orbit nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,mars_orbit nickel price_usd_per_kg,6192.913278181466,USD/kg,"Stage 2 mars_orbit nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,mars_orbit nickel annual_market_kg,15000.0,kg/yr,"Stage 2 mars_orbit nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,mars_surface nickel in_space_utility,0.7,fraction,"Stage 2 mars_surface nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,mars_surface nickel price_usd_per_kg,130199.95062746148,USD/kg,"Stage 2 mars_surface nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,mars_surface nickel annual_market_kg,5000.0,kg/yr,"Stage 2 mars_surface nickel fixture, contract 1.22.1",in-space structural
+mars_nickel_utility_and_asteroid_alloy_path_2026,earth_surface nickel price_usd_per_kg,15.436,USD/kg,"Stage 2 earth_surface nickel fixture, contract 1.22.1",nickel
+mars_nickel_utility_and_asteroid_alloy_path_2026,earth_surface nickel annual_market_kg,3900000000.0,kg/yr,"Stage 2 earth_surface nickel fixture, contract 1.22.1",nickel

@@ -1,0 +1,27 @@
+source_id,item,value,unit,location_in_source,notes
+carry_etal_2019_daphne_shape_and_satellite_mass,Daphne primary mass,6.1e+18,kg,p. 4 Table 3 derived parameters,Genoid orbit of the satellite Peneius.
+carry_etal_2019_daphne_shape_and_satellite_mass,Daphne primary mass uncertainty,8.9e+17,kg,p. 4 Table 3 mass row and Notes,3 sigma.
+carry_etal_2019_daphne_shape_and_satellite_mass,Daphne volume-equivalent diameter,187,km,p. 3 Table 1,ADAM shape model.
+carry_etal_2019_daphne_shape_and_satellite_mass,Daphne volume-equivalent diameter uncertainty,21.5,km,p. 3 Table 1 Notes,3 sigma.
+carry_etal_2019_daphne_shape_and_satellite_mass,Daphne bulk density,1.77,g/cm3,p. 5 section 4.1,Shape and satellite orbit result.
+carry_etal_2019_daphne_shape_and_satellite_mass,Daphne bulk density uncertainty,0.26,g/cm3,p. 5 section 4.1,3 sigma.
+vernazza_etal_2021_vlt_sphere_main_belt_survey,Daphne volume-equivalent diameter,187,km,p. 6 Table 1,Selected DataCloud diameter source.
+vernazza_etal_2021_vlt_sphere_main_belt_survey,Daphne diameter error,13,km,p. 6 Table 1,Selected DataCloud diameter source.
+adam_2017,Daphne ADAM volume-equivalent diameter,188,km,"p. 13 Table A.2, D column",Selected DataCloud diameter source.
+adam_2017,Daphne ADAM diameter error,5,km,"p. 13 Table A.2, D column",Selected DataCloud diameter source.
+imcce_daphne_ssocard_mass_and_diameter_2026,Daphne selected mass error,8.9e+17,kg,"DataCloud masses id 1849, err_mass_up",Numerically equal to Carry et al.'s 3-sigma error.
+imcce_daphne_ssocard_mass_and_diameter_2026,Daphne imported Carry diameter error,7.15,km,"DataCloud diamalbedo id 169722, err_diameter_up",Compare with the paper's 21.5 km at 3 sigma.
+imcce_daphne_ssocard_mass_and_diameter_2026,Daphne selected weighted diameter,187.611,km,ssoCard parameters.physical.diameter.value,Three selected ADAM estimates.
+imcce_daphne_ssocard_mass_and_diameter_2026,Daphne selected weighted diameter error,6.365,km,ssoCard parameters.physical.diameter.error.max,Reconstructed from the weighted input errors.
+imcce_daphne_ssocard_mass_and_diameter_2026,Daphne computed density,1764.235,kg/m3,ssoCard parameters.physical.density.value,method Computed.
+asteroidcatalog_release_data_2026_11_13,Published Daphne estimated_mass_kg,6.1e+18,kg,data-2026-11-13 row 41,SsODNet.
+asteroidcatalog_release_data_2026_11_13,Published Daphne estimated_mass_sigma_kg,8.9e+17,kg,data-2026-11-13 row 41,SsODNet error copied.
+asteroidcatalog_release_data_2026_11_13,Published Daphne diameter_km,187.611,km,data-2026-11-13 row 41,SsODNet.
+asteroidcatalog_release_data_2026_11_13,Published Daphne diameter_sigma_km,6.365,km,data-2026-11-13 row 41,SsODNet weighted error.
+asteroidcatalog_release_data_2026_11_13,Published Daphne density_gcm3,1.7642345291489543,g/cm3,data-2026-11-13 row 41,Reproduced by the same mass and diameter.
+berthier_2023_ssodnet,SsODNet power on the uncertainty in inverse-variance weighting,2,dimensionless,"section 4.2, p. 5, equations 1 and 2",Both equations used for the diameter comparison.
+asteroidcatalog_ssodnet_mass_confidence_convention_2026,Mass gate rejection threshold,1,error-to-mass ratio,merge.py lines 483-495 and README lines 300-301,README describes a one-sigma lower bound.
+,Recomputed diameter from the three retained measurements,187.610892036,km,SsODNet Eq. (1),Inverse error variance weights.
+,Recomputed weighted diameter error,6.365238693,km,SsODNet Eq. (2),Weighted average of the component error bars.
+,Mass-error equivalent at one sigma if divided by the stated multiplier,2.9666667e+17,kg,Carry Table 3 reported error / 3,Arithmetic conversion; no new fit.
+,Maximum mineable body mass per unit mining fraction,6.1e+18,kg,Economicspace modules/calc.py lines 6698-6708,Nominal mass times configured mining fraction. No sigma consumed by this expression.

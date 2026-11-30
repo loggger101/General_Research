@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_lunar_silicates_shielding_fixture_2026,Silicates utility,0.03,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 53,Lunar surface.
+spacevalue_lunar_silicates_shielding_fixture_2026,Silicates direct value,1240.7727809697237,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 53,Derived value before a buyer-specific competitive comparison.
+spacevalue_lunar_silicates_shielding_fixture_2026,Shielding ceiling,7500,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 53,Model allocation.
+wilson_townsend_et_al_1991_transport_methods_interactions_space_radiations_rp1257,Assumed lunar regolith density,1.5,g/cm3,printed p. 500,Overhead local regolith on a modeled cylindrical habitat.
+wilson_townsend_et_al_1991_transport_methods_interactions_space_radiations_rp1257,Shallower overhead layer,75,g/cm2,printed p. 500,50 cm of local regolith.
+wilson_townsend_et_al_1991_transport_methods_interactions_space_radiations_rp1257,Deeper overhead layer,150,g/cm2,printed p. 500,100 cm of local regolith.
+,Area at 50 cm mass loading,10,m2,7500 / 750,Areal mass comparator only.
+,Area at 100 cm mass loading,5,m2,7500 / 1500,Areal mass comparator only.
+,Gross scenario value at ceiling,9305795.86,USD/year,7500 times fixture direct value,Before buyer-specific local competition and acceptance.

@@ -632,3 +632,77 @@ Verdict: I84 remains NEED BACKING under **rc-291**; **rc-290** and **rc-381** re
 - isro_lpsc_insat_apogee_propellant_system, Satellite Propulsion Systems, identifies “MON-3 and MMH propellant combination” in independent tanks for the INSAT chemical apogee engine. eutelsat_2015_115_west_b_xenon_orbit_raising, March 2015 release, says EUTELSAT 115 West B “uses xenon as its sole propellant” for electric ascent from supersynchronous transfer orbit. space42_2025_thuraya4_electric_orbit_raising, January 2025 release, reports that Thuraya-4 used its “built-in electrical thrusters for Electrical Orbit Raising.” **rc-1010** records the missing budget and compatible product basis for the GTO allocation.
 
 Extracted data in extracted_data/r1096_gto_propellant_product_and_ceiling.csv.
+
+## R1109 — Lunar sulfide sales and sulfur binder demand (2026-11-30)
+
+- lunar_sulfide_valuation_and_market_keys_code_2026, C-class detailed phases, gives 3.5% pyrrhotite and 1.5% pentlandite by feed mass. The lunar Stage 2 fixture assigns sulfur yields of 0.396 and 0.332 kg/kg to those phases, giving 18.84 kg contained sulfur per tonne of C-class material. The Moon fixture gives a shared 12,500 kg/yr structural ceiling for the sulfides and a 2,500 kg/yr chemical ceiling for elemental sulfur. The no-flown-refinery replay picks USD 14,797.30/kg and 20,004.61/kg from the elemental yields for pyrrhotite and pentlandite respectively, above each direct price of USD 14,243.73/kg. The Economicspace sale terms retain the sulfides' structural market ID. The Stage 2 utility factors for sulfur and both sulfides are 0.10 and 0.30 at the lunar surface, cislunar, LEO and Mars orbit, 0.05 and 0.15 at the Mars surface, and 0.05 for all three at GEO and GTO.
+- katzer_kobaka_2024_lunar_sulfur_concrete_mix, printed p. 203 Table 2 and p. 204 Table 3, gives 30 wt% sulfur and 2.43 g/cm³ apparent density for SC_LHS30. The mix needs 729 kg sulfur per cubic metre. The entire chemical allowance would supply the binder for 3.43 m³/yr in that formulation. patino_etal_2023_seismic_lunar_sulfur_concrete_habitat, accepted manuscript pp. 5–6, proposes sulfur concrete “made entirely of in-situ material” and states the properties at structural scale are assumed.
+- At the modeled sulfide mix grade of 37.68%, producing 2,500 kg of sulfur would require 6.63 t of sulfides at full recovery or 13.27 t at 50% recovery. The corresponding threshold at the 12.5 t structural allowance is 53.08% sulfur recovery if all that feed went to this use. **rc-1027** records the product basis and buyer-specific capacity.
+
+Extracted data in extracted_data/r1109_lunar_sulfide_binder_market.csv.
+
+## R1110 — GEO water buyers and refueling service scope (2026-11-30)
+
+- spacevalue_economicspace_geo_water_market_and_utility_2026, GEO Stage 2 fixture 1.22.1, gives water utility 0.80, USD 6,566.58/kg modeled price, and a 24,530 kg/yr shared propellant ceiling (0.55 × 44,600 kg/yr). A one-year fixture offering 1,000 kg sells all at the published ceiling, and sells 245.3 kg at the same price under a 1% compatible-buyer sensitivity with zero surplus price.
+- orbitfab_2022_astroscale_lexi_xenon_agreement, Jan. 11, 2022 agreement announcement, names “up to 1,000 kilograms of Xenon propellant” for the GEO LEXI servicers. orbitfab_2022_geo_hydrazine_delivery_offer, Aug. 30, 2022, offers USD 20 million for up to 100 kg of hydrazine delivery and describes the rendezvous and docking service. orbitfab_rafti_low_pressure_compatible_media, p. 1 compatible-media row, lists “Deionized Water per ASTM D1193, Type I.” northrop_grumman_geosynchronous_mev_service_scope, Mission Extension Vehicle Services, reports five years of life extension for IS-901 using the servicer's own propulsion and fuel. **rc-1028** records the water-compatible buyer, product qualification and service boundary.
+
+Extracted data in extracted_data/r1110_geo_water_refueling_products_and_market.csv.
+
+## R1111 — Mars-surface nickel occurrences, product utility and demand (2026-11-30)
+
+- schroder_etal_2008_meridiani_iron_meteorite_nickel_apxs, paragraph 12, gives “93% Fe, 7% Ni” for Heat Shield Rock from Opportunity APXS. chappelow_golombek_2010_meridiani_meteorite_mass, section 1 paragraph 6, describes an “approximately 50–60 kg iron meteorite.” Applying the measured grade to that estimated mass gives 3.5–4.2 kg contained nickel if the grade is representative. The figure is for one object and precedes recovery.
+- hoffman_etal_2023_moxie_nickel_ceramic_cathode, instrument description, identifies a “nickel-ceramic composite cathode” in MOXIE and reports 82.8 g of oxygen produced over the operations covered. This is a fabricated-component use on Mars. The operations report does not give a nickel purchasing rate.
+- mars_nickel_utility_and_asteroid_alloy_path_2026 shows that Mars-surface nickel keeps the 0.70 base utility, at USD 130,199.95/kg and a 5,000 kg/yr shared structural ceiling. Iron and kamacite use 0.40. Applying 0.40 to nickel in a fixed-price-input sensitivity gives USD 74,307.84/kg. The modeled M-class kamacite and taenite fractions together contain 44.4235 kg Ni per tonne of asteroid feed before recovery. **rc-1029** records the local supply, product and buyer basis.
+
+Extracted data in extracted_data/r1111_mars_nickel_grade_utility_and_market.csv.
+
+## R1112 — Earth platinum supply, absorption and saleable grade (2026-11-30)
+
+- spacevalue_platinum_earth_market_ceiling_code_2026 uses USD 55,087.09/kg from the fixture's NYMEX snapshot and 170,000 kg/yr under the Earth platinum market ID, based on 2025 estimated mine output. wpic_metals_focus_2026q3_platinum_supply_demand, p. 26 Table 7, lists 173 t mining supply, 52 t recycling and 273 t demand for 2025. Its 2026 forecast gives 229 t total supply and 215 t demand, with a rounded surplus of 15 t. Its first 2027 forecast gives a 9 t deficit.
+- lppm_good_delivery_platinum_fineness, section 2.2, states “The minimum acceptable fineness is 99.95%” and specifies 1–6 kg plates or ingots for London/Zurich physical settlement. A one-year 5 t offer sells 5 t at the published hard ceiling or 2.15 t under a sensitivity set to 1% of 2026 forecast demand with zero surplus sales. **rc-1030** records the buyer qualification and absorption assumptions.
+
+Extracted data in extracted_data/r1112_earth_platinum_market_and_grade.csv.
+
+## R1113 — Lunar ilmenite products and buyer scope (2026-11-30)
+
+- gibson_etal_1994_lunar_basalt_70035_reduction, NTRS abstract, reports oxygen yields of 2.93–4.61 wt% from high-Ti lunar basalt and titanium oxide partially reduced to suboxides. jones_2021_lunar_oxygen_supply_hri, hydrogen reduction equation and plant discussion, shows Fe and TiO₂ solids and water as the oxygen precursor. It gives 2 t/month for a conceptual local LOX plant.
+- spacevalue_lunar_ilmenite_oxygen_product_gap_2026, lunar 1.22.1 fixture, carries direct ilmenite utility 0.03, USD 1,204.22/kg, and a shared structural ceiling of 12,500 kg/yr. Applying the cargo yield calculation to the Fe and Ti rows gives USD 14,662.02/kg. The 1% V-class ilmenite assumption implies 1.055 kg ideal oxygen per tonne of feed from that phase if one oxygen atom per formula unit is recovered. **rc-1031** records the separate product and market assumptions.
+
+Extracted data in extracted_data/r1113_lunar_ilmenite_product_and_market.csv.
+
+## R1114 — Palladium Earth market and destination netbacks (2026-11-30)
+
+- spacevalue_palladium_earth_routing_and_market_2026 uses a 190,000 kg/yr Earth palladium ceiling from usgs_mineral_commodity_summaries_2026, the 2025 estimate of world mine production. The seven in-space fixtures apply 0 utility, use the Earth sale route and carry the same ceiling. The snapshot price is USD 38,982.78/kg on Earth and USD 5,247.78/kg at GEO after the modeled downleg. The lunar and Mars surface rows floor the netback at zero.
+- jm_pgm_market_report_2026, p. 30, gives 205.0 t primary supply and 97.4 t secondary supply for 2025 against 315.3 t total demand. The May 2026 forecast gives 294.2 t combined supply and 287.4 t demand, including 243.5 t automotive demand. A 5 t offer clears the published annual ceiling if the market is otherwise unused. A sensitivity using 1% of forecast automotive demand and zero surplus sales clears 2.435 t. **rc-1032** records the buyer and absorption assumption.
+
+Extracted data in extracted_data/r1114_palladium_market_and_destination_routes.csv.
+
+## R1115 — Cislunar nickel-iron product and buyer throughput (2026-11-30)
+
+- `nasa_2025_halo_terrestrial_fabrication`, opening photo caption, places HALO in Italy “where Thales Alenia Space fabricated its primary structure” before delivery to Arizona for outfitting. `northrop_grumman_2024_luna10_lunar_rail_network`, printed p. 5, lists “Projected Construction” at 100 metric tonnes as a one-time scenario.
+- `spacevalue_cislunar_nickel_iron_fixture_2026` records 0.70 utility, USD 4,835.16/kg direct value and a 25,000 kg/yr structural ceiling for cislunar nickel-iron. The row describes an analyst-selected IIIAB analogue with 90% Fe, 9% Ni and 0.5% Co. One buyer filling the annual ceiling in four equal purchases would accept 6,250 kg per quarter. The hardware milestone and one-time construction scenario establish no recurring orbital feedstock purchases or accepted alloy specification. rc-1033 addresses product qualification and buyer throughput. Extracted data in `extracted_data/r1115_cislunar_nickel_iron_buyer_scope.csv`.
+
+## R1116 — Cislunar water feed and hydrolox market units (2026-11-30)
+
+- `spacevalue_cislunar_water_fixture_2026` exports 1.00 utility, USD 7,033.50/kg direct value and 55,000 kg/year for cislunar water under the propellant class ceiling. `spacecost_water_to_hydrolox_feed_ratio_2026` uses 9/7 kg of water per kg of 6:1 hydrolox blend. At that ceiling, ideal conversion supplies 42,777.8 kg/year of blend and leaves 12,222.2 kg/year of oxygen outside the blend.
+- `paz_2023_lunar_water_propellant_processing_assessment`, PDF p. 1, says water purity requirements are “driven by the type of water electrolyzer used” and identifies ultrapure deionized feed for PEM. rc-1034 records the buyer product, qualification and mass basis gap. Extracted data in `extracted_data/r1116_cislunar_water_feed_and_propellant_mass.csv`.
+
+## R1117 — Lunar silicate shielding and local regolith (2026-11-30)
+
+- `wilson_townsend_et_al_1991_transport_methods_interactions_space_radiations_rp1257`, printed p. 500, models a cylindrical lunar habitat with 50 or 100 cm of “lunar regolith overhead” at 1.5 g/cm3, equivalent to 75 or 150 g/cm2.
+- `spacevalue_lunar_silicates_shielding_fixture_2026` exports a lunar-silicates utility of 0.03, direct value of USD 1,240.77/kg and a 7,500 kg/year shielding ceiling. The ceiling corresponds to 10 or 5 m2 at the modeled areal mass loadings and USD 9.31 million/year if fully sold at the fixture value. Area comparison is by mass alone. The local-cover model provides no imported shielding procurement or evidence of dose equivalence for asteroid silicates. rc-1035 records the installation and local-competition gap. Extracted data in `extracted_data/r1117_lunar_shielding_local_supply_and_area.csv`.
+
+## R1118 — Lunar oxygen recovery and local supply (2026-11-30)
+
+- `toro_medina_etal_2026_lr1_regolith_oxygen_demonstration`, pp. 7–8 Table 5 and accompanying text, reports 2.3 wt% oxygen from 25 kg of lunar simulant starting mass after a nine-hour electrolysis test in vacuum, implying 0.575 kg O2. The paper selects 0.07 kg/h from a quasi-steady interval and p. 2 cites systems capable of producing “1-10 metric tons of oxygen per year” as a strategic goal.
+- `spacevalue_lunar_silicates_shielding_fixture_2026` values bulk lunar silicates at USD 1,240.77/kg and has no standalone oxygen row. The demonstration measures local-feed oxygen generation and does not verify asteroid feed recovery, oxygen at buyer specification or imports. rc-1036 records the oxygen coproduct scope and local-supply comparison. Extracted data in `extracted_data/r1118_local_lunar_oxygen_supply_benchmark.csv`.
+
+## R1119 — Lunar hibonite and aluminum wire feedstock (2026-11-30)
+
+- `spacevalue_lunar_hibonite_fixture_2026`, line 47, says aluminum “extraction is deferred” and exports USD 1,240.77/kg direct value, 0.03 utility and a 7,500 kg/year shielding allocation. `asteroidcatalog_l_hibonite_accessory_2026` assigns hibonite a 0.005 L-class accessory fraction. Ideal CaAl12O19 contains about 48.5 wt% aluminum, so the modeled phase contributes about 2.42 kg contained Al per tonne of bulk L-class material before recovery.
+- `henry_etal_2024_melt_cr_lunar_aluminum_wire`, online abstract, targets aluminum refined “into wire feedstock” from locally sourced lunar regolith. The project goal establishes a competing feedstock and product concept. The abstract supplies no production rate or procurement. rc-1037 records the bulk-mineral and wire-product boundary. Extracted data in `extracted_data/r1119_lunar_hibonite_and_aluminum_wire.csv`.
+
+## R1120 — Lunar carbon carrier and make-up purchases (2026-11-30)
+
+- `spacevalue_lunar_carbon_fixture_2026`, line 33, describes “Amorphous / graphitic carbon” and assigns lunar-surface utility 0.40, direct value USD 19,078.79/kg and a 2,500 kg/year chemical ceiling.
+- `haggerty_etal_2025_carbothermal_carbon_recycle`, printed pp. 2–3, Eq. 4 and Fig. 1, shows methane “fed back into the carbon reactor for recycling” with zero net stoichiometric carbon consumption. The paper describes carbon losses in earlier hardware but gives no recurring solid-carbon purchase quantity. If 1% of circulating carbon were lost, 2,500 kg/year of make-up would imply 250,000 kg/year of gross carbon circulation before any startup fill. rc-1038 records the buyer carrier and make-up demand gap. Extracted data in `extracted_data/r1120_lunar_carbon_recycle_and_makeup.csv`.

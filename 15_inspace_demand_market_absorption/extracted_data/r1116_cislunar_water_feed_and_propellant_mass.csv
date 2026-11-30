@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_cislunar_water_fixture_2026,water utility,1,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.cislunar.csv line 8,Launch-avoidance scenario.
+spacevalue_cislunar_water_fixture_2026,water direct value,7033.500414518985,USD/kg water,tests/data/prices-2026-10-07/mineral_value_catalog.cislunar.csv line 8,Derived in-space.
+spacevalue_cislunar_water_fixture_2026,water ceiling,55000,kg water/year,tests/data/prices-2026-10-07/mineral_value_catalog.cislunar.csv line 8,Shared propellant class allocation.
+spacecost_water_to_hydrolox_feed_ratio_2026,water per hydrolox blend,1.2857142857142858,kg water/kg blend,spacecost/propellants.py lines 770-775,Ideal 6:1 oxygen to hydrogen mass ratio.
+paz_2023_lunar_water_propellant_processing_assessment,electrolyzer feed acceptance,technology-dependent,qualitative,PDF p. 1,PEM requires ultrapure deionized water in this assessment.
+,hydrolox blend at water ceiling,42777.77777777778,kg blend/year,55000 times 7/9,Ideal conversion; excludes recovery and handling losses.
+,unblended oxygen at water ceiling,12222.222222222223,kg oxygen/year,55000 times 2/9,Separate outlet would be needed to sell this oxygen.

@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+nasa_2025_halo_terrestrial_fabrication,HALO primary structure fabrication,"Turin, Italy",location,"April 4 article, opening caption","Thales Alenia Space fabricated the structure, which arrived in Arizona for outfitting."
+northrop_grumman_2024_luna10_lunar_rail_network,Projected construction mass,100,metric tonnes,printed p. 5,"One-time construction comparator, with no orbital Fe-Ni feedstock breakdown."
+spacevalue_cislunar_nickel_iron_fixture_2026,Cislunar utility,0.7,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.cislunar.csv line 26,Discount to avoided launch cost for nickel-iron.
+spacevalue_cislunar_nickel_iron_fixture_2026,Cislunar direct value,4835.158465362924,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.cislunar.csv line 26,Derived in-space value.
+spacevalue_cislunar_nickel_iron_fixture_2026,Structural ceiling,25000,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.cislunar.csv line 26,Class-based model allocation.
+spacevalue_cislunar_nickel_iron_fixture_2026,IIIAB analogue Fe/Ni/Co,90/9/0.5,mass percent,tests/data/prices-2026-10-07/mineral_value_catalog.cislunar.csv line 26,Analyst-selected composition.
+,Ceiling throughput per quarter,6250,kg/quarter,25000 / 4,Illustrative steady acceptance rate if one buyer takes the full annual ceiling.

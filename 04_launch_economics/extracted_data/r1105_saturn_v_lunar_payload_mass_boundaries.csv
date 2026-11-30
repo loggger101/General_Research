@@ -1,0 +1,22 @@
+source_id,item,value,unit,location_in_source,notes
+nasa_saturn_v_general_lunar_payload_summary,Saturn V general lunar payload,43500,kg,"NASA Learning Resources, How Big Was the Saturn V?",Approximate public summary.
+nasa_historical_data_book_apollo17_spacecraft_mass,Apollo 17 spacecraft weight,48622,kg,"Printed p. 91, Table 2-45 spacecraft weight",Epoch and adapter inclusion are unspecified in the weight field.
+nasa_1972_presidential_report_apollo17_tli_mass,Apollo 17 total weight at TLI,144929,lb,"Printed p. 89, Appendix A-3 entry 96A","Reported total at the trajectory event, separate from CSM."
+nasa_1972_presidential_report_apollo17_tli_mass,Apollo 17 CSM weight,66953,lb,"Printed p. 89, Appendix A-3 entry 96A",Separately identified in spacecraft description.
+sp4029_apollo_by_the_numbers,Apollo 17 CSM/LM at Earth-orbit insertion,107161,lb,"Printed p. 307, Selected Mission Weights, Apollo 17 column",Early event.
+sp4029_apollo_by_the_numbers,Apollo 17 CSM/LM at transposition and docking,103167,lb,"Printed p. 307, Selected Mission Weights, Apollo 17 column",CSM + LM at later event.
+sp4029_apollo_by_the_numbers,Apollo 17 CSM at transposition and docking,66893,lb,"Printed p. 307, Selected Mission Weights, Apollo 17 column",Validated column and sum.
+sp4029_apollo_by_the_numbers,Apollo 17 LM at transposition and docking,36274,lb,"Printed p. 307, Selected Mission Weights, Apollo 17 column",Validated column and sum.
+,Apollo 17 orbit insertion figure in kg,48607.412,kg,"107,161 lb converted at 0.45359237 kg/lb",Comparison to the catalog band.
+,Apollo 17 docked spacecraft mass in kg,46795.764,kg,"103,167 lb converted at 0.45359237 kg/lb",Later flight mass; not a new rating.
+,Apollo 17 reported TLI total in kg,65738.689,kg,"144,929 lb converted at 0.45359237 kg/lb",Total scope.
+,Spacecost Saturn V nominal TLI proxy,46000,kg,"v0.19.0 launch_vehicles.csv, payload_escape_kg","Band [43,500, 48,600] kg."
+,Spacecost Saturn V nominal price per kg,30000,USD/kg,"v0.19.0 launch_vehicles.csv, usd_per_kg_to_escape","1.38 billion USD / 46,000 kg."
+,Same nominal price divided by high endpoint,28395.06,USD/kg,Research comparison at constant nominal price,No proposed estimate of actual flight cost.
+,Same nominal price divided by docked spacecraft mass,29489.85,USD/kg,Research comparison at constant nominal price,Event-specific cost denominator sensitivity.
+nasa_as512_apollo17_flight_evaluation,Apollo 17 spacecraft mass at S-IVB second engine cutoff,48609,kg,"Printed p. 16-9, Table 16-7, engine cutoff ACT",Total spacecraft row at end of powered TLI.
+nasa_as512_apollo17_flight_evaluation,Apollo 17 instrument unit mass at S-IVB second engine cutoff,2027,kg,"Printed p. 16-9, Table 16-7, engine cutoff ACT",Separate from spacecraft row.
+nasa_as512_apollo17_flight_evaluation,Apollo 17 S-IVB stage mass at second engine cutoff,15074,kg,"Printed p. 16-9, Table 16-7, engine cutoff ACT",Separate stage subtotal.
+nasa_as512_apollo17_flight_evaluation,Apollo 17 whole vehicle mass at S-IVB second engine cutoff,65711,kg,"Printed p. 16-9, Table 16-7, engine cutoff ACT",Rounded components sum to 65710 kg.
+nasa_as512_apollo17_flight_evaluation,Apollo 17 spacecraft mass at end of second-burn thrust decay,48609,kg,"Printed p. 16-9, Table 16-7, end decay ACT",Same spacecraft figure as at cutoff.
+nasa_as512_apollo17_flight_evaluation,Apollo 17 whole vehicle mass at end of second-burn thrust decay,65664,kg,"Printed p. 16-9, Table 16-7, end decay ACT",Whole vehicle figure after the last part of the burn.

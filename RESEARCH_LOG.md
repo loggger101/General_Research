@@ -1,4 +1,20 @@
 # Research log
+- **Round 1120** (2026-11-30): Compared modeled lunar carbon sales with the recyclable carrier in a regolith oxygen production process. Added rc-1038 for buyer form and net make-up demand.
+- **Round 1119** (2026-11-30): Traced hibonite-bound aluminum from a modeled L-class asteroid to the lunar bulk-price route and checked a local wire-feedstock concept. Added rc-1037 for product and competing supply scope.
+- **Round 1118** (2026-11-30): Compared the lunar bulk silicate valuation with a vacuum demonstration of oxygen recovery from local regolith simulant. Added rc-1036 for coproduct scope and competing local supply.
+- **Round 1117** (2026-11-30): Compared the lunar silicates shielding ceiling with modeled overhead lunar regolith. Added rc-1035 for installation scope and local supply competition.
+- **Round 1116** (2026-11-30): Reconciled Spacevalue cislunar water sale units with Spacecost hydrolox feed mass and NASA feedwater qualification evidence. Added rc-1034 for buyer product and mass basis.
+- **Round 1115** (2026-11-30): Compared the cislunar nickel-iron scenario with documented hardware fabrication and a one-time construction forecast. Added rc-1033 for product qualification and recurring buyer throughput.
+- **Round 1114** (2026-11-30): Traced palladium's Earth market ceiling across destinations and compared it with primary supply, recycling and automotive demand. Added rc-1032 for buyer and absorption scope.
+- **Round 1113** (2026-11-30): Compared modeled lunar ilmenite value with experimentally observed reduction products and a local oxygen supply concept. Added rc-1031 for product and purchaser scope.
+- **Round 1112** (2026-11-30): Compared the Earth platinum ceiling with mining, recycling and demand data and checked one physical settlement specification. Added rc-1030 for saleable grade and market absorption.
+- **Round 1111** (2026-11-30): Compared Mars-surface nickel utility with rover measurements of local meteoritic nickel and a flown nickel-bearing component. Added rc-1029 for local supply and buyer-product scope.
+- **Round 1110** (2026-11-30): Checked GEO water utility and the modeled propellant ceiling against announced refueling products and flown servicing. Added rc-1028 for compatible water buyers and service scope.
+- **Round 1109** (2026-11-30): Traced modeled asteroid sulfides into lunar prices and market ceilings using an experimental sulfur-concrete recipe. Added rc-1027 for buyer, product and recovery scope.
+- **Round 1108** (2026-11-30): Compared Spacecost's launch acceleration defaults with three operator load guides and replayed Economicspace's vehicle filter. Added rc-1025 and rc-1026 for load provenance and screen scope.
+- **Round 1107** (2026-11-30): Compared the Earth-surface carbonate price and market ceiling with U.S. crushed-stone values by type and end use. Added rc-1024 for price vintage, aggregate qualification and the default ceiling.
+- **Round 1106** (2026-11-30): Traced Daphne's mass and weighted diameter through the SsODNet records and the released catalog. Added rc-1023 for the 3σ mass uncertainty carried into the one-sigma screening field.
+- **Round 1105** (2026-11-30): Verified Saturn V's lunar-transfer endpoints against NASA's general estimate and the Apollo 17 postflight spacecraft mass table. Added rc-1022 for endpoint citations and the mass boundary.
 - **Round 1104** (2026-11-24): Checked the cohenite and schreibersite product assumption against iron-meteorite microscopy and replayed the phosphide grade sensitivity. Added rc-1020 and rc-1021 for liberation and assay provenance.
 - **Round 1103** (2026-11-24): Compared Cgh’s CH/CK analogue with CM spectral evidence and traced the assigned phases into the cargo model. Added rc-1019 for the analogue and phase basis.
 - **Round 1102** (2026-11-24): Counted near-Earth targets affected by the synodic cap and replayed campaign timing against a fixed-window scenario. Added rc-1017 and rc-1018 for the scheduling cap and repeat dispatch basis.
