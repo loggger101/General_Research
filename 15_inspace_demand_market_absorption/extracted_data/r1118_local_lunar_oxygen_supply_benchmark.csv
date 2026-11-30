@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+toro_medina_etal_2026_lr1_regolith_oxygen_demonstration,Regolith simulant starting mass,25,kg,"pp. 1, 8",Terrestrial vacuum test.
+toro_medina_etal_2026_lr1_regolith_oxygen_demonstration,Electrolysis duration,9,h,p. 1 and p. 7 Table 5,Melt maintained during electrolysis.
+toro_medina_etal_2026_lr1_regolith_oxygen_demonstration,Oxygen produced as fraction of starting mass,2.3,wt percent,pp. 7-8 Table 5 KPP1,Run mass result.
+toro_medina_etal_2026_lr1_regolith_oxygen_demonstration,Selected oxygen production rate,0.07,kg/h,pp. 7-8 Table 5 KPP2,"Selected from the quasi-steady eight-minute interval, not the run mass basis."
+toro_medina_etal_2026_lr1_regolith_oxygen_demonstration,Strategic system production target,1-10,metric tonnes O2/year,p. 2 Introduction,"NASA capability goal, not purchase volume."
+spacevalue_lunar_silicates_shielding_fixture_2026,Lunar silicates direct value,1240.7727809697237,USD/kg bulk,fixture line 53; full file checked for O2 row,No standalone oxygen row in the same catalog.
+,Implied O2 from test mass,0.575,kg O2,25 times 0.023,Derived from reported KPP1.

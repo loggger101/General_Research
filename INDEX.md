@@ -149,6 +149,9 @@ _Backings: per-spectral-type density and PGM factors in AsteroidCatalog `referen
 | asteroidcatalog_x_complex_albedo_boundary_uncertainty_code_2026 | T4 | AsteroidCatalog X/Xc albedo cutoffs | verified live, not hosted | Uncertainty across composition boundaries (rc-995) |
 | warner_harris_pravec_2021_ephemerides_lightcurve_parameters | T3 | 2021 Ephemerides lightcurve table | read, not hosted | Rotation period lower bounds |
 | asteroidcatalog_rotation_bound_selection_and_economicspace_inputs_2026 | T4 | AsteroidCatalog and Economicspace rotation input | pinned code read | Point-period selection and use |
+| carry_etal_2019_daphne_shape_and_satellite_mass | T1 | Carry et al., Daphne shape and satellite orbit | read, not hosted | Mass and 3σ qualifiers |
+| imcce_daphne_ssocard_mass_and_diameter_2026 | T3 | SsODNet Daphne card and selections | open service | Selected mass and diameter provenance |
+| asteroidcatalog_ssodnet_mass_confidence_convention_2026 | T4 | SsODNet mass errors and nominal consumer | pinned code read | Confidence level and mass screen |
 
 
 ## Domain 2 — Composition → commodity value mapping
@@ -971,6 +974,11 @@ _Backings: price rows of spacecost `launch_vehicles.csv`; the Stage 4 cost casca
 | esa_europes_spaceport_launch_inventory_through_va270_2026 | T3 | ESA Europe’s Spaceport launch inventory | read, not hosted | Ariane 6 launches through VA270 |
 | arianespace_2024_va262_post_launch_update | T4 | Arianespace VA262 post-launch update | read, not hosted | qualification flight outcome |
 | arianespace_2026_va271_tenth_ariane6_flight | T4 | Arianespace VA271 launch report | read, not hosted | tenth fleet flight and A64 P160C |
+| nasa_saturn_v_general_lunar_payload_summary | T3 | NASA Saturn V fact page | read, not hosted | 43.5 t lunar payload summary |
+| nasa_historical_data_book_apollo17_spacecraft_mass | T2 | NASA Historical Data Book, Apollo 17 | read, not hosted | Spacecraft mass comparator |
+| nasa_1972_presidential_report_apollo17_tli_mass | T2 | 1972 U.S. aeronautics and space report | read, not hosted | Total Apollo 17 TLI mass |
+| nasa_as512_apollo17_flight_evaluation | T2 | NASA AS-512 flight evaluation | read, not hosted | Apollo 17 TLI spacecraft and stack masses |
+| spacecost_economicspace_launch_acceleration_screen_2026 | T4 | Spacecost and Economicspace launch acceleration screen | pinned code read | Default proxy and cutoff |
 ## Domain 5 — In-space storage / ISRU / operational costs
 
 _Backings: spacecost `storage_systems.csv`; the volatile-ISRU, power and electric-propulsion rows of `operational_costs.csv`; environment penalties._
@@ -1100,6 +1108,9 @@ _Backings: economicspace `mineral_value_catalog.csv` `ref_price_usd_per_kg` for 
 | spacevalue_earth_plagioclase_sale_and_market_fallback_2026 | T4 | Spacevalue plagioclase Earth market | pinned code and export checked | Price proxy and ceiling |
 | sibelco_2025_na_feldspar_pgw13n_technical_data | T4 | Sibelco PGW13N technical sheet | read, not hosted | Commercial sodium feldspar grade |
 | dhaliwal_day_tait_2023_eucrite_plagioclase_compositions | T1 | Dhaliwal et al., eucrite petrogenesis | read, not hosted | Eucrite plagioclase compositions |
+| usgs_myb_2023_crushed_stone_type_and_end_use | T3 | USGS crushed stone by type and end use | read, not hosted | Limestone and dolomite value and throughput |
+| langer_2011_usgs_aggregate_quality_and_supply | T3 | USGS aggregate quality and availability | read, not hosted | Aggregate qualification by use |
+| spacevalue_earth_carbonates_aggregate_market_path_2026 | T4 | Spacevalue Earth carbonate market | pinned code read | Price, annual fallback and raw cargo |
 
 
 ## Domain 7 — Mission program-cost benchmarks (NRE / development anchors)
@@ -1522,6 +1533,36 @@ _Backings: spacevalue `catalog.py` `IN_SPACE_UTILITY` (market side), `IN_SPACE_A
 | isro_lpsc_insat_apogee_propellant_system | T3 | ISRO INSAT apogee propulsion | read, not hosted | specified chemical propellants |
 | eutelsat_2015_115_west_b_xenon_orbit_raising | T3 | Eutelsat 115 West B orbit raising | read, not hosted | xenon-only electric example |
 | space42_2025_thuraya4_electric_orbit_raising | T3 | Space42 Thuraya-4 launch | read, not hosted | 2025 electric orbit raising |
+| katzer_kobaka_2024_lunar_sulfur_concrete_mix | T1 | Katzer and Kobaka, sulfur-concrete specimens | read, not hosted | Binder content and density |
+| patino_etal_2023_seismic_lunar_sulfur_concrete_habitat | T1 | Patiño et al., lunar habitat concept | read, not hosted | In-situ sulfur concrete application |
+| lunar_sulfide_valuation_and_market_keys_code_2026 | T4 | Sulfide pricing and sale keys | pinned code read | Phase to product market boundary |
+| orbitfab_2022_astroscale_lexi_xenon_agreement | T4 | Orbit Fab and Astroscale xenon agreement | read, not hosted | GEO xenon order |
+| orbitfab_2022_geo_hydrazine_delivery_offer | T4 | Orbit Fab hydrazine service offer | read, not hosted | Service price and scope |
+| orbitfab_rafti_low_pressure_compatible_media | T4 | Orbit Fab RAFTI low-pressure datasheet | read, not hosted | Water interface grade |
+| northrop_grumman_geosynchronous_mev_service_scope | T4 | SpaceLogistics MEV service | read, not hosted | GEO life-extension service |
+| spacevalue_economicspace_geo_water_market_and_utility_2026 | T4 | Spacevalue GEO water price and capacity | pinned code read | Utility and cap assumptions |
+| schroder_etal_2008_meridiani_iron_meteorite_nickel_apxs | T1 | Schröder et al., nickel in Heat Shield Rock | read, not hosted | Mars-surface meteorite grade |
+| chappelow_golombek_2010_meridiani_meteorite_mass | T1 | Chappelow and Golombek, Meridiani masses | read, not hosted | Approximate meteorite mass |
+| hoffman_etal_2023_moxie_nickel_ceramic_cathode | T1 | Hoffman et al., MOXIE operations | read, not hosted | Fabricated nickel-ceramic cathode |
+| mars_nickel_utility_and_asteroid_alloy_path_2026 | T4 | Mars nickel utility and alloy yield path | pinned code read | Utility, price and shared market |
+| wpic_metals_focus_2026q3_platinum_supply_demand | T4 | WPIC Q3 2026 Platinum Quarterly | read, not hosted | Mining, recycling and demand |
+| lppm_good_delivery_platinum_fineness | T4 | LPPM platinum settlement requirements | read, not hosted | Grade and physical form |
+| spacevalue_platinum_earth_market_ceiling_code_2026 | T4 | Spacevalue Earth platinum pricing | pinned code read | Primary production ceiling |
+| gibson_etal_1994_lunar_basalt_70035_reduction | T1 | Gibson et al., basalt 70035 reduction | read, not hosted | Oxygen yield and solid products |
+| jones_2021_lunar_oxygen_supply_hri | T2 | Jones, lunar oxygen supply | read, not hosted | Ilmenite reduction and local supply |
+| spacevalue_lunar_ilmenite_oxygen_product_gap_2026 | T4 | Spacevalue lunar ilmenite product rows | pinned code read | Phase price and structural ceiling |
+| spacevalue_palladium_earth_routing_and_market_2026 | T4 | Spacevalue palladium destination routes | pinned code read | Earth ceiling and netback |
+| nasa_2025_halo_terrestrial_fabrication | T4 | NASA HALO fabrication | live HTML | terrestrial hardware |
+| spacevalue_cislunar_nickel_iron_fixture_2026 | T4 | Spacevalue cislunar nickel-iron fixture | pinned data read | utility and ceiling |
+| spacevalue_cislunar_water_fixture_2026 | T4 | Spacevalue cislunar water fixture | pinned data read | utility and ceiling |
+| spacecost_water_to_hydrolox_feed_ratio_2026 | T4 | Spacecost hydrolox feed ratio | pinned code read | feed to blend mass |
+| spacevalue_lunar_silicates_shielding_fixture_2026 | T4 | Spacevalue lunar silicates fixture | pinned data read | shielding price and ceiling |
+| toro_medina_etal_2026_lr1_regolith_oxygen_demonstration | T2 | NASA LR-1 oxygen demonstration | live PDF read | local oxygen supply |
+| spacevalue_lunar_hibonite_fixture_2026 | T4 | Lunar hibonite fixture | pinned data read | bulk value |
+| henry_etal_2024_melt_cr_lunar_aluminum_wire | T4 | NASA MELT-CR project | live abstract | local wire feedstock |
+| asteroidcatalog_l_hibonite_accessory_2026 | T4 | L-class hibonite assignment | pinned code read | modeled accessory mass |
+| spacevalue_lunar_carbon_fixture_2026 | T4 | Lunar carbon fixture | pinned data read | bulk carbon value |
+| haggerty_etal_2025_carbothermal_carbon_recycle | T2 | Sierra Space carbothermal test | live PDF read | methane recycle |
 ## Domain 16 — Reliability, learning curves & hardware service life
 
 _Backings: `operational_costs.csv` launch reliability, spacecraft MTBF, mining success and growth, rig life, trips and salvage rows; `calc.py` `learning_curve_rate`._

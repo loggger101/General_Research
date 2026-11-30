@@ -738,3 +738,11 @@ Extracted data in extracted_data/r1092_hibonite_commodity_and_refractory_basis.c
 - sibelco_2025_na_feldspar_pgw13n_technical_data, p. 1, gives typical chemistry of 10.46 wt% Na2O, 0.77 wt% CaO and 0.04 wt% Fe2O3, and a median particle size of 18 µm. dhaliwal_day_tait_2023_eucrite_plagioclase_compositions, mineral chemistry following Fig. 2, reports An91–96 for plagioclase in four basaltic eucrites. The records identify the commercial specification and the calcic meteorite phase separately. **rc-1015** covers the assumed saleable grade and annual market depth.
 
 Extracted data in extracted_data/r1100_earth_plagioclase_grade_and_market_scope.csv.
+
+## R1107 — Earth-surface carbonate aggregate price and market scope (2026-11-30)
+
+- spacevalue_earth_carbonates_aggregate_market_path_2026 and the Earth-surface 1.22.1 fixture give carbonates USD 0.02/kg, a 2025-01-31 price stamp, and the default 1e15 kg/yr ceiling under market ID carbonates. The catalog cites usgs_mineral_commodity_summaries_2026, printed p. 176, “Price, average unit value, dollars per metric ton” at USD 18.50/t for all U.S. crushed stone in 2025e. usgs_mineral_commodity_summaries_2025, printed p. 166, Stone (Crushed) price row, gives USD 17.50/t for 2024e.
+- usgs_myb_2023_crushed_stone_type_and_end_use, Table 2, lists USD 14.28/t and USD 15.24/t for U.S. limestone and dolomite in 2023, on 993.0 and 73.8 Mt sold or used. Table 10's “Concrete aggregate, coarse” row gives USD 14.58/t and USD 14.15/t, with 22.7 and 0.792 Mt respectively. langer_2011_usgs_aggregate_quality_and_supply, p. 45, says quality requirements depend on the final application, with soundness, hardness, strength, porosity and specific gravity among the criteria. The published fallback ceiling is 937 times total 2023 U.S. limestone and dolomite producer throughput.
+- The pinned C-class 3% carbonate fraction gives 30 kg in a one-tonne raw cargo. Economicspace's capacity-cap sale helper gives USD 0.60 gross for that carbonate contribution over one year. The 2023 U.S. coarse concrete aggregate prices would give USD 0.42–0.44 for the same quantity. **rc-1024** records the product, price vintage and default-ceiling scope.
+
+Extracted data in extracted_data/r1107_carbonates_earth_market_and_aggregate_unit_values.csv.

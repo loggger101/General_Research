@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_lunar_hibonite_fixture_2026,Hibonite formula,CaAl12O19,formula,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 47,Al extraction explicitly deferred in the fixture.
+spacevalue_lunar_hibonite_fixture_2026,Hibonite utility and ceiling,0.03; 7500,fraction; kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 47,Lunar shielding class.
+spacevalue_lunar_hibonite_fixture_2026,Hibonite direct value,1240.7727809697237,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 47,Bulk mineral proxy.
+henry_etal_2024_melt_cr_lunar_aluminum_wire,Local product under development,Aluminum wire feedstock,product,NTRS abstract,For wire-fed directed energy deposition.
+asteroidcatalog_l_hibonite_accessory_2026,L-class hibonite,0.005,mass fraction,mineralogy.py DETAIL_ACCESSORIES,Modeled accessory share.
+,Ideal Al in hibonite,48.482,wt percent,CaAl12O19 formula mass,Stoichiometric upper bound.
+,Ideal hibonite-bound Al in L-class bulk,2.424,kg/t bulk,1000 times 0.005 times stoichiometric fraction,Before any concentration or metal recovery.

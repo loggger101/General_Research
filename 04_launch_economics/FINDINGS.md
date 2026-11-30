@@ -1305,3 +1305,20 @@ Extracted data in extracted_data/r1045_eclipse_tianlong3_vehicle_citations.csv.
 - esa_europes_spaceport_launch_inventory_through_va270_2026, mission rows VA262–VA270, confirms the nine fleet flights through August in the Spacecost A62 note. arianespace_2026_va271_tenth_ariane6_flight, 24 November release, calls VA271 “Ariane 6’s tenth flight” and records 36 satellites deployed by an A64 with P160C boosters. arianespace_2024_va262_post_launch_update, final technology demonstration section, reports that VA262 deployed satellites but the “third boost could not take place” and two reentry capsules were withheld. **rc-1012** updates the fleet cutoff and documents the qualification outcome.
 
 Extracted data in extracted_data/r1097_ariane6_transfer_ratings_and_flight_count.csv.
+
+
+## R1105 — Saturn V lunar payload and Apollo 17 mass boundaries (2026-11-30)
+
+- nasa_saturn_v_general_lunar_payload_summary, NASA vehicle summary, gives “about 43,500 kilograms” to the Moon, matching the low endpoint in Spacecost v0.19.0's Saturn V TLI band. nasa_historical_data_book_apollo17_spacecraft_mass, p. 91 Table 2-45, gives “Spacecraft weight (kg): 48 622” for Apollo 17. The table's weight field does not name a flight event. Spacecost labels its 48,600 kg upper endpoint Apollo 17 TLI.
+- nasa_as512_apollo17_flight_evaluation, printed p. 16-9 Table 16-7, lists “TOTAL SPACECRAFT” at 48,609 kg in the actual columns at second engine cutoff and end of thrust decay. At cutoff the instrument unit is 2,027 kg, the S-IVB stage is 15,074 kg, and the full vehicle is 65,711 kg. The three rounded components sum to 65,710 kg. The spacecraft row supports the 48,600 kg upper endpoint rounded to the nearest 100 kg.
+- sp4029_apollo_by_the_numbers, printed p. 307, gives Apollo 17 CSM/LM at Earth-orbit insertion as 107,161 lb and at transposition and docking as 103,167 lb, the sum of 66,893 lb CSM and 36,274 lb LM. nasa_1972_presidential_report_apollo17_tli_mass, printed p. 89, reports 144,929 lb total at translunar injection. At the row's USD 1.38 billion numerator, the current high endpoint and the docked spacecraft event mass give respectively USD 28,395 and 29,490/kg. **rc-1022** records the supported endpoints and calls for citations and a lunar-transfer mass definition in the export.
+
+Extracted data in extracted_data/r1105_saturn_v_lunar_payload_mass_boundaries.csv.
+
+## R1108 — Launch load envelopes and the vehicle eligibility screen (2026-11-30)
+
+- spacecost_economicspace_launch_acceleration_screen_2026 shows 6.0 g in the Spacecost v0.19.0 max_accel_g cell for all 48 operational Earth-origin chemical rockets, from the common default. spacex_falcon_payload_users_guide, printed p. 33 Table 5-3, gives positive axial flight limit loads of 6.0 g for payloads above 1,800 kg on Falcon 9 or Falcon Heavy, 8.5 g for 1,000–1,800 kg on Falcon 9, and 11.0 g below 1,000 kg on Falcon 9.
+- vulcan_launch_systems_users_guide_oct2023, printed p. 2-1, states “typically do not exceed a 4.6-g steady state value” for late-booster acceleration. Its separate preliminary design envelope in p. 3-5 Figs. 3.2.1-1 and 3.2.1-2 reaches 6.5 g axial compression. electron_payload_users_guide, PDF p. 42, gives +7.5 g axial in its maximum predicted envelope and states that it includes “both static and dynamic loads.” **rc-1025** records the shared default and the distinct load measures.
+- spacecost_economicspace_launch_acceleration_screen_2026 shows Economicspace comparing the scalar with max_payload_accel_g before forming the candidate pairs. The 15 g default retains all 48 operational rocket rows. At an illustrative 7 g cutoff, the published default retains all five comparator cases. Using the manuals' positive axial envelope maxima in the same comparison retains heavy-class Falcon 9 and Vulcan. At 15 g both treatments retain all five. **rc-1026** records the screen's citation and scope.
+
+Extracted data in extracted_data/r1108_launch_load_envelopes_and_gate.csv.

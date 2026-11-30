@@ -1,0 +1,7 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_lunar_carbon_fixture_2026,Lunar carbon utility,0.4,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 33,Amorphous or graphitic carbon.
+spacevalue_lunar_carbon_fixture_2026,Lunar carbon direct value,19078.790358679646,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 33,Derived in-space valuation.
+spacevalue_lunar_carbon_fixture_2026,Chemical ceiling,2500,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 33,Class allocation displayed on carbon.
+haggerty_etal_2025_carbothermal_carbon_recycle,Carbon carrier,methane,material,p. 3 Fig. 1,Returned to reactor in the recycle architecture.
+haggerty_etal_2025_carbothermal_carbon_recycle,Net carbon in ideal overall reaction,0,net stoichiometric coefficient,p. 2 Eq. 4,Startup and real losses excluded.
+,Illustrative gross carbon circulation at full make-up ceiling,250000,kg contained carbon/year,2500 divided by 0.01,Assumes 1% loss of circulated carbon mass and no startup fill. Not a measured loss rate.

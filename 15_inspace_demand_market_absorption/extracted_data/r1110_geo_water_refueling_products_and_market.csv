@@ -1,0 +1,36 @@
+source_id,item,value,unit,location_in_source,notes
+orbitfab_2022_astroscale_lexi_xenon_agreement,LEXI agreement maximum xenon supply,1000,kg,"Jan. 11, 2022 joint announcement, terms paragraph",Agreement maximum across servicers.
+orbitfab_2022_geo_hydrazine_delivery_offer,Hydrazine service delivery upper mass,100,kg,"Aug. 30, 2022 offer",Dated advertised delivery size.
+orbitfab_2022_geo_hydrazine_delivery_offer,Hydrazine delivery service offer price,20000000,USD,"Aug. 30, 2022 offer","Includes delivery service, with rendezvous and docking for full service."
+northrop_grumman_geosynchronous_mev_service_scope,IS-901 life-extension service duration,5,yr,Mission Extension Vehicle Services,MEV-1 provided orbit services using its own thrusters and fuel.
+spacevalue_economicspace_geo_water_market_and_utility_2026,Modeled total GEO import budget,44600,kg/yr,catalog.py IN_SPACE_ANNUAL_DEMAND_KG['geo'],Model allocation.
+spacevalue_economicspace_geo_water_market_and_utility_2026,Modeled share for propellant,0.55,fraction,catalog.py _DEMAND_SHARE_BY_CLASS,Pooled allocation.
+,GEO water-only illustrative offer,1000,kg,One-year capacity-cap fixture,"Assumes only water is offered, zero surplus price."
+,Water sold with full propellant ceiling,1000,kg,Pinned capacity helper at published cap,Supply binds.
+,Water sold at 1% compatible-buyer allowance,245.3,kg,"Pinned capacity helper, 0.01 x 24530",Illustrative sensitivity.
+,Water unsold at 1% compatible-buyer allowance,754.7,kg,"Pinned capacity helper, 0.01 x 24530",Zero surplus price.
+,Revenue at full propellant ceiling,6566579.64,USD,"Pinned one-year sensitivity, 1000 kg offered",Uses modeled water price.
+,Revenue at 1% compatible-buyer allowance,1610781.99,USD,"Pinned one-year sensitivity, 1000 kg offered",Uses same modeled water price.
+spacevalue_economicspace_geo_water_market_and_utility_2026,leo water price_usd_per_kg,2351.9589435698535,USD/kg,"Spacevalue 1.22.1 leo fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,leo water annual_market_kg,275000.0,kg/yr,"Spacevalue 1.22.1 leo fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,leo water in_space_utility,1.0,fraction,"Spacevalue 1.22.1 leo fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,gto water price_usd_per_kg,3931.707006935748,USD/kg,"Spacevalue 1.22.1 gto fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,gto water annual_market_kg,44880.0,kg/yr,"Spacevalue 1.22.1 gto fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,gto water in_space_utility,0.8,fraction,"Spacevalue 1.22.1 gto fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,geo water price_usd_per_kg,6566.5796435312295,USD/kg,"Spacevalue 1.22.1 geo fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,geo water annual_market_kg,24530.000000000004,kg/yr,"Spacevalue 1.22.1 geo fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,geo water in_space_utility,0.8,fraction,"Spacevalue 1.22.1 geo fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,cislunar water price_usd_per_kg,7033.500414518985,USD/kg,"Spacevalue 1.22.1 cislunar fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,cislunar water annual_market_kg,55000.00000000001,kg/yr,"Spacevalue 1.22.1 cislunar fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,cislunar water in_space_utility,1.0,fraction,"Spacevalue 1.22.1 cislunar fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,lunar_surface water price_usd_per_kg,28733.0968201702,USD/kg,"Spacevalue 1.22.1 lunar_surface fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,lunar_surface water annual_market_kg,27500.000000000004,kg/yr,"Spacevalue 1.22.1 lunar_surface fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,lunar_surface water in_space_utility,0.6,fraction,"Spacevalue 1.22.1 lunar_surface fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,mars_orbit water price_usd_per_kg,8951.098718545472,USD/kg,"Spacevalue 1.22.1 mars_orbit fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,mars_orbit water annual_market_kg,33000.0,kg/yr,"Spacevalue 1.22.1 mars_orbit fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,mars_orbit water in_space_utility,1.0,fraction,"Spacevalue 1.22.1 mars_orbit fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,mars_surface water price_usd_per_kg,46373.721512056625,USD/kg,"Spacevalue 1.22.1 mars_surface fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,mars_surface water annual_market_kg,11000.0,kg/yr,"Spacevalue 1.22.1 mars_surface fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,mars_surface water in_space_utility,0.25,fraction,"Spacevalue 1.22.1 mars_surface fixture, water",in-space propellant
+spacevalue_economicspace_geo_water_market_and_utility_2026,earth_surface water price_usd_per_kg,0.001,USD/kg,"Spacevalue 1.22.1 earth_surface fixture, water",water
+spacevalue_economicspace_geo_water_market_and_utility_2026,earth_surface water annual_market_kg,1000000000000000.0,kg/yr,"Spacevalue 1.22.1 earth_surface fixture, water",water

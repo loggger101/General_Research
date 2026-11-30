@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+gibson_etal_1994_lunar_basalt_70035_reduction,Basalt 70035 oxygen yield lower,2.93,wt%,NTRS abstract,Bulk high-Ti basalt.
+gibson_etal_1994_lunar_basalt_70035_reduction,Basalt 70035 oxygen yield upper,4.61,wt%,NTRS abstract,Bulk high-Ti basalt.
+jones_2021_lunar_oxygen_supply_hri,Conceptual local LOX plant production,2,metric t/month,ICES-2021-147 hydrogen reduction plant discussion,"Design output, not a purchase or observed production."
+spacevalue_lunar_ilmenite_oxygen_product_gap_2026,V-class ilmenite fraction,0.01,kg/kg,AsteroidCatalog detailed phase export,Taxonomy scenario.
+spacevalue_lunar_ilmenite_oxygen_product_gap_2026,Lunar direct ilmenite value,1204.2181038079625,USD/kg,Spacevalue lunar fixture,Utility 0.03.
+spacevalue_lunar_ilmenite_oxygen_product_gap_2026,Lunar ilmenite utility,0.03,fraction,Spacevalue lunar fixture,Direct row.
+spacevalue_lunar_ilmenite_oxygen_product_gap_2026,Lunar structural market ceiling,12500,kg/yr,Spacevalue lunar fixture,Shared market ID.
+,Lunar contained-metal value via Fe and Ti rows,14662.02,USD/kg,0.316 x Ti value + 0.368 x Fe value,No-flown-refinery phase-price comparison.
+,Theoretical oxygen from one V-class feed tonne at one oxygen atom removed per ilmenite formula unit,1.055,kg,10 kg ideal FeTiO3 x 15.999/151.709,Complete ideal conversion of ilmenite alone. Other phases excluded.

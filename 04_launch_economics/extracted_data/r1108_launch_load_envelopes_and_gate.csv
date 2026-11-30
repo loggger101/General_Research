@@ -1,0 +1,16 @@
+source_id,item,value,unit,location_in_source,notes
+spacex_falcon_payload_users_guide,Heavy-class lowest axial load factor,-2,g,"printed p. 33 Table 5-3, first Axial column",Falcon 9 and Falcon Heavy payloads above 1800 kg.
+spacex_falcon_payload_users_guide,Heavy-class highest axial load factor,6,g,"printed p. 33 Table 5-3, first Axial column",Falcon 9 and Falcon Heavy payloads above 1800 kg.
+spacex_falcon_payload_users_guide,Medium-class highest axial load factor,8.5,g,"printed p. 33 Table 5-3, second Axial column",Falcon 9 payloads 1000–1800 kg.
+spacex_falcon_payload_users_guide,Light-class highest axial load factor,11,g,"printed p. 33 Table 5-3, third Axial column",Falcon 9 payloads below 1000 kg.
+vulcan_launch_systems_users_guide_oct2023,Typical maximum steady-state axial g near end of booster flight,4.6,g,printed p. 2-1 section 2.1,Throttled booster phase.
+vulcan_launch_systems_users_guide_oct2023,Maximum positive axial preliminary design load factor,6.5,g,printed p. 3-5 Figures 3.2.1-1 and 3.2.1-2,All four illustrated mass bands.
+electron_payload_users_guide,Maximum positive axial acceleration envelope,7.5,g,"PDF p. 42, Electron Acceleration MPE graph",Version 8.0 cover. Static and dynamic loads.
+spacecost_economicspace_launch_acceleration_screen_2026,Spacecost ordinary rocket max_accel_g default,6,g,"spacecost/vehicles.py _LAUNCH_DEFAULTS, line 124",Published in max_accel_g.
+spacecost_economicspace_launch_acceleration_screen_2026,Operational Earth-origin chemical rockets with 6 g scalar,48,rows,"reference/launch_vehicles.csv, spacecost v0.19.0",All rows of this subset.
+spacecost_economicspace_launch_acceleration_screen_2026,Economicspace default cutoff,15,g,modules/calc.py CalcConfig line 902,candidate_combos excludes values above the limit.
+,Operational Earth-origin rocket rows retained at default cutoff,48,rows,Replay of candidate_combos vehicle branch,Operational-vehicles-only mode.
+,Operational Earth-origin rocket rows retained at synthetic 7 g cutoff,48,rows,Replay of candidate_combos vehicle branch,Published CSV scalars.
+,Five-case subset retained at synthetic 7 g cutoff using default scalars,5,cases,Verified vehicle filter replay,"Falcon 9 heavy, medium, light, Vulcan and Electron."
+,Five-case subset retained at synthetic 7 g cutoff using published envelope maxima,2,cases,Verified vehicle filter replay,Falcon 9 heavy and Vulcan. Scalar comparison only.
+,Five-case subset retained at 15 g cutoff using published envelope maxima,5,cases,Verified vehicle filter replay,Both scalar treatments retain the five cases.
