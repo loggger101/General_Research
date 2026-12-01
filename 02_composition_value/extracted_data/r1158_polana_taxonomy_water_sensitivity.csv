@@ -1,0 +1,7 @@
+source_id,item,value,unit,location_in_source,notes
+milliken_etal_2026_bennu_spectral_evolution_polana,Polana OH band center,2.71,micrometers,"Discussion, A Model for the Spectral Evolution of Bennu and Ryugu; Fig. 14a",Authors compare JWST observations with returned samples
+milliken_etal_2026_bennu_spectral_evolution_polana,Polana visible slope,blue,,Fig. 14a caption,B-like by visible wavelengths
+milliken_etal_2026_bennu_spectral_evolution_polana,Polana near-infrared slope,red,,Fig. 14a caption,C-like using NIR alone
+asteroidcatalog_bc_polana_composition_sensitivity_2026,B catalog class water proxy,0.2,kg/kg bulk,taxonomy_composition.csv B; mineralogy.py PHASE_SHARES,Class scenario
+asteroidcatalog_bc_polana_composition_sensitivity_2026,C catalog class water proxy,0.15,kg/kg bulk,taxonomy_composition.csv C; mineralogy.py PHASE_SHARES,Class scenario
+,B minus C proxy per tonne,50,kg/t bulk,(0.20 - 0.15) × 1000,"Taxonomy-only sensitivity, holding bulk mass fixed"

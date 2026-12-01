@@ -1,0 +1,13 @@
+source_id,item,value,unit,location_in_source,notes
+righter_2026_bennu_ten_aggregate_mineralogy,Cr2O3,45.2,wt%,"Table 3, OREX-803165-0-Sp10, printed row 1",Table values as printed
+righter_2026_bennu_ten_aggregate_mineralogy,FeO,28.7,wt%,"Table 3, OREX-803165-0-Sp10, printed row 1",Table values as printed
+righter_2026_bennu_ten_aggregate_mineralogy,Analytical total,97.0,wt%,"Table 3, OREX-803165-0-Sp10, printed row 1",Table values as printed
+,Contained chromium,30.93,wt%,"Table 3, OREX-803165-0-Sp10, printed row 1",Converted from oxide equivalents without renormalization
+,Contained iron,22.31,wt%,"Table 3, OREX-803165-0-Sp10, printed row 1",Converted from oxide equivalents without renormalization
+righter_2026_bennu_ten_aggregate_mineralogy,Cr2O3,46.8,wt%,"Table 3, OREX-803165-0-Sp10, printed row 2",Table values as printed
+righter_2026_bennu_ten_aggregate_mineralogy,FeO,28.4,wt%,"Table 3, OREX-803165-0-Sp10, printed row 2",Table values as printed
+righter_2026_bennu_ten_aggregate_mineralogy,Analytical total,96.4,wt%,"Table 3, OREX-803165-0-Sp10, printed row 2",Table values as printed
+,Contained chromium,32.02,wt%,"Table 3, OREX-803165-0-Sp10, printed row 2",Converted from oxide equivalents without renormalization
+,Contained iron,22.08,wt%,"Table 3, OREX-803165-0-Sp10, printed row 2",Converted from oxide equivalents without renormalization
+,Model chromium,46.5,wt%,spacevalue/catalog.py chromite yields,Ideal FeCr2O4
+,Model iron,25.0,wt%,spacevalue/catalog.py chromite yields,Ideal FeCr2O4

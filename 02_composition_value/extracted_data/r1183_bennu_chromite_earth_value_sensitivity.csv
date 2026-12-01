@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_earth_chromite_contained_value_fixture_2026,Chromium price,11,USD/kg element,Earth fixture price_usd_per_kg,Fixed to isolate assay effect
+spacevalue_earth_chromite_contained_value_fixture_2026,Iron price,0.319,USD/kg element,Earth fixture price_usd_per_kg,Fixed to isolate assay effect
+,Ideal gross contained value,5.19475,USD/kg phase,Spacevalue cargo.py _mineral_implied_value,Before recovery or payability
+,Assay gross contained value,3.47305,USD/kg phase,"Righter Table 3, OREX-803165-0-Sp10, printed row 1",Converted from oxide equivalents without renormalization
+,Decline against ideal,33.14,%,"Righter Table 3, OREX-803165-0-Sp10, printed row 1",Prices held fixed
+,Assay gross contained value,3.59272,USD/kg phase,"Righter Table 3, OREX-803165-0-Sp10, printed row 2",Converted from oxide equivalents without renormalization
+,Decline against ideal,30.84,%,"Righter Table 3, OREX-803165-0-Sp10, printed row 2",Prices held fixed

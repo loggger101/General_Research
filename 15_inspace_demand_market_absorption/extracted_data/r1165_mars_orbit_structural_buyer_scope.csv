@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+ziglar_elsperman_2024_mars_transit_habitat_structure,Metallic habitat material,aluminum-lithium,,"p. 2, Introduction",Material system in metallic design variants
+ziglar_elsperman_2024_mars_transit_habitat_structure,Habitat dry mass target,26.4,t,"p. 4, Ground Rules and Assumptions","At Earth departure burn, entire habitat dry mass"
+ziglar_elsperman_2024_mars_transit_habitat_structure,Habitat assumed design life,15,years,"p. 4, Ground Rules and Assumptions","Concept requirement, no replacement schedule implied"
+spacevalue_mars_orbit_iron_market_fixture_2026,iron in_space_utility,0.7,fraction,"Mars-orbit fixture 1.22.1, iron",Scenario valuation
+spacevalue_mars_orbit_iron_market_fixture_2026,iron price_usd_per_kg,6177.796278181467,USD/kg,"Mars-orbit fixture 1.22.1, iron",Scenario valuation
+spacevalue_mars_orbit_iron_market_fixture_2026,iron annual_market_kg,15000.0,kg/year,"Mars-orbit fixture 1.22.1, iron",Shared structural allocation
+spacevalue_mars_orbit_iron_market_fixture_2026,nickel-iron in_space_utility,0.7,fraction,"Mars-orbit fixture 1.22.1, nickel-iron",Scenario valuation
+spacevalue_mars_orbit_iron_market_fixture_2026,nickel-iron price_usd_per_kg,6177.477278181466,USD/kg,"Mars-orbit fixture 1.22.1, nickel-iron",Scenario valuation
+spacevalue_mars_orbit_iron_market_fixture_2026,nickel-iron annual_market_kg,15000.0,kg/year,"Mars-orbit fixture 1.22.1, nickel-iron",Shared structural allocation

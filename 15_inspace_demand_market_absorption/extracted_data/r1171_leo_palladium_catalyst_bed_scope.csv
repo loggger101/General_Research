@@ -1,0 +1,7 @@
+source_id,item,value,unit,location_in_source,notes
+perry_carrasquillo_harris_2006_iss_palladium_bed,Approximate supported catalyst charge,1,kg,"Printed p. 4, ISS atmosphere revitalization",Alumina pellets
+perry_carrasquillo_harris_2006_iss_palladium_bed,Palladium loading,0.5,wt% Pd,"Printed p. 4, ISS atmosphere revitalization",Supported catalyst
+,Approximate Pd inventory per bed,5,g,1 kg × 0.005,"Installed stock, not annual use"
+spacevalue_leo_palladium_market_fixture_2026,LEO Pd utility,0,fraction,"LEO fixture 1.22.1, palladium row",Earth-return route selected
+spacevalue_leo_palladium_market_fixture_2026,LEO Pd Earth-return value,13612.829175991086,USD/kg,"LEO fixture 1.22.1, palladium row",After onward delivery cost
+spacevalue_leo_palladium_market_fixture_2026,LEO Pd Earth-return market cap,190000,kg/year,"LEO fixture 1.22.1, palladium row",Terrestrial benchmark cap

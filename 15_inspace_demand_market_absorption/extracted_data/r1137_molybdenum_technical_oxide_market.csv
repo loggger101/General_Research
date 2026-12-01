@@ -1,0 +1,11 @@
+source_id,item,value,unit,location_in_source,notes
+imoa_2026_molybdenum_2025_first_use,2025 new production,672.6,million lb Mo,April 1 release,Mine production only per market-series definition.
+imoa_2026_molybdenum_2025_first_use,2025 first use,304700,metric tonnes Mo,"Market Information, First use of new molybdenum",Published rounded conversion from 671.8 million lb.
+imoa_technical_molybdenum_oxide_product,Typical technical oxide minimum Mo,57,wt percent,Roasting section,Industry comparator.
+imoa_technical_molybdenum_oxide_product,Typical technical oxide maximum S,<0.1,wt percent,Roasting section,Industry comparator.
+spacevalue_molybdenum_earth_product_fixture_2026,Earth Mo modeled ceiling,260000000,kg Mo/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 14,Mine output scale.
+spacevalue_molybdenum_earth_product_fixture_2026,Contained Mo price,44,USD/kg Mo,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 14,Technical oxide reference on contained basis.
+spacevalue_molybdenum_earth_product_fixture_2026,Default trace Mo in nickel-iron,7,mg Mo/kg alloy,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 41,Model fraction 0.000007.
+,Contained molybdenum per tonne of model alloy,7,g Mo/t alloy,1000 kg times 7 mg/kg,Before recovery.
+,Technical oxide equivalent per tonne alloy,12.2807,g 57% Mo product/t alloy,7 g divided by 0.57,Assumes complete recovery and product qualification for illustration.
+,Price equivalent at 57% oxide grade,25.08,USD/kg product,44 times 0.57,No charges or discounts.

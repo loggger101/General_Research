@@ -1,0 +1,15 @@
+source_id,item,value,unit,location_in_source,notes
+george_etal_2024_artemis_i_orion_radiation,Crew cabin HERA HSU2 measured peak,287,microGy/min,"p. 49, first paragraph; Fig. 2a",Artemis I inner proton belt
+george_etal_2024_artemis_i_orion_radiation,Storm shelter HERA HSU1 measured peak,134,microGy/min,"p. 49, first paragraph; Fig. 2a",Artemis I inner proton belt
+george_etal_2024_artemis_i_orion_radiation,Crew cabin October 1989 reference-event simulated peak,414,microGy/min,"p. 49, first paragraph; Supplementary Fig. 5 and Table 1",Transport simulation
+george_etal_2024_artemis_i_orion_radiation,Storm shelter October 1989 reference-event simulated peak,95,microGy/min,"p. 49, first paragraph; Supplementary Fig. 5 and Table 1",Transport simulation
+george_etal_2024_artemis_i_orion_radiation,CAD ray-traced areal density exceeded at HSU1,20,g/cm2,"PDF p. 14, Extended Data Fig. 6",80% of rays exceeded this total vehicle areal density
+george_etal_2024_artemis_i_orion_radiation,Share of rays above 20 g/cm2 at HSU1,80,% of rays,"PDF p. 14, Extended Data Fig. 6",Whole-vehicle shielding distribution
+,"Crew-cabin to shelter ratio, measured",2.1418,ratio,R1156 peak dose-rate comparison,Inner belt flight data
+,"Crew-cabin to shelter ratio, simulated",4.3579,ratio,R1156 peak dose-rate comparison,Reference solar-particle-event simulation
+spacevalue_cislunar_silicate_shielding_fixture_2026,silicates in_space_utility,0.25,fraction,"Cislunar fixture 1.22.1, silicates row",Model output
+spacevalue_cislunar_silicate_shielding_fixture_2026,silicates price_usd_per_kg,1603.1012548769893,USD/kg,"Cislunar fixture 1.22.1, silicates row",Model output
+spacevalue_cislunar_silicate_shielding_fixture_2026,silicates annual_market_kg,15000.0,kg/year,"Cislunar fixture 1.22.1, silicates row",The shielding ceiling is shared
+spacevalue_cislunar_silicate_shielding_fixture_2026,phyllosilicates in_space_utility,0.25,fraction,"Cislunar fixture 1.22.1, phyllosilicates row",Model output
+spacevalue_cislunar_silicate_shielding_fixture_2026,phyllosilicates price_usd_per_kg,1603.1012548769893,USD/kg,"Cislunar fixture 1.22.1, phyllosilicates row",Model output
+spacevalue_cislunar_silicate_shielding_fixture_2026,phyllosilicates annual_market_kg,15000.0,kg/year,"Cislunar fixture 1.22.1, phyllosilicates row",The shielding ceiling is shared

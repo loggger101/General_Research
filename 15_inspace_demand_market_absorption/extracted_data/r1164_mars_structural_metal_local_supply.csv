@@ -1,0 +1,13 @@
+source_id,item,value,unit,location_in_source,notes
+nababan_etal_2025_mgs1_iron_alloy_reduction,Controlled pressure range,4–10,mbar,p. 707 abstract,MGS-1 simulant experiments
+nababan_etal_2025_mgs1_iron_alloy_reduction,Metallic iron temperature range,1000–1070,°C,p. 707 abstract,Metallic iron product identified
+nababan_etal_2025_mgs1_iron_alloy_reduction,Fe-Si smelting temperature range,1150–1450,°C,p. 707 abstract,Liquid iron-silicon products plus silica-rich slag
+spacevalue_mars_surface_structural_metals_fixture_2026,iron in_space_utility,0.4,fraction,"Mars-surface fixture 1.22.1, iron",Scenario valuation
+spacevalue_mars_surface_structural_metals_fixture_2026,iron price_usd_per_kg,74292.71854527737,USD/kg,"Mars-surface fixture 1.22.1, iron",Scenario valuation
+spacevalue_mars_surface_structural_metals_fixture_2026,iron annual_market_kg,5000.0,kg/year,"Mars-surface fixture 1.22.1, iron",Shared structural allocation
+spacevalue_mars_surface_structural_metals_fixture_2026,nickel-iron in_space_utility,0.4,fraction,"Mars-surface fixture 1.22.1, nickel-iron",Scenario valuation
+spacevalue_mars_surface_structural_metals_fixture_2026,nickel-iron price_usd_per_kg,74292.39954527737,USD/kg,"Mars-surface fixture 1.22.1, nickel-iron",Scenario valuation
+spacevalue_mars_surface_structural_metals_fixture_2026,nickel-iron annual_market_kg,5000.0,kg/year,"Mars-surface fixture 1.22.1, nickel-iron",Shared structural allocation
+spacevalue_mars_surface_structural_metals_fixture_2026,magnetite in_space_utility,0.15,fraction,"Mars-surface fixture 1.22.1, magnetite",Scenario valuation
+spacevalue_mars_surface_structural_metals_fixture_2026,magnetite price_usd_per_kg,27703.46875107001,USD/kg,"Mars-surface fixture 1.22.1, magnetite",Scenario valuation
+spacevalue_mars_surface_structural_metals_fixture_2026,magnetite annual_market_kg,5000.0,kg/year,"Mars-surface fixture 1.22.1, magnetite",Shared structural allocation

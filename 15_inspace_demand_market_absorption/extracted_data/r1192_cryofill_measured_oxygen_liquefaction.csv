@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+johnson_etal_2023_cryofill_oxygen_prototype,Average maximum-rate test liquefaction,1.56,kg O2/h,"PDF p. 8, Figure 10",Prototype with heaters off
+johnson_etal_2023_cryofill_oxygen_prototype,Maximum-rate test duration,48,h,"PDF p. 8, Figure 10",Duration of test
+johnson_etal_2023_cryofill_oxygen_prototype,Maximum-rate test tank pressure,276,kPa,"PDF p. 8, Figure 10",Configured tank pressure
+,Rate-integrated test mass,74.88,kg O2,Calculated from p. 8 rate and duration,Approximate experiment scale; no annualization

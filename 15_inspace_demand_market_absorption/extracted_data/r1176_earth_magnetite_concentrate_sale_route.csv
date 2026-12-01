@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+fortescue_2022_iron_bridge_concentrate_grade,Iron Bridge design concentrate grade,67,wt% Fe,"2022 project release, Iron Bridge product paragraph","Stated product target, not FY26 average assay"
+fortescue_2026_iron_bridge_magnetite_sales,FY26 magnetite realised price,120,USD/dry metric tonne,"Printed p. 38, Operating and Financial Review, Magnetite realised price, 2026",Producer realised price for its product
+fortescue_2026_iron_bridge_magnetite_sales,FY26 Iron Bridge magnetite shipments,9.0,million wet metric tonnes,"Printed p. 38, Operating and Financial Review, Shipments – Iron Bridge Magnetite, 2026",Wet shipping mass; do not multiply by the dry-tonne price without moisture correction
+spacevalue_earth_magnetite_contained_value_fixture_2026,Magnetite contained Fe fraction,0.724,kg Fe/kg phase,"Earth fixture 1.22.1, magnetite yields_json",No recovery applied
+spacevalue_earth_magnetite_contained_value_fixture_2026,Iron reference price,0.319,USD/kg Fe,"Earth fixture 1.22.1, iron price_usd_per_kg",Element reference input
+,Model gross contained Fe value,0.230956,USD/kg modeled phase,0.724 × 0.319,"Before processing, recovery, payability or freight"
+,Fortescue realised price expressed per dry kilogram,0.12,USD/kg dry concentrate,120 / 1000,Product comparator only

@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+barta_anderson_lange_2015_iss_eclss_co2_mass_flow,crew,3,people,"PDF p. 5, slide 4",One-year representative ISS mass flow
+barta_anderson_lange_2015_iss_eclss_co2_mass_flow,crew CO2,1139,kg/year,"PDF p. 5, slide 4",To removal system
+barta_anderson_lange_2015_iss_eclss_co2_mass_flow,CO2 feed to reduction,617,kg/year,"PDF p. 5, slide 4",From crew CO2 removal
+barta_anderson_lange_2015_iss_eclss_co2_mass_flow,CO2 vented,522,kg/year,"PDF p. 5, slide 4",Remainder of crew CO2
+barta_anderson_lange_2015_iss_eclss_co2_mass_flow,H2 supplied to reduction,112,kg/year,"PDF p. 5, slide 4",From oxygen generation
+spacevalue_leo_co2_market_fixture_2026,CO2 utility,0.3,fraction,carbon dioxide row,LEO
+spacevalue_leo_co2_market_fixture_2026,CO2 direct value,563.5579435698533,USD/kg,carbon dioxide row,LEO
+spacevalue_leo_co2_market_fixture_2026,shared chemical allowance,25000,kg/year,carbon dioxide row,Scenario ceiling
+,annual ceiling to internal feed ratio,40.51863857374392,ratio,25000 / 617,Scale comparison without assumed purchases

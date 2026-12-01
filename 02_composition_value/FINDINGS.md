@@ -1007,3 +1007,108 @@ Extracted data in extracted_data/r1103_cgh_cm_analogue_and_carried_phases.csv.
 - henderson_1965_iron_meteorite_nodule_microstructure, Mineralogy §3, reports 15–25 wt% Ni in schreibersite. miler_gosar_2011_javorje_phosphide_microstructure, Table 1, gives 42.4 wt% Ni in massive and 50.6 wt% in taenite-border schreibersite. Their semi-quantitative Fe+Ni+P means sum to 109.3% and 108.0%. The installed row uses Fe2NiP at 29.1 wt% Ni and USD 5.13/kg gross contained value. Proportional normalization of the four Javorje phosphide means gives USD 6.64–7.86/kg at the same elemental prices. **rc-1021** covers the model grade and assay basis.
 
 Extracted data in extracted_data/r1104_meteoritic_accessory_liberation_and_phosphide_yield.csv.
+
+## R1124 — Niningerite grain chemistry and Earth value sensitivity (2026-11-30)
+
+- `sikdar_rai_2021_pca91461_niningerite_chemistry`, Table 3 “Niningerite” block, reports four PCA 91461 EH3 spot analyses at 38.21–39.00 wt% Fe and 41.81–42.87 wt% S. Analytical totals range from 95.49 to 97.16 wt%.
+- `spacevalue_niningerite_earth_yield_fixture_2026`, lines 22–23 and 53, supplies Fe 0.243 and S 0.465 kg/kg niningerite at Earth inputs of USD 0.319/kg Fe and USD 0.10/kg S. Those inputs yield USD 0.124/kg gross contained value. Applying the same prices to the reported grain fractions without renormalizing yields USD 0.164–0.167/kg. The four analyses are from one meteorite. rc-1042 records proxy scope and assay sensitivity. Extracted data in `extracted_data/r1124_niningerite_feed_chemistry_and_earth_proxy.csv`.
+
+## R1125 — Daubreelite chromium grade and Earth value sensitivity (2026-11-30)
+
+- `sikdar_rai_2021_pca91461_niningerite_chemistry`, Table 3 “Daubréelite” block, gives six PCA 91461 EH3 spot measurements of 35.36–36.56 wt% Cr and 0.65–1.39 wt% Mn. Analytical totals are 97.22–97.49 wt%.
+- `spacevalue_daubreelite_earth_yield_fixture_2026` records 36.1 wt% Cr, 19.4 wt% Fe, 44.5 wt% S and USD 11/kg chromium input. With the Fe and S reference prices recorded by `spacevalue_niningerite_earth_yield_fixture_2026`, the ideal fractions give USD 4.08/kg gross contained value. The reported spot fractions give USD 3.99–4.12/kg using the same inputs, without renormalizing totals or valuing Mn. The measurements bracket modeled Cr grade and establish no metal recovery or mineral sale price. rc-1043 records the grade and valuation basis. Extracted data in `extracted_data/r1125_daubreelite_chromium_and_earth_proxy.csv`.
+
+## R1126 — Troilite chromium and titanium in the Earth value proxy (2026-11-30)
+
+- `sikdar_rai_2021_pca91461_niningerite_chemistry`, Table 3 “Troilite” block, reports six PCA 91461 EH3 spots with 0.34–0.41 wt% Ti, 0.32–0.46 wt% Cr and analytical totals of 99.05–99.97 wt%.
+- `spacevalue_troilite_earth_yield_fixture_2026` assigns only 63.5 wt% Fe and 36.5 wt% S to troilite. At the fixture Earth product prices, ideal FeS gives USD 0.239/kg gross contained value. Applying all four prices to the six spots gives USD 0.316–0.333/kg with no recovery or sale adjustment. The measurements establish trace presence in a single specimen. rc-1044 records the default basis and conditions for separate trace credits. Extracted data in `extracted_data/r1126_troilite_trace_cr_ti_earth_proxy.csv`.
+
+## R1127 — Xe kamacite nickel grade and Earth value sensitivity (2026-11-30)
+
+- `sikdar_rai_2021_pca91461_niningerite_chemistry`, Table 3 “Kamacite (Fe-Ni alloy)” block, gives 2.60–3.17 wt% Ni and 2.61–2.96 wt% Si across six PCA 91461 EH3 spots. The same table reports Ni-rich perryite in the meteorite.
+- `asteroidcatalog_xe_kamacite_mass_path_2026` assigns 25 wt% bulk metal to Xe and maps its detailed alloy group to kamacite. `spacevalue_kamacite_earth_yield_fixture_2026` assigns 6.5 wt% Ni to kamacite and USD 15.436/kg to nickel. Holding modeled phase mass fixed, the six measured grades imply 6.50–7.93 kg contained Ni per tonne bulk and roughly USD 100–122/t gross nickel value, versus 16.25 kg/t and USD 251/t from the default. The comparison covers kamacite only. rc-1045 records the analogue and assay sensitivity. Extracted data in `extracted_data/r1127_xe_kamacite_nickel_sensitivity.csv`.
+
+## R1128 — Perryite in the Xe nickel mass balance (2026-11-30)
+
+- `weisberg_etal_1995_e3_perryite_modal_abundance`, p. 1482, Table 1 “Average and ranges of modal abundances”, gives 9.3 vol% kamacite and 0.8 vol% perryite across ten EH3 meteorites. `britvin_etal_2021_perryite_crystal_density`, p. 194 Table 5, gives 7.563 g/cm3 calculated density for a Mount Egerton perryite crystal. With the 7.90 g/cm3 kamacite density in `spacevalue_kamacite_earth_yield_fixture_2026`, the modal means imply 7.61 mass% perryite in the two-phase mixture.
+- `asteroidcatalog_xe_kamacite_mass_path_2026` assigns 250 kg metal per bulk tonne to Xe and routes the detailed metal to kamacite. `sikdar_rai_2021_pca91461_niningerite_chemistry`, Table 3, gives 2.60–3.17 wt% nickel in kamacite and 80.31–82.60 wt% in perryite. Applying those spot-grade bounds to the two-phase split at fixed modeled metal mass gives 21.28–23.03 kg Ni/t bulk versus 16.25 kg/t under the default. Inputs come from different specimens and the calculation excludes recovery. rc-1046 records the missing carrier and mass basis. Extracted data in `extracted_data/r1128_perryite_two_phase_nickel_sensitivity.csv`.
+
+## R1129 — Xe metal and schreibersite-bound phosphorus (2026-11-30)
+
+- `weisberg_etal_1995_e3_perryite_modal_abundance`, p. 1482 Table 1, lists “Schreib.” at 0.6 vol% on average and 0.2–1.0 vol% across ten EH3 meteorites. `sikdar_rai_2021_pca91461_niningerite_chemistry`, Table 3 “Schreibersite” block, reports 13.67–15.19 wt% Ni and 14.26–14.81 wt% P in six PCA 91461 spots. `spacevalue_schreibersite_yield_fixture_2026` uses 29.1 wt% Ni and 15.4 wt% P.
+- `asteroidcatalog_xe_kamacite_mass_path_2026` assigns 250 kg metal/t bulk to Xe as kamacite. Normalizing the EH3 mean modes of kamacite, perryite and schreibersite within that envelope using densities from `spacevalue_kamacite_earth_yield_fixture_2026`, `britvin_etal_2021_perryite_crystal_density` and `spacevalue_schreibersite_yield_fixture_2026` yields 13.22 kg schreibersite/t bulk. Its measured analogue grades imply 1.89–1.96 kg contained P/t bulk before processing. The modes, crystal density and assays represent different specimens. rc-1047 records the phosphide carrier scope. Extracted data in `extracted_data/r1129_xe_schreibersite_phosphorus.csv`.
+
+## R1155 — Bennu accessory minerals in the B-type mass scenario (2026-11-30)
+
+- `king_2026_bennu_xrd_interlayer_water`, p. 1081 Table 2, reports “Modal mineralogy (vol%)”. The two assay aggregates contain 7.2 and 6.4 vol% Fe-sulfides, 5.0 and 4.5 vol% magnetite, and 4.2 vol% carbonates in both. The angular particle contains 5, 6 and 2 vol%, respectively. The Fe-sulfides are pyrrhotite plus pentlandite (p. 1080).
+- `asteroidcatalog_b_type_accessory_mass_record_2026` assigns B-type mass allowances of 5% Fe-sulfides, 7% magnetite and 3% carbonates from the shared CI scenario. Normalizing the reported modes by generic densities from `spacevalue_bennu_modal_density_fixture_2026`, with the two sulfide densities used as endpoints, gives 10.30–11.89 wt% Fe-sulfides, 8.09–8.93 wt% magnetite and 4.05–4.11 wt% carbonates across the two aggregates. The angular particle gives 8.06–8.37, 10.82–10.85 and 1.95–1.96 wt%, respectively. These percentages describe modeled mass of the phases measured by XRD in the returned subsamples. rc-1073 records a Bennu-specific comparison to the shared B-type mass scenario. Extracted data in `extracted_data/r1155_bennu_accessories_volume_to_mass.csv`.
+
+## R1158 — Polana wavelength coverage and B/C water sensitivity (2026-11-30)
+
+- `milliken_etal_2026_bennu_spectral_evolution_polana`, Discussion and Figure 14a, describes (142) Polana as “blue in the VIS but red in the NIR”, with a sharp OH band at 2.71 µm and little spectral evidence of H2O. The authors describe a B-like classification in the visible and a C-like result using the near-infrared alone.
+- `asteroidcatalog_bc_polana_composition_sensitivity_2026` assigns the B and C rows 0.20 and 0.15 bulk water-proxy mass fractions and maps both to the water phase. Switching the class input at fixed mass changes the pre-processing water proxy by 50 kg/t bulk. This calculation is a B/C scenario for a Polana-like spectral ambiguity. It does not establish Polana's catalog label, bulk assay, or recoverable water. rc-1075 records the classification sensitivity. Extracted data in `extracted_data/r1158_polana_taxonomy_water_sensitivity.csv`.
+
+## R1161 — Pallas and Hygiea surface hydrogen versus class water (2026-12-01)
+
+- `rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen`, p. 9 Table 3 “Weighted Average H wt%”, gives Pallas 0.88 ± 0.15 wt% H and Hygiea 0.53 ± 0.15 wt% H. Central estimates across the three JWST calibrations span 0.78–1.17 wt% and 0.41–0.96 wt%, respectively. Assigning all estimated H to H2O equivalent gives weighted values of 7.86 ± 1.34 wt% and 4.74 ± 1.34 wt%. These are surface estimates inferred from spectra.
+- `asteroidcatalog_large_body_bc_water_proxy_2026` assigns 20 wt% to the B class and 15 wt% to the C class, with both mapped to water. The Pallas and Hygiea surface estimates supply body-level comparators for those class scenarios. They leave interior abundance, water state and recoverable yield unresolved. rc-1078 records the distinction for any body-specific valuation. Extracted data in `extracted_data/r1161_pallas_hygiea_surface_hydrogen.csv`.
+
+## R1166 — Lutetia albedo routing and metal-mass scope (2026-12-01)
+
+- `rivkin_etal_2011_lutetia_spex_hemispheres`, preprint pp. 2–4, reports a Bus–DeMeo Xc assignment, reviews geometric albedos of 0.13 and 0.18 under different phase functions, and describes 3 µm band depths of “3-5%” in the south and around 2% or less in the north. `coradini_etal_2011_lutetia_virtis_surface`, p. 492 abstract, reports no silicate or hydration absorption across the area observed by VIRTIS from 0.4 to 3.5 µm and favors a chondritic interpretation.
+- `asteroidcatalog_lutetia_xc_albedo_metal_route_2026` maps an Xc input with either published albedo to the M class. The M row gives 0.50 kg of modeled metal per kg bulk, or 500 kg/t. This is a conditional class-rule replay. Surface spectral evidence supplies no whole-body metal assay or recoverable alloy mass. rc-1083 records the Lutetia-specific basis and valuation scope. Extracted data in `extracted_data/r1166_lutetia_albedo_and_metal_scope.csv`.
+
+## R1167 — Molecular surface water and zero bulk credit (2026-12-01)
+
+- `arredondo_etal_2024_iris_massalia_molecular_water`, Abstract, attributes the 6 µm feature to “molecular water” and estimates 454 ± 202 µg/g on Iris and 448 ± 209 µg/g on Massalia. `jarmak_etal_2024_psyche_water_hydroxyl`, Abstract, reports Psyche 3 µm band depths from 4.3% to 6%, with hydration mainly attributed to OH and an “upper limit of 39 ppm” for molecular water from the 6 µm region.
+- `asteroidcatalog_zero_water_scope_record_2026` records S, Xk and M class ice_fraction=0. The code describes zero as no credited bulk water. The observations establish detections or observational limits at the surface, with no bulk or recoverable inventory. rc-1084 records citation of the body observations alongside the existing credit convention. Extracted data in `extracted_data/r1167_nominally_anhydrous_surface_water.csv`.
+
+## R1177 — Bennu pentlandite counts and sulfide mass basis (2026-12-01)
+
+- **lauretta_2024_bennu_in_the_laboratory** (p. 2475, Fig. 18 on p. 2476): OREX-803079-0 has 635 SEM-EDS classifications. The reported shares are 13.2% Fe-rich material with variable S and Ni, 2.1% identified pyrrhotite and “about 0.3%” pentlandite. These sum to the reported 15.6% Fe,Ni-sulfide group. Pentlandite is about 1.9% of that group by measured count.
+- **righter_2026_bennu_ten_aggregate_mineralogy** (Mineral Chemistry, Table 4): in the ten-aggregate study, “Pentlandite is typically present at trace levels.” Pentlandite contains 30.9–35.4 wt% Ni and pyrrhotite contains <1.48 wt% Ni.
+- AsteroidCatalog `asteroid_catalog/mineralogy.py` at `1fe830e7b537d1ec99659820dc839255751db1e5` assigns `_SULFIDE_CI` 70% pyrrhotite and 30% pentlandite by modeled mass. The two returned-sample studies warrant a Bennu-specific sensitivity for the nickel-bearing sulfide allocation. A numeric mass replacement requires phase-resolved modal data.
+
+**Verdict.** Open **rc-1094** for the Bennu pentlandite mass assumption. Extracted data in `extracted_data/r1177_bennu_pentlandite_sulfide_basis.csv`.
+
+## R1178 — Bennu sulfide grain chemistry and elemental yields (2026-12-01)
+
+- **righter_2026_bennu_ten_aggregate_mineralogy** (Table 4, “Electron microprobe point analyses of sulfides”): the tabulated nominal grain assays span 0.63–1.48 wt% Ni in pyrrhotite and 29.6–35.5 wt% Ni and 0.86–1.90 wt% Co in pentlandite. The pentlandite extrema differ from the narrative summary quoted in R1177.
+- Spacevalue `spacevalue/catalog.py` at `2c3d2143d99afab9ffc6e9b9b29e23af3b6c2bda` models pyrrhotite as Fe and S only and pentlandite as 34.2 wt% Ni with Fe and S. The measured pentlandite Ni interval brackets the model. The assays establish Ni in pyrrhotite and Co in pentlandite for measured Bennu grains.
+
+**Verdict.** Added Bennu point-assay evidence to **rc-988** (pyrrhotite Ni) and **rc-989** (pentlandite Ni and Co). Grain assays constrain feed composition. Recovered output requires mineral abundance and recovery data. Extracted data in `extracted_data/r1178_bennu_sulfide_elemental_yields.csv`.
+
+## R1179 — Bennu niningerite occurrence (2026-12-01)
+
+- **righter_2026_bennu_ten_aggregate_mineralogy** (Figure 3 and Mineral Chemistry): a “discrete grain is located in the phyllosilicate matrix” in OREX-800150-12. The authors identify niningerite and report 20.4–29.7 wt% Mg and 5.3–6.9 wt% Mn in the grains.
+- AsteroidCatalog `reference/mineral_phases_detailed.csv` at `1fe830e7b537d1ec99659820dc839255751db1e5` assigns B accessory sulfides 0.035 pyrrhotite and 0.015 pentlandite by body mass fraction. It has no B niningerite row.
+
+**Verdict.** Open **rc-1095** to cite the Bennu occurrence in the B-type composition notes. A modeled mass allocation requires modal abundance. Extracted data in `extracted_data/r1179_bennu_niningerite_occurrence.csv`.
+
+## R1180 — Bennu ilmenite elemental composition (2026-12-01)
+
+- **righter_2026_bennu_ten_aggregate_mineralogy** (Table 3, OREX-803173-0-Ilm1 and Mineral Chemistry): 40.7 wt% FeO, 48.8 wt% TiO2 and 4.97 wt% MnO at a 95.4 wt% analytical total. This was “the only one large enough to analyze by EMPA.” Elemental conversion gives 31.64 wt% Fe, 29.25 wt% Ti and 3.85 wt% Mn on the reported, unnormalized basis.
+- Spacevalue `spacevalue/catalog.py` at `2c3d2143d99afab9ffc6e9b9b29e23af3b6c2bda` uses 36.8 wt% Fe and 31.6 wt% Ti from ideal FeTiO3. The single point is a Bennu feed sensitivity. Recoverable yields require a specified process and recovery data.
+
+**Verdict.** Open **rc-1096** for the ilmenite feed basis. Extracted data in `extracted_data/r1180_bennu_ilmenite_elemental_basis.csv`.
+
+## R1181 — Bennu chromite contained chromium and iron (2026-12-01)
+
+- **righter_2026_bennu_ten_aggregate_mineralogy** (Table 3, “Electron microprobe analyses of oxides”): two chromite rows printed as OREX-803165-0-Sp10 pair 45.2 wt% Cr2O3 with 28.7 wt% FeO and 46.8 wt% Cr2O3 with 28.4 wt% FeO. Analytical totals are 97.0 and 96.4 wt%, respectively. On the as-reported basis, conversion gives 30.93–32.02 wt% Cr and 22.08–22.31 wt% Fe. Both rows carry the same identifier.
+- Spacevalue `spacevalue/catalog.py` at `2c3d2143d99afab9ffc6e9b9b29e23af3b6c2bda` assigns 46.5 wt% Cr and 25.0 wt% Fe from ideal FeCr2O4. The Bennu spots support a lower contained-element sensitivity. Concentrate grade requires a bulk feed and beneficiation mass balance.
+
+**Verdict.** Open **rc-1097** for the chromite composition basis. Extracted data in `extracted_data/r1181_bennu_chromite_contained_metals.csv`.
+
+## R1182 — Bennu magnetite total-iron reporting basis (2026-12-01)
+
+- **righter_2026_bennu_ten_aggregate_mineralogy** (Table 3 and Mineral Chemistry): the authors describe magnetite as “typically pure Fe3O4” with minor oxides in some grains. Seventeen magnetite analyses report 89.5–92.0 wt% total Fe as FeO and analytical totals of 90.2–93.5 wt%. Converting the nominal FeO equivalents without normalization gives 69.57–71.51 wt% contained Fe. The reported totals count ferric iron on an FeO basis, so simple normalization to those totals would distort the comparison.
+- Spacevalue `spacevalue/catalog.py` at `2c3d2143d99afab9ffc6e9b9b29e23af3b6c2bda` uses 72.4 wt% Fe from ideal Fe3O4. The upper reported nominal assay plus its stated 0.9 wt% FeO uncertainty converts to about 72.2 wt% Fe, close to the ideal value. The assay basis and precision support keeping the ideal benchmark and citing measured feed separately.
+
+**Verdict.** Open **rc-1098** for the contained-iron citation and assay basis. Extracted data in `extracted_data/r1182_bennu_magnetite_total_iron_basis.csv`.
+
+## R1183 — Earth chromite value sensitivity to Bennu assays (2026-12-01)
+
+- **spacevalue_earth_chromite_contained_value_fixture_2026** (Earth price rows) fixes chromium at USD 11/kg and iron at USD 0.319/kg. Spacevalue `spacevalue/cargo.py` at `2c3d2143d99afab9ffc6e9b9b29e23af3b6c2bda` describes `_mineral_implied_value` as valuing “refined metal at refined prices” and sums each element's fraction times its price. The ideal chromite coefficients give USD 5.19475/kg phase gross.
+- **righter_2026_bennu_ten_aggregate_mineralogy** (Table 3, two printed OREX-803165-0-Sp10 rows): the paired oxide assays give USD 3.47–3.59/kg phase using the same prices and unnormalized contained-element fractions. The spot-based sensitivity is about 31–33% below the ideal proxy. A saleable Earth product valuation requires processed grade, recovery and purchase terms.
+
+**Verdict.** Added the Earth value sensitivity to **rc-1097**. Extracted data in `extracted_data/r1183_bennu_chromite_earth_value_sensitivity.csv`.

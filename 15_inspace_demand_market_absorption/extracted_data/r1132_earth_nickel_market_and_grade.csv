@@ -1,0 +1,11 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_kamacite_earth_yield_fixture_2026,Model Earth nickel ceiling,3900000,t Ni/year,Earth surface fixture line 16,annual_market_kg divided by 1000.
+usgs_mineral_commodity_summaries_2026,"World nickel mine output, 2025 estimate",3900000,t Ni/year,"Nickel chapter, world mine production table",Mine output scale proxy.
+insg_2026_october_primary_nickel_market,2025 primary production,3875000,t Ni/year,"p. 1, market observations",October release estimate.
+insg_2026_october_primary_nickel_market,2025 primary usage,3577000,t Ni/year,"p. 1, market observations",October release estimate.
+insg_2026_october_primary_nickel_market,2026 primary production forecast,3868000,t Ni/year,"p. 1, market observations",October vintage.
+insg_2026_october_primary_nickel_market,2026 primary usage forecast,3849000,t Ni/year,"p. 1, market observations",October vintage.
+lme_primary_nickel_good_delivery_2026,ASTM-route minimum Ni purity,99.8,percent,Physical contract quality,Alternative GB/T Ni9990 grade available.
+lme_primary_nickel_good_delivery_2026,Allowed physical shapes,Cathodes; pellets; briquettes; rounds,product form,Physical contract shape and approved brands pages,Physical good delivery requires approved brand.
+,Illustrative 0.1% share of 2026 usage,3849,t Ni/year,0.001 times 3849000,Uncalibrated penetration sensitivity.
+,Illustrative 10000 t offer above that allowance,6151,t Ni,10000 minus 3849,Hypothetical qualified metal and illustrative penetration cap.

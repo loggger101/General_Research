@@ -1,0 +1,7 @@
+source_id,item,value,unit,location_in_source,notes
+franco_2019_sabatier_catalyst_mars_isru_ices2019_077,Mean SNG 8000 nickel-based catalyst pellet charge,27.89,g,"p. 3, Table 1, SNG 8000",Reported spread ±0.485 g; total pellet mass
+franco_2019_sabatier_catalyst_mars_isru_ices2019_077,Mean 0.5% Ru catalyst pellet charge,20.01,g,"p. 3, Table 1, 0.5% Ru",Reported spread ±0.557 g; total pellet mass
+franco_2019_sabatier_catalyst_mars_isru_ices2019_077,Mean 2.0% Ru catalyst pellet charge,14.3,g,"p. 3, Table 1, 2.0% Ru",Reported spread ±0.305 g; total pellet mass
+spacevalue_mars_surface_nickel_catalyst_scope_2026,Mars surface nickel direct utility,0.7,fraction,"Mars-surface fixture 1.22.1, nickel row",Direct use route
+spacevalue_mars_surface_nickel_catalyst_scope_2026,Mars surface nickel direct price,130199.95062746148,USD/kg,"Mars-surface fixture 1.22.1, nickel row",After processing
+spacevalue_mars_surface_nickel_catalyst_scope_2026,Mars surface nickel structural market allocation,5000,kg/year,"Mars-surface fixture 1.22.1, nickel row","Shared structural allowance, no catalyst market ID"

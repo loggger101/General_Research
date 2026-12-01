@@ -1,0 +1,15 @@
+source_id,item,value,unit,location_in_source,notes
+esa_2022_iss_metal_printer_316l_specimen,required specimen alloy,316L,grade,p. 4,Stainless steel
+esa_2024_iss_metal_printer_flight_demonstration,printer feed,stainless steel wire,product,ESA launch account,Laser-fed printer
+esa_2024_iss_metal_printer_flight_demonstration,planned specimens,4,count,ESA launch account,Planned test program
+esa_2024_iss_metal_printer_flight_demonstration,upper bound per specimen,250,g,ESA launch account,Each below this mass
+esa_2024_iss_metal_printer_flight_demonstration,planned printing duration,2–4,weeks/specimen,ESA launch account,Planned duration
+esa_2024_iss_metal_printer_flight_demonstration,first full part reported,2024-09,month,ESA first-part account,Flight milestone
+spacevalue_leo_nickel_iron_market_fixture_2026,nickel-iron utility,0.7,fraction,nickel-iron row,LEO
+spacevalue_leo_nickel_iron_market_fixture_2026,direct value,1558.0794356985323,USD/kg,nickel-iron row,LEO
+spacevalue_leo_nickel_iron_market_fixture_2026,shared structural allocation,125000,kg/year,nickel-iron row,Scenario ceiling
+spacevalue_leo_nickel_iron_market_fixture_2026,nominal iron,90,mass %,nickel-iron row,Declared assay
+spacevalue_leo_nickel_iron_market_fixture_2026,nominal nickel,9,mass %,nickel-iron row,Declared assay
+spacevalue_leo_nickel_iron_market_fixture_2026,nominal cobalt,0.5,mass %,nickel-iron row,Declared assay
+,planned four-specimen finished mass upper bound,1,kg,Four specimens below 250 g each,Excludes feed losses and unused wire
+,ratio to planned four-specimen finished mass,125000,lower bound,Shared ceiling divided by 1 kg,Mass comparison only

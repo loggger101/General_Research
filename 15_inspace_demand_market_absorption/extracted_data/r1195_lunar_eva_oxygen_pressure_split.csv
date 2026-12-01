@@ -1,0 +1,13 @@
+source_id,item,value,unit,location_in_source,notes
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Surface habitat high-pressure oxygen,0.6566,kg/crewmember-EVA,"p. 4, Table 3, 6 h column",Nominal case
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Surface habitat low-pressure oxygen,0.009,kg/crewmember-EVA,"p. 4, Table 3, 6 h column",Nominal case
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Surface habitat total oxygen,0.6656,kg/crewmember-EVA,"p. 4, Table 3, 6 h column",Nominal case
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Pressurized rover high-pressure oxygen,0.9393,kg/crewmember-EVA,"p. 4, Table 3, 4 h column",Nominal case
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Pressurized rover low-pressure oxygen,0.009,kg/crewmember-EVA,"p. 4, Table 3, 4 h column",Nominal case
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Pressurized rover total oxygen,0.9483,kg/crewmember-EVA,"p. 4, Table 3, 4 h column",Nominal case
+chen_sweterlitsch_2022_lunar_life_support_oxygen,30-day case Cabin metabolic,86.7,kg O2,"p. 4, text following Table 3","Four crewmembers, modeled"
+chen_sweterlitsch_2022_lunar_life_support_oxygen,30-day case EVA,63.4,kg O2,"p. 4, text following Table 3","Four crewmembers, modeled"
+chen_sweterlitsch_2022_lunar_life_support_oxygen,30-day case Medical stock,8.2,kg O2,"p. 4, text following Table 3","Four crewmembers, modeled"
+chen_sweterlitsch_2022_lunar_life_support_oxygen,30-day case Cabin leakage,0.9,kg O2,"p. 4, text following Table 3","Four crewmembers, modeled"
+chen_sweterlitsch_2022_lunar_life_support_oxygen,30-day case Total,159.2,kg O2,"p. 4, text following Table 3","Four crewmembers, modeled"
+,EVA share of total,39.82,%,Calculated from p. 4 case,Includes contingency stock in denominator

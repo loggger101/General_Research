@@ -1,0 +1,31 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_kamacite_earth_yield_fixture_2026,Default kamacite Ni,6.5,wt percent,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 47,IIIAB-derived analogue.
+spacevalue_kamacite_earth_yield_fixture_2026,Nickel reference price,15.436,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 16,Fixture reference value.
+asteroidcatalog_xe_kamacite_mass_path_2026,Xe bulk metal fraction,0.25,fraction,taxonomy_composition.csv Xe row,Class scenario.
+asteroidcatalog_xe_kamacite_mass_path_2026,Xe kamacite share of alloy group,1,fraction,mineralogy.py _ALLOY_KAMACITE and PHASE_DETAIL[Xe],Detailed metal assigned to kamacite.
+,Default Xe kamacite-contained Ni,16.25,kg/t bulk,1000 times 0.25 times 0.065,Before recovery.
+,Default Xe gross nickel component,250.835,USD/t bulk,16.25 times 15.436,No recovery or costs.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 1 Ni,2.62,wt percent,Table 3 column 1,Raw reported composition.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 1 Si,2.77,wt percent,Table 3 column 1,Raw reported composition.
+,Spot 1 conditional Xe contained Ni,6.55,kg/t bulk,250 kg modeled kamacite times raw Ni fraction,"Assay substitution only, no change to phase mass."
+,Spot 1 conditional Xe gross nickel component,101.106,USD/t bulk,Contained Ni times fixture reference price,Does not include other Ni carriers.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 2 Ni,2.6,wt percent,Table 3 column 2,Raw reported composition.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 2 Si,2.94,wt percent,Table 3 column 2,Raw reported composition.
+,Spot 2 conditional Xe contained Ni,6.5,kg/t bulk,250 kg modeled kamacite times raw Ni fraction,"Assay substitution only, no change to phase mass."
+,Spot 2 conditional Xe gross nickel component,100.334,USD/t bulk,Contained Ni times fixture reference price,Does not include other Ni carriers.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 3 Ni,3.15,wt percent,Table 3 column 3,Raw reported composition.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 3 Si,2.96,wt percent,Table 3 column 3,Raw reported composition.
+,Spot 3 conditional Xe contained Ni,7.875,kg/t bulk,250 kg modeled kamacite times raw Ni fraction,"Assay substitution only, no change to phase mass."
+,Spot 3 conditional Xe gross nickel component,121.558,USD/t bulk,Contained Ni times fixture reference price,Does not include other Ni carriers.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 4 Ni,2.68,wt percent,Table 3 column 4,Raw reported composition.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 4 Si,2.84,wt percent,Table 3 column 4,Raw reported composition.
+,Spot 4 conditional Xe contained Ni,6.7,kg/t bulk,250 kg modeled kamacite times raw Ni fraction,"Assay substitution only, no change to phase mass."
+,Spot 4 conditional Xe gross nickel component,103.421,USD/t bulk,Contained Ni times fixture reference price,Does not include other Ni carriers.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 5 Ni,3.05,wt percent,Table 3 column 5,Raw reported composition.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 5 Si,2.61,wt percent,Table 3 column 5,Raw reported composition.
+,Spot 5 conditional Xe contained Ni,7.625,kg/t bulk,250 kg modeled kamacite times raw Ni fraction,"Assay substitution only, no change to phase mass."
+,Spot 5 conditional Xe gross nickel component,117.7,USD/t bulk,Contained Ni times fixture reference price,Does not include other Ni carriers.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 6 Ni,3.17,wt percent,Table 3 column 6,Raw reported composition.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Kamacite spot 6 Si,2.84,wt percent,Table 3 column 6,Raw reported composition.
+,Spot 6 conditional Xe contained Ni,7.925,kg/t bulk,250 kg modeled kamacite times raw Ni fraction,"Assay substitution only, no change to phase mass."
+,Spot 6 conditional Xe gross nickel component,122.33,USD/t bulk,Contained Ni times fixture reference price,Does not include other Ni carriers.

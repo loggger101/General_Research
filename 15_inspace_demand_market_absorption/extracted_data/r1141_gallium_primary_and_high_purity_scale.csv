@@ -1,0 +1,11 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_earth_gallium_market_fixture_2026,Modeled Earth limit,760000,kg Ga/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 12,Primary low-purity scale.
+spacevalue_earth_gallium_market_fixture_2026,Reference high-purity gallium price,500,USD/kg Ga,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 12,USGS 2025 edition unit value.
+spacevalue_earth_gallium_market_fixture_2026,Default nickel-iron contained Ga,20,mg Ga/kg alloy,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 41,Model trace fraction.
+usgs_mineral_commodity_summaries_2025,2024 estimated world high-purity refined production,320000,kg Ga,"Gallium p. 75, world production paragraph",Estimate from 2025 edition.
+usgs_mineral_commodity_summaries_2025,World high-purity refined capacity,340000,kg Ga/year,"Gallium p. 75, capacity paragraph",Capacity figure; not additional output.
+usgs_mineral_commodity_summaries_2025,World secondary high-purity capacity,280000,kg Ga/year,"Gallium p. 75, capacity paragraph",Capacity figure; does not establish actual recovery throughput.
+usgs_mcs2026_gallium_chapter,2025 world low-purity primary production,900000,kg Ga,"Gallium p. 83, world total",2026 edition estimate.
+nichia_high_purity_gallium_product_2026,Offered metal purity,99.9999; 99.99999,percent Ga,High-purity Gallium product table,6N and 7N.
+,Model ceiling divided by 2024 high-purity production,2.375,ratio,760000/320000,Product-scale comparison.
+,Contained Ga per tonne of default alloy,20,g/t alloy,1000 kg times 20 mg/kg,Before recovery or purification.

@@ -1,0 +1,27 @@
+source_id,item,value,unit,location_in_source,notes
+weisberg_etal_1995_e3_perryite_modal_abundance,"EH3 whole-rock modal means, kamacite; perryite; schreibersite",9.3; 0.8; 0.6,vol percent,p. 1482 Table 1,Ten EH3 meteorites.
+weisberg_etal_1995_e3_perryite_modal_abundance,Schreibersite modal range,0.2-1.0,vol percent,p. 1482 Table 1,Whole-rock across the EH3 sample.
+britvin_etal_2021_perryite_crystal_density,Perryite crystal density,7.563,g/cm3,p. 194 Table 5,Mount Egerton aubrite.
+spacevalue_kamacite_earth_yield_fixture_2026,Kamacite density,7.9,g/cm3,fixture line 47,Model input.
+spacevalue_schreibersite_yield_fixture_2026,Schreibersite density,7.4,g/cm3,fixture line 44,Model input.
+spacevalue_schreibersite_yield_fixture_2026,Default Ni; P,29.1; 15.4,wt percent,fixture line 44,Generic modeled contained grade.
+asteroidcatalog_xe_kamacite_mass_path_2026,Fixed metal budget,250,kg/t bulk,taxonomy_composition.csv Xe row and mineralogy.py PHASE_DETAIL,Current allocation is all kamacite.
+,Schreibersite mass in fixed envelope,13.2205,kg/t bulk,250 times density-weighted share within three-phase mixture,Replaces some of the modeled metal; no extra mass.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 1 Ni,14.72,wt percent,Table 3 column 1,Reported PCA 91461 value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 1 P,14.8,wt percent,Table 3 column 1,Reported PCA 91461 value.
+,Spot 1 conditional phosphide contained P,1.9566,kg/t bulk,Fixed metal phase mass times reported P,Cross-specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 2 Ni,15.19,wt percent,Table 3 column 2,Reported PCA 91461 value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 2 P,14.81,wt percent,Table 3 column 2,Reported PCA 91461 value.
+,Spot 2 conditional phosphide contained P,1.958,kg/t bulk,Fixed metal phase mass times reported P,Cross-specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 3 Ni,14.76,wt percent,Table 3 column 3,Reported PCA 91461 value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 3 P,14.65,wt percent,Table 3 column 3,Reported PCA 91461 value.
+,Spot 3 conditional phosphide contained P,1.9368,kg/t bulk,Fixed metal phase mass times reported P,Cross-specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 4 Ni,14.88,wt percent,Table 3 column 4,Reported PCA 91461 value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 4 P,14.29,wt percent,Table 3 column 4,Reported PCA 91461 value.
+,Spot 4 conditional phosphide contained P,1.8892,kg/t bulk,Fixed metal phase mass times reported P,Cross-specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 5 Ni,13.67,wt percent,Table 3 column 5,Reported PCA 91461 value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 5 P,14.41,wt percent,Table 3 column 5,Reported PCA 91461 value.
+,Spot 5 conditional phosphide contained P,1.9051,kg/t bulk,Fixed metal phase mass times reported P,Cross-specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 6 Ni,14.08,wt percent,Table 3 column 6,Reported PCA 91461 value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Schreibersite spot 6 P,14.26,wt percent,Table 3 column 6,Reported PCA 91461 value.
+,Spot 6 conditional phosphide contained P,1.8852,kg/t bulk,Fixed metal phase mass times reported P,Cross-specimen sensitivity.

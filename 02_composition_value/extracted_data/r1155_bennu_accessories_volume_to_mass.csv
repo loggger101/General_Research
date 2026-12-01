@@ -1,0 +1,43 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_bennu_modal_density_fixture_2026,phyllosilicates model density,2.6,g/cm3,"Earth fixture, density_gcm3","Generic phase proxy, not measured on the returned sample"
+spacevalue_bennu_modal_density_fixture_2026,pyrrhotite model density,4.61,g/cm3,"Earth fixture, density_gcm3","Generic phase proxy, not measured on the returned sample"
+spacevalue_bennu_modal_density_fixture_2026,pentlandite model density,4.8,g/cm3,"Earth fixture, density_gcm3","Generic phase proxy, not measured on the returned sample"
+spacevalue_bennu_modal_density_fixture_2026,magnetite model density,5.17,g/cm3,"Earth fixture, density_gcm3","Generic phase proxy, not measured on the returned sample"
+spacevalue_bennu_modal_density_fixture_2026,carbonates model density,2.8,g/cm3,"Earth fixture, density_gcm3","Generic phase proxy, not measured on the returned sample"
+spacevalue_bennu_modal_density_fixture_2026,olivine model density,3.32,g/cm3,"Earth fixture, density_gcm3","Generic phase proxy, not measured on the returned sample"
+asteroidcatalog_b_type_accessory_mass_record_2026,B magnetite accessory allowance,7.000000000000001,wt%,"mineralogy.py, _ACC_CI and ACCESSORY_PHASES",Fe-sulfides appear as troilite in the coarse vector and split at the detailed phase stage
+asteroidcatalog_b_type_accessory_mass_record_2026,B Fe-sulfides accessory allowance,5.0,wt%,"mineralogy.py, _ACC_CI and ACCESSORY_PHASES",Fe-sulfides appear as troilite in the coarse vector and split at the detailed phase stage
+asteroidcatalog_b_type_accessory_mass_record_2026,B carbonates accessory allowance,3.0,wt%,"mineralogy.py, _ACC_CI and ACCESSORY_PHASES",Fe-sulfides appear as troilite in the coarse vector and split at the detailed phase stage
+king_2026_bennu_xrd_interlayer_water,OREX-800107-103 phyllosilicates,82,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800107-103 Fe-sulfides,7.2,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800107-103 magnetite,5,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800107-103 carbonates,4.2,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800107-103 olivine,1.6,vol%,"p. 1081, Table 2",Rietveld refinement
+,"OREX-800107-103 Fe-sulfides mass share, pyrrhotite density endpoint",11.4727,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800107-103 magnetite mass share, pyrrhotite density endpoint",8.9349,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800107-103 carbonates mass share, pyrrhotite density endpoint",4.0648,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800107-103 Fe-sulfides mass share, pentlandite density endpoint",11.8893,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800107-103 magnetite mass share, pentlandite density endpoint",8.8929,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800107-103 carbonates mass share, pentlandite density endpoint",4.0457,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+king_2026_bennu_xrd_interlayer_water,OREX-800117-108 phyllosilicates,83.4,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800117-108 Fe-sulfides,6.4,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800117-108 magnetite,4.5,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800117-108 carbonates,4.2,vol%,"p. 1081, Table 2",Rietveld refinement
+king_2026_bennu_xrd_interlayer_water,OREX-800117-108 olivine,1.5,vol%,"p. 1081, Table 2",Rietveld refinement
+,"OREX-800117-108 Fe-sulfides mass share, pyrrhotite density endpoint",10.3035,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800117-108 magnetite mass share, pyrrhotite density endpoint",8.1247,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800117-108 carbonates mass share, pyrrhotite density endpoint",4.1069,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800117-108 Fe-sulfides mass share, pentlandite density endpoint",10.6828,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800117-108 magnetite mass share, pentlandite density endpoint",8.0903,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800117-108 carbonates mass share, pentlandite density endpoint",4.0895,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+king_2026_bennu_xrd_interlayer_water,OREX-800055-4 phyllosilicates,87,vol%,"p. 1081, Table 2",Profile stripping
+king_2026_bennu_xrd_interlayer_water,OREX-800055-4 Fe-sulfides,5,vol%,"p. 1081, Table 2",Profile stripping
+king_2026_bennu_xrd_interlayer_water,OREX-800055-4 magnetite,6,vol%,"p. 1081, Table 2",Profile stripping
+king_2026_bennu_xrd_interlayer_water,OREX-800055-4 carbonates,2,vol%,"p. 1081, Table 2",Profile stripping
+king_2026_bennu_xrd_interlayer_water,OREX-800055-4 olivine,not detected,vol%,"p. 1081, Table 2",Profile stripping
+,"OREX-800055-4 Fe-sulfides mass share, pyrrhotite density endpoint",8.0631,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800055-4 magnetite mass share, pyrrhotite density endpoint",10.8511,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800055-4 carbonates mass share, pyrrhotite density endpoint",1.9589,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800055-4 Fe-sulfides mass share, pentlandite density endpoint",8.3676,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800055-4 magnetite mass share, pentlandite density endpoint",10.8151,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.
+,"OREX-800055-4 carbonates mass share, pentlandite density endpoint",1.9524,wt% of modeled XRD phases,Normalized sum of vol% times model phase density,Angular nondetection treated as zero in normalization. Density endpoints vary sulfide density only.

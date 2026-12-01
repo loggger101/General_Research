@@ -1,0 +1,13 @@
+source_id,item,value,unit,location_in_source,notes
+smm_2026_11_05_tungsten_apt_price,November 5 CIF Rotterdam APT midpoint,2800,USD/mtu WO3,SMM November 5 price assessment,Assessed 88.5% APT grade.
+spacevalue_earth_tungsten_apt_fixture_2026,Tungsten mass per mtu,7.93,kg W/mtu WO3,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 13,Model conversion.
+spacevalue_earth_tungsten_apt_fixture_2026,Earth contained W price,353.1,USD/kg W,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 13,Rounded midpoint conversion.
+spacevalue_earth_tungsten_apt_fixture_2026,Earth model ceiling,81000000,kg W/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 13,Mine-output scale proxy.
+spacevalue_earth_tungsten_apt_fixture_2026,Nickel-iron W yield,1,mg W/kg alloy,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 41,Default trace composition.
+elmet_dla_tungsten_offtake_agreement_2026,Guaranteed minimum ordering dollars,150000000,USD over contract,printed p. 3 A.1.2.2,IDIQ contract minimum.
+elmet_dla_tungsten_offtake_agreement_2026,Maximum cumulative orders,2000000000,USD over contract,printed p. 3 A.1.2.2,"Contract limit, not committed purchases."
+elmet_dla_tungsten_offtake_agreement_2026,Contract product scope,Tungsten ores and concentrates; sodium tungstate,materials,"printed pp. 2-3, A.1.1",Pricing fixed per delivery order.
+elmet_dla_tungsten_offtake_agreement_2026,Estimated quantities,redacted,public text,printed pp. 8-9 Table 1,Public text does not supply a tonnage schedule.
+,Physical APT W mass fraction,0.701805,kg W/kg APT,0.885 times 7.93/10,Assumes 88.5 wt% WO3 equivalent.
+,Midpoint equivalent per kg of physical APT,247.8,USD/kg APT,2800 times 0.885 / 10,Grade arithmetic before route-specific charges.
+,Physical APT equivalent from 1 t alloy,1.4249,g APT/t alloy,1 g W divided by APT W fraction,Illustrative complete recovery and grade qualification.

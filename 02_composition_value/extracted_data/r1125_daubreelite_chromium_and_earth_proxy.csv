@@ -1,0 +1,41 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_daubreelite_earth_yield_fixture_2026,Default Cr; Fe; S,0.361; 0.194; 0.445,kg/kg phase,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 55,Ideal formula fractions.
+spacevalue_daubreelite_earth_yield_fixture_2026,Chromium metal reference input,11,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 19,Aluminothermic chromium.
+spacevalue_niningerite_earth_yield_fixture_2026,Iron and sulfur reference inputs,0.319; 0.10,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv lines 22-23,Scrap proxy for iron and elemental sulfur reference.
+,Default gross contained proxy,4.077386,USD/kg phase,Fixed grades times reference element prices,"No processing recovery, transport or sale terms."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Cr,35.36,wt percent,"Table 3, Daubreelite column 1",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Fe,17.45,wt percent,"Table 3, Daubreelite column 1",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 S,43.97,wt percent,"Table 3, Daubreelite column 1",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Mn,0.66,wt percent,"Table 3, Daubreelite column 1",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Analytical total,97.44,wt percent,"Table 3, Daubreelite column 1",Raw reported value.
+,Spot 1 gross contained proxy,3.989235,USD/kg phase,Raw Cr Fe and S times fixed prices,No renormalization or Mn credit.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Cr,35.56,wt percent,"Table 3, Daubreelite column 2",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Fe,16.69,wt percent,"Table 3, Daubreelite column 2",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 S,43.81,wt percent,"Table 3, Daubreelite column 2",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Mn,1.25,wt percent,"Table 3, Daubreelite column 2",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Analytical total,97.31,wt percent,"Table 3, Daubreelite column 2",Raw reported value.
+,Spot 2 gross contained proxy,4.008651,USD/kg phase,Raw Cr Fe and S times fixed prices,No renormalization or Mn credit.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Cr,35.91,wt percent,"Table 3, Daubreelite column 3",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Fe,17.13,wt percent,"Table 3, Daubreelite column 3",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 S,43.8,wt percent,"Table 3, Daubreelite column 3",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Mn,0.65,wt percent,"Table 3, Daubreelite column 3",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Analytical total,97.49,wt percent,"Table 3, Daubreelite column 3",Raw reported value.
+,Spot 3 gross contained proxy,4.048545,USD/kg phase,Raw Cr Fe and S times fixed prices,No renormalization or Mn credit.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Cr,35.55,wt percent,"Table 3, Daubreelite column 4",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Fe,17.38,wt percent,"Table 3, Daubreelite column 4",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 S,43.62,wt percent,"Table 3, Daubreelite column 4",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Mn,0.77,wt percent,"Table 3, Daubreelite column 4",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Analytical total,97.32,wt percent,"Table 3, Daubreelite column 4",Raw reported value.
+,Spot 4 gross contained proxy,4.009562,USD/kg phase,Raw Cr Fe and S times fixed prices,No renormalization or Mn credit.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Cr,35.39,wt percent,"Table 3, Daubreelite column 5",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Fe,17.3,wt percent,"Table 3, Daubreelite column 5",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 S,43.58,wt percent,"Table 3, Daubreelite column 5",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Mn,0.95,wt percent,"Table 3, Daubreelite column 5",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Analytical total,97.22,wt percent,"Table 3, Daubreelite column 5",Raw reported value.
+,Spot 5 gross contained proxy,3.991667,USD/kg phase,Raw Cr Fe and S times fixed prices,No renormalization or Mn credit.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Cr,36.56,wt percent,"Table 3, Daubreelite column 6",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Fe,16.28,wt percent,"Table 3, Daubreelite column 6",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 S,43.18,wt percent,"Table 3, Daubreelite column 6",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Mn,1.39,wt percent,"Table 3, Daubreelite column 6",Raw reported value.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Analytical total,97.41,wt percent,"Table 3, Daubreelite column 6",Raw reported value.
+,Spot 6 gross contained proxy,4.116713,USD/kg phase,Raw Cr Fe and S times fixed prices,No renormalization or Mn credit.

@@ -1,0 +1,9 @@
+source_id,item,value,unit,location_in_source,notes
+gull_feng_pasek_2022_seymchan_schreibersite_corrosion,"Orthophosphate share of dissolved P, SEY",71.12,percent,"Table 2 SEY row, Yields columns","Peak integration, not a fraction of initial feed P."
+gull_feng_pasek_2022_seymchan_schreibersite_corrosion,"Phosphite share of dissolved P, SEY",23.4,percent,"Table 2 SEY row, Yields columns",Eight-year aqueous corrosion test.
+gull_feng_pasek_2022_seymchan_schreibersite_corrosion,"Pyrophosphate and hypophosphate shares of dissolved P, SEY",0.20; 5.27,percent,"Table 2 SEY row, Yields columns",Rounded reported shares.
+goins_etal_1996_space_crop_nutrient_solution,Crop recipe P source and concentration,KH2PO4; 0.5,salt; mmol P/L,printed p. 3 Table 1,Soluble orthophosphate in a ground trial.
+spacevalue_lunar_schreibersite_phosphorus_route_2026,Contained phosphorus yield,0.154,kg P/kg schreibersite,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 32,Yield term uses elemental phosphorus row.
+spacevalue_lunar_schreibersite_phosphorus_route_2026,Phosphorus direct modeled value and ceiling,4577.02; 2500,USD/kg; kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 17,Chemical class and in-space agriculture rationale.
+spacevalue_lunar_schreibersite_phosphorus_route_2026,Schreibersite direct modeled value and ceiling,21465.60; 12500,USD/kg; kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 32,Structural class bulk route.
+,Orthophosphate-P at full dissolution sensitivity,0.109525,kg P/kg phase,0.154 times 0.7112,Assumes complete dissolution and SEY speciation only; not a measured feed-to-product yield.

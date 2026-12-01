@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_mars_surface_water_market_fixture_2026,Mars surface water utility,0.25,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 11,Scenario.
+spacevalue_mars_surface_water_market_fixture_2026,Mars surface water direct value,46373.721512056625,USD/kg H2O,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 11,Derived in-space value.
+spacevalue_mars_surface_water_market_fixture_2026,Water propellant allowance,11000,kg water/year,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 11,Shared class.
+oleson_etal_2024_compass_mars_propellant_water_options,Water stock,150,t H2O,"PDF pp. 2-3, abstract and mission concept","Traded delivery, subsurface ice and surface soil."
+oleson_etal_2024_compass_mars_propellant_water_options,Propellant output and duration,300; 20,t LO2/LCH4; Earth months,"PDF pp. 2-3, abstract",Production window distinct from stock delivery timing.
+oleson_etal_2024_compass_mars_propellant_water_options,Earth-delivered stock flights,-104; -78,months before ascent,PDF p. 3 mission concept,Not a recurring annual delivery commitment.
+oleson_etal_2024_compass_mars_propellant_water_options,Modeled garden-soil excavation,29000,t regolith,"PDF pp. 14-15, surface mining sections",Approximate modeled total for stock; 1% garden-soil water scenario.
+,Arithmetic mean water stock over propellant production window,90,t H2O/year,150 / (20/12),"Consumption-equivalent comparison only, not schedule."
+,Full allowance fraction of comparison mean,0.122222,fraction,11 / 90,Hypothetical full allocation to water.

@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+infinity_2026_nasa_lunar_fuel_cell_delivery,Fuel-cell stack delivered to Glenn,2,kW,Q3 2026 Company Update,Lunar regenerative fuel cell prototype
+usaspending_80nssc25c0453_rfc_development,NASA development award project rating,2,kW,PIID 80NSSC25C0453 description,SBIR Phase III R&D award
+srinivasan_et_al_1994_pemfc_space_electric_vehicle_dual_use_transfer_vol2,Separate low-loading PEM fuel-cell comparator,1.2,g Pt/kW,Printed p. 411,The historical test is not the contracted stack specification
+,Illustrative Pt stock using historical loading,2.4,g Pt,2 kW × 1.2 g/kW,Sensitivity only; actual stack chemistry and loading not disclosed by the delivery source
+spacevalue_lunar_surface_platinum_fixture_2026,Lunar Pt direct utility,0,fraction,"Lunar-surface fixture 1.22.1, platinum",Earth-return route
+spacevalue_lunar_surface_platinum_fixture_2026,Lunar Pt Earth-return price,11556.469252125979,USD/kg,"Lunar-surface fixture 1.22.1, platinum",After onward delivery cost
+spacevalue_lunar_surface_platinum_fixture_2026,Lunar Pt Earth-return allocation,170000,kg/year,"Lunar-surface fixture 1.22.1, platinum",Terrestrial market cap

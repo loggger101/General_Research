@@ -1,0 +1,6 @@
+source_id,item,value,unit,location_in_source,notes
+nasa_2020_gateway_logistics_services_award,Guaranteed logistics service missions per provider,2,missions/provider,"2020 release, contract paragraph","Contract service quantity, no annual cadence or bulk commodity specification"
+nasa_oig_2026_ml26_002_gateway_staging_shift,Artemis staging direction,permanent Moon base,,p. 1 Artemis reformulation paragraph,"June 24, 2026; shift from Gateway staging, no individual logistics contract disposition stated"
+spacevalue_cislunar_nrho_import_scenario_2026,Cislunar market destination,NRHO depot,,"catalog.py, destination description",Reference depot scenario
+spacevalue_cislunar_nrho_import_scenario_2026,Cislunar annual import scenario,100000,kg/year,"catalog.py, IN_SPACE_ANNUAL_DEMAND_KG",Concept anchors and judgment
+spacevalue_cislunar_nrho_import_scenario_2026,Cislunar shared propellant allocation,55000,kg/year,"fixture 1.22.1, water row",Scenario allocation

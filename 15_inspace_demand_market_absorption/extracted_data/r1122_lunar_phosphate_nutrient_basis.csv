@@ -1,0 +1,9 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_lunar_phosphate_fixture_2026,Merrillite modeled phosphorus fraction,0.202,kg P/kg mineral,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 43,Contained fraction used for upper-bound comparison.
+spacevalue_lunar_phosphate_fixture_2026,Chlorapatite modeled phosphorus fraction,0.178,kg P/kg mineral,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 44,Contained fraction used for upper-bound comparison.
+spacevalue_lunar_phosphate_fixture_2026,"Lunar direct price, both minerals",1240.8227809697237,USD/kg mineral,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv lines 43-44,0.03 utility and identical direct bulk value.
+spacevalue_lunar_phosphate_fixture_2026,"Lunar chemical ceiling, each row",2500,kg mineral/year,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv lines 43-44,Common class allocation displayed per row.
+goins_etal_1996_space_crop_nutrient_solution,Dissolved P in test recipe,0.5,mmol P/L,printed p. 3 Table 1,KH2PO4 salt in modified Hoagland solution.
+,Equivalent P concentration,15.487,mg P/L,0.5 times 30.974,Recipe concentration only.
+,"Contained P at full ceiling, merrillite",505,kg P/year,2500 times 0.202,Single-mineral upper bound before processing.
+,"Contained P at full ceiling, chlorapatite",445,kg P/year,2500 times 0.178,Single-mineral upper bound before processing.

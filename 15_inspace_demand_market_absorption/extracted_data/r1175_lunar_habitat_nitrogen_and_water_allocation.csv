@@ -1,0 +1,13 @@
+source_id,item,value,unit,location_in_source,notes
+lynch_et_al_2023_logistics_rates_beyond_leo,Crew size,2,people,Printed p. 17 Table 16,Nonregenerative ECLSS
+lynch_et_al_2023_logistics_rates_beyond_leo,Duration,14,days,Printed p. 17 Table 16,Notional lunar mission
+lynch_et_al_2023_logistics_rates_beyond_leo,Total water payload,113.7,kg,Printed p. 17 Table 18,Before carriers or packaging
+lynch_et_al_2023_logistics_rates_beyond_leo,Total nitrogen gas payload,17.1,kg,Printed p. 18 Table 20,0.1 leakage + 17.0 airlock represses
+lynch_et_al_2023_logistics_rates_beyond_leo,Total nitrogen with carriers,75.6,kg,Printed p. 18 Table 20,17.1 gas + 53.7 carrier + 4.8 bag
+nist_webbook_ammonia_molecular_weight,NH3 molecular weight,17.0305,g/mol,NIST Chemistry WebBook,Input to ideal feed conversion
+ciaaw_abridged_atomic_weight_nitrogen,N atomic weight,14.007,g/mol,CIAAW abridged atomic weights,Input to ideal feed conversion
+,Ideal NH3 feed equivalent,20.7911,kg,17.1 × 17.0305 / 14.007,Assumes complete nitrogen recovery; no ammonia offtake implied
+,Conditional water and ammonia mass for one mission,134.4911,kg,113.7 + ideal NH3 feed equivalent,Counterfactual shared-pool calculation
+spacevalue_lunar_surface_ammonia_market_fixture_2026,Lunar ammonia utility,0.6,fraction,"Lunar fixture 1.22.1, ammonia row",Modeled
+spacevalue_lunar_surface_ammonia_market_fixture_2026,Lunar ammonia direct price,28733.580820170202,USD/kg,"Lunar fixture 1.22.1, ammonia row",After processing
+spacevalue_lunar_surface_ammonia_market_fixture_2026;spacevalue_lunar_surface_water_market_fixture_2026,Shared lunar propellant allowance,27500,kg/year,"Lunar fixture 1.22.1, water and ammonia rows",One shared class

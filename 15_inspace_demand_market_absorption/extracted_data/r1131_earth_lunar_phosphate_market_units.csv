@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_phosphate_product_caps_replay_2026,Earth merrillite direct and selected values,0.10; 0.606,USD/kg mineral,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 29; cargo._phase_value,Selected price is 0.202 times elemental P at 3 USD/kg.
+spacevalue_phosphate_product_caps_replay_2026,Earth chlorapatite direct and selected values,0.10; 0.534,USD/kg mineral,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 30; cargo._phase_value,Selected price is 0.178 times elemental P at 3 USD/kg.
+spacevalue_phosphate_product_caps_replay_2026,Earth phosphate phase-key limits,1e15; 1e15,kg mineral/year,"cargo.market_table, phase_market_key and phase_market_kg replay",Separate keys merrillite and chlorapatite.
+spacevalue_phosphate_product_caps_replay_2026,Earth elemental P key and cap,1000000000.0,kg P/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 20; cargo helper replay,Separate phosphorus key.
+spacevalue_lunar_phosphate_fixture_2026,"Lunar phosphate selected value, each",1240.8227809697237,USD/kg mineral,lunar fixture lines 43-44; cargo._phase_value replay,Direct mineral value selected.
+spacevalue_lunar_phosphate_fixture_2026,Lunar phosphate phase-key limit,2500,kg/year,lunar fixture lines 43-44; cargo helper replay,Both share in-space chemical.
+spacevalue_lunar_schreibersite_phosphorus_route_2026,Lunar P phase-key limit,2500,kg/year,lunar fixture line 17; cargo helper replay,Also in-space chemical.
+,Earth mixed-mineral feed to reach P cap at ideal recovery,5263157894.736842,kg mineral/year,1e9 / ((0.202+0.178)/2),"Equal mass blend, ignores other P sources."
+,Lunar contained P from equal mix filling class ceiling,475,kg P/year,1250 times 0.202 plus 1250 times 0.178,Contained P within 2500 kg direct mineral delivery.

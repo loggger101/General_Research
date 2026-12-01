@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+lauretta_2024_bennu_in_the_laboratory,OREX-803079-0 classified particles,635,count,"p. 2475 and Fig. 18, p. 2476",SEM-EDS
+lauretta_2024_bennu_in_the_laboratory,Fe-rich material with variable S and Ni,13.2,% measured count,"p. 2475 and Fig. 18, p. 2476","Included in reported Fe,Ni-sulfide group"
+lauretta_2024_bennu_in_the_laboratory,Identified pyrrhotite,2.1,% measured count,"p. 2475 and Fig. 18, p. 2476",
+lauretta_2024_bennu_in_the_laboratory,Pentlandite,0.3,% measured count,"p. 2475 and Fig. 18, p. 2476",Approximate
+lauretta_2024_bennu_in_the_laboratory,"Combined Fe,Ni-sulfide phases",15.6,% measured count,"p. 2475 and Fig. 18, p. 2476",13.2 + 2.1 + 0.3
+,Pentlandite share of combined sulfide counts,1.9230769230769231,% sulfide count,"p. 2475 and Fig. 18, p. 2476",Computed from rounded inputs
+righter_2026_bennu_ten_aggregate_mineralogy,Pentlandite nickel,30.9–35.4,wt% Ni,"Mineral Chemistry, Table 4",Grain chemistry
+righter_2026_bennu_ten_aggregate_mineralogy,Pyrrhotite nickel,<1.48,wt% Ni,"Mineral Chemistry, Table 4",Grain chemistry
+,Catalog pentlandite allocation,30,% modeled sulfide mass,asteroid_catalog/mineralogy.py _SULFIDE_CI,Shared CI split

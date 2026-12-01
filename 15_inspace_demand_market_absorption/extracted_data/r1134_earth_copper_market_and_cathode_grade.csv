@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_earth_copper_market_fixture_2026,Earth model ceiling,23000000,t Cu/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 17,Mine-output scale proxy.
+spacevalue_earth_copper_market_fixture_2026,Fixture COMEX-linked live price,14.65633066298999,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 17,HG=F stored price.
+spacevalue_earth_copper_market_fixture_2026;worldbank_cmo_pink_sheet,Fixture World Bank fallback,14.508,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 17; November 2026 Pink Sheet,October monthly reference.
+icsg_2026_april_copper_mine_refined_usage,2025 world mine output,23197000,t contained Cu/year,p. 2 TOTAL row,April 2026 vintage.
+icsg_2026_april_copper_mine_refined_usage,2025 world refined production,28656000,t Cu/year,p. 2 TOTAL row,April 2026 vintage.
+icsg_2026_april_copper_mine_refined_usage,2025 world refined usage,28201000,t Cu/year,p. 2 TOTAL row,April 2026 vintage.
+cme_comex_copper_chapter_111_physical_grade,Physical copper grade,Grade 1 Electrolytic Copper Cathode,specification,"111101, p. 1",ASTM B115-00 or latest revision; approved brand.
+cme_comex_copper_chapter_111_physical_grade,Physical delivery lot,25000,lb,"111101, p. 1",2% tolerance.
+,Illustrative share of refined use,28201,t Cu/year,0.001 times 28201000,"Hypothetical 0.1% share, no buyer commitment."

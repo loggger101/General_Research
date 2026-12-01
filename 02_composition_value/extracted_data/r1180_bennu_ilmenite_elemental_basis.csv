@@ -1,0 +1,12 @@
+source_id,item,value,unit,location_in_source,notes
+righter_2026_bennu_ten_aggregate_mineralogy,FeO,40.7,wt%,"Table 3, OREX-803173-0-Ilm1",Reported total iron as FeO
+righter_2026_bennu_ten_aggregate_mineralogy,TiO2,48.8,wt%,"Table 3, OREX-803173-0-Ilm1",
+righter_2026_bennu_ten_aggregate_mineralogy,MnO,4.97,wt%,"Table 3, OREX-803173-0-Ilm1",
+righter_2026_bennu_ten_aggregate_mineralogy,Analytical total,95.4,wt%,"Table 3, OREX-803173-0-Ilm1",Unnormalized
+righter_2026_bennu_ten_aggregate_mineralogy,Particles with ilmenite,7,count,Mineral Chemistry,Out of 10; occurrence frequency
+righter_2026_bennu_ten_aggregate_mineralogy,Ilmenite grains analyzed by EMPA,1,count,Mineral Chemistry,Only one grain large enough
+,Contained iron,31.64,wt%,"Table 3, OREX-803173-0-Ilm1",FeO converted by atomic mass; no renormalization
+,Contained titanium,29.25,wt%,"Table 3, OREX-803173-0-Ilm1",TiO2 converted by atomic mass; no renormalization
+,Contained manganese,3.85,wt%,"Table 3, OREX-803173-0-Ilm1",MnO converted by atomic mass; no renormalization
+,Model iron,36.8,wt%,spacevalue/catalog.py ilmenite yields,Ideal FeTiO3
+,Model titanium,31.6,wt%,spacevalue/catalog.py ilmenite yields,Ideal FeTiO3

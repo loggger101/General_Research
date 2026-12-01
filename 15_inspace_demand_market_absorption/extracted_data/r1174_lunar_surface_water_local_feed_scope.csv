@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+colaprete_etal_2010_lcross_cabeus_water_ice,Cabeus impact-site water ice estimate,5.6,wt%,Printed p. 463 abstract,±2.9 percentage points; inferred from observable ejecta
+li_etal_2018_lunar_polar_exposed_water_ice,Cold traps exhibiting surface ice signatures,3.5,%,Abstract and Discussion,Approximate fraction in study; no mapping to subsurface inventory
+spacevalue_lunar_surface_water_market_fixture_2026,Lunar water direct utility,0.6,fraction,Lunar-surface fixture 1.22.1 water row,Scenario
+spacevalue_lunar_surface_water_market_fixture_2026,Lunar water direct price,28733.0968201702,USD/kg,Lunar-surface fixture 1.22.1 water row,After modeled processing
+spacevalue_lunar_surface_water_market_fixture_2026,Lunar water shared propellant allowance,27500,kg/year,Lunar-surface fixture 1.22.1 water row,Shared ceiling
+,Feed equivalent at central Cabeus grade,491071.43,kg/year,27500 / 0.056,Illustrative feed equivalence at 100% recovery; assumes full class allowance is water
+,Feed equivalents across reported Cabeus grade endpoints,323529–1018519,kg/year,27500 divided by 0.085 and 0.027,Same illustrative basis; does not bound mineable feed

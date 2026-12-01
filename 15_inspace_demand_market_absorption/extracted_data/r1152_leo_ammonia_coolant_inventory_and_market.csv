@@ -1,0 +1,7 @@
+source_id,item,value,unit,location_in_source,notes
+macatangay_2009_iss_liquid_ammonia_inventory,external active thermal control system inventory per loop,272,kg,p. 3,Coolant stock
+spacevalue_leo_ammonia_market_fixture_2026,ammonia utility,0.6,fraction,ammonia row,LEO
+spacevalue_leo_ammonia_market_fixture_2026,ammonia direct value,1330.442943569853,USD/kg,ammonia row,LEO
+spacevalue_leo_ammonia_market_fixture_2026,shared propellant allowance,275000,kg/year,ammonia row,Shared with water
+,two-loop charge equivalent,544,kg,2 × 272 kg,Illustrative complete fill
+,two-loop charge equivalents,505.5147058823529,fills/year,275000 kg/year divided by 544 kg,Scenario ceiling used as numerator. No replacement cadence inferred.

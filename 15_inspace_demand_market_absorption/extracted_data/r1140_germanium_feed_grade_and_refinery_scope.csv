@@ -1,0 +1,9 @@
+source_id,item,value,unit,location_in_source,notes
+tolcin_2025_usgs_2020_germanium_refinery_scope,2020 world refinery production excluding US,140000,kg Ge,Introduction and Table 1,"Metal and compounds from primary and recycled sources. Same magnitude as fixture, no claim of provenance."
+umicore_germanium_refinery_feed_grade_2026,Umicore stated minimum feed Ge grade,0.5,wt percent,Recycling and Refining,"Published intake threshold, not a universal market standard."
+umicore_germanium_refinery_feed_grade_2026,Recycled share of Umicore Ge feed,>50,percent,Recycling and Refining,"Customer and own scrap streams, includes closed-loop tolling."
+spacevalue_earth_germanium_feed_fixture_2026,Zone-refined reference price and Earth ceiling,2500; 140000,USD/kg Ge; kg Ge/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 9,Different endpoints from refinery feed grade.
+spacevalue_earth_germanium_feed_fixture_2026,Default FeNi germanium grade,40,mg Ge/kg alloy,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 41,Modeled trace fraction.
+,Concentration factor required,125,ratio,0.005/0.00004,Minimum grade comparison.
+,Ge in one tonne default alloy,40,g Ge,1000 times 40 mg/kg,Contained before separation.
+,Mass at 0.5 wt% grade with complete capture,8,kg feed per t alloy,0.040/0.005,Maximum concentrate mass that meets stated threshold at full recovery.

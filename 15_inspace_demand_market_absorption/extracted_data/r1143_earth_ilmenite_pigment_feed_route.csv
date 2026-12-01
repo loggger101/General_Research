@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+usgs_mcs2026_titanium_minerals_ilmenite_imports,2025 estimated ilmenite import unit value,300,USD/t concentrate,PDF p. 1 Salient Statistics and footnote 6,Landed duty-paid U.S. imports for consumption.
+usgs_mcs2026_titanium_minerals_ilmenite_imports,Domestic titanium mineral concentrate used by pigment producers,>95,percent,PDF p. 1 Domestic Production and Use,"Sector share, not demand for asteroid material."
+tronox_2025_ilmenite_pigment_feed_grades,Sulfate ilmenite grade band,44-56,wt percent TiO2,PDF p. 16 feedstock flow diagram,"Producer characterization, not acceptance specification."
+tronox_2025_ilmenite_pigment_feed_grades,Chloride ilmenite grade band,56-64,wt percent TiO2,PDF p. 16 feedstock flow diagram,Producer characterization.
+spacevalue_earth_titanium_sponge_route_fixture_2026,Modeled ilmenite contained Ti,0.316,kg/kg concentrate,Earth fixture line 46,Unpriced direct row.
+spacevalue_earth_titanium_sponge_route_fixture_2026,Titanium sponge reference,13,USD/kg Ti,Earth fixture line 18,Read with phase yield assumption.
+,Modeled TiO2 equivalent content,52.724,wt percent TiO2 equivalent,Ti share times TiO2 formula mass divided by Ti atomic mass,"Calculated assay basis, not mineral qualification."
+,Gross titanium contribution alone,4.108,USD/kg mineral,0.316 times 13,"Complete recovery at sponge reference, excludes Fe."
+,Gross titanium contribution / import comparator,13.693,ratio,4.108 divided by 0.30,Different physical products and terms.

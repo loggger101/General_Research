@@ -1,0 +1,7 @@
+source_id,item,value,unit,location_in_source,notes
+righter_2026_bennu_ten_aggregate_mineralogy,Niningerite grain locality,OREX-800150-12,sample ID,Figure 3,Discrete grains in the phyllosilicate matrix
+righter_2026_bennu_ten_aggregate_mineralogy,Magnesium in niningerite,20.4–29.7,wt% Mg,"Mineral Chemistry, Figure 3",Grain chemistry
+righter_2026_bennu_ten_aggregate_mineralogy,Manganese in niningerite,5.3–6.9,wt% Mn,"Mineral Chemistry, Figure 3",Grain chemistry
+,B sulfide pyrrhotite,0.035,fraction of body,reference/mineral_phases_detailed.csv B pyrrhotite,Catalog
+,B sulfide pentlandite,0.015,fraction of body,reference/mineral_phases_detailed.csv B pentlandite,Catalog
+,B sulfide niningerite,absent,catalog phase row,reference/mineral_phases_detailed.csv B accessory rows refining troilite,Absence from representation
