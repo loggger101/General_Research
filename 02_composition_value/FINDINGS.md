@@ -1112,3 +1112,17 @@ Extracted data in extracted_data/r1104_meteoritic_accessory_liberation_and_phosp
 - **righter_2026_bennu_ten_aggregate_mineralogy** (Table 3, two printed OREX-803165-0-Sp10 rows): the paired oxide assays give USD 3.47–3.59/kg phase using the same prices and unnormalized contained-element fractions. The spot-based sensitivity is about 31–33% below the ideal proxy. A saleable Earth product valuation requires processed grade, recovery and purchase terms.
 
 **Verdict.** Added the Earth value sensitivity to **rc-1097**. Extracted data in `extracted_data/r1183_bennu_chromite_earth_value_sensitivity.csv`.
+
+## R1199 — Ryugu sulfide assemblage and CI fallback scope (2026-12-01)
+
+- **harrison_etal_2025_ryugu_ci_sulfide_mineralogy** (pp. 506, 510 and 513): returned Ryugu material has predominantly pyrrhotite with minor pentlandite and cubanite. Pentlandite inclusions occur in approximately one-third of pyrrhotite grains in particles C0025-01 and C0103-02. The study reports no modal pyrrhotite-to-pentlandite mass split.
+- AsteroidCatalog `asteroid_catalog/mineralogy.py` at `1fe830e7b537d1ec99659820dc839255751db1e5` assigns `_SULFIDE_CI` 70% pyrrhotite and 30% pentlandite by modeled mass. The Ryugu observation supports the qualitative phase ordering but cannot set that modeled mass ratio.
+
+**Verdict.** Added the returned CI-like Ryugu comparator to open **rc-1094**. Its numeric mass replacement remains unresolved.
+
+## R1200 — Bennu phosphate and evaporite phase coverage (2026-12-01)
+
+- **mccoy_etal_2025_bennu_evaporite_brine** (pp. 1072–1077): returned Bennu particles contain Mg,Na phosphate, Na-rich carbonates, sodium sulfate, halite and sylvite, and sodium fluoride. The paper reports occurrence and textures, while its bulk-XRD recap quantifies sulfides, magnetite and carbonates only.
+- AsteroidCatalog `reference/mineral_phases_detailed.csv` at `1fe830e7b537d1ec99659820dc839255751db1e5` lists no phosphate, sulfate, chloride or fluoride B-type phase. The returned observations do not provide a representative modal abundance or a recoverable-product yield.
+
+**Verdict.** Open **rc-1105** for B-type detailed-phase coverage. No modeled mass or valuation change is supported.

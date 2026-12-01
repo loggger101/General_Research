@@ -1,4 +1,7 @@
 # Research log
+- **Round 1200** (2026-12-01): Added returned Bennu evaporite and phosphate evidence and opened rc-1105 for B-type detailed-phase coverage without assigning an unsupported bulk mass or product value.
+- **Round 1199** (2026-12-01): Added returned CI-like Ryugu sulfide assemblage evidence to rc-1094; it corroborates pyrrhotite dominance but leaves the modeled pentlandite mass split unmeasured.
+- **Round 1198** (2026-12-01): Added the human-Mars ascent oxygen mass and atmospheric production cadence to rc-1104, distinguishing local oxidizer from Spacevalue’s all-commodity Mars-surface import ceiling.
 - **Round 1197** (2026-12-01): Added final MOXIE measurements as a Mars surface oxygen supply comparator. Opened rc-1104 for local supply and residual import scope.
 - **Round 1196** (2026-12-01): Added the NASA lunar outpost water recovery balance to rc-1103 and quantified its sensitivity to modeled trash water recovery.
 - **Round 1195** (2026-12-01): Added the lunar outpost trade study’s high-pressure EVA budget and four-person oxygen case to rc-1103.
