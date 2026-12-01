@@ -1029,3 +1029,10 @@ Extracted data in extracted_data/r1114_palladium_market_and_destination_routes.c
 - Spacevalue `spacevalue/catalog.py` at `008f8a82b55c574cb99802485f9a1c07c26ea6f0` has no standalone Mars oxygen product. The experiment demonstrates a competing local feed route. Residual imported oxygen requires a sustained capacity and a product specification matched to the buyer.
 
 **Verdict.** Open **rc-1104** for atmospheric supply scope. Extracted data in `extracted_data/r1197_mars_moxie_local_oxygen_supply.csv`.
+
+## R1198 — Mars ascent oxygen scale and local atmospheric production (2026-12-01)
+
+- **hoffman_etal_2022_moxie_human_mars_scale** (Science Advances 8:eabp8636, “Why ISRU and why MOXIE?”): a six-person oxygen-methane Mars ascent vehicle is estimated at about 50 t total mass, including about 31 t oxygen and 9 t methane. The authors describe a MOXIE-like plant producing 2–3 kg O2/hour through the 26-month predeployment cycle as sufficient to supply ascent oxygen.
+- Spacevalue `spacevalue/catalog.py` at `008f8a82b55c574cb99802485f9a1c07c26ea6f0` sets a 20,000 kg/year Mars-surface ceiling across all imported commodities. The study treats ascent oxygen as local atmospheric production and the single mission’s oxygen mass exceeds that general annual import proxy. It does not establish a buyer for imported asteroid-derived oxygen.
+
+**Verdict.** Added human-mission scale and buyer scope to **rc-1104**. Extracted data in `extracted_data/r1198_mars_ascent_oxygen_scale.csv`.

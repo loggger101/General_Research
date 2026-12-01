@@ -402,6 +402,7 @@ _Backings: AsteroidCatalog material fractions and spacevalue `catalog.py` minera
 | jarmak_etal_2024_psyche_water_hydroxyl | T1 | Jarmak et al., Psyche hydration | abstract read | OH and molecular-water limit |
 | asteroidcatalog_zero_water_scope_record_2026 | T4 | AsteroidCatalog zero water convention | pinned code read | credited bulk water |
 | righter_2026_bennu_ten_aggregate_mineralogy | T1 | Righter et al. Bennu aggregate mineralogy | read, not hosted | Bennu sulfide grain chemistry |
+| mccoy_etal_2025_bennu_evaporite_brine | T1 | McCoy et al., Bennu evaporites | read, not hosted | B detailed phase coverage |
 
 ## Domain 3 — Δv budgets and propulsion performance tables
 
@@ -1692,6 +1693,7 @@ _Backings: spacevalue `catalog.py` `IN_SPACE_UTILITY` (market side), `IN_SPACE_A
 | johnson_etal_2025_cryofill_boiloff_test | T1 | Johnson et al., CryoFILL boil-off | read, not hosted | passive oxygen loss |
 | chen_sweterlitsch_2022_lunar_life_support_oxygen | T1 | Chen and Sweterlitsch, lunar life support oxygen | read, not hosted | crew oxygen demand |
 | nasa_2023_moxie_completed_oxygen_runs | T1 | NASA, final MOXIE oxygen output | read, not hosted | local Mars oxygen |
+| hoffman_etal_2022_moxie_human_mars_scale | T1 | Hoffman et al., human-scale MOXIE | read, not hosted | Mars ascent oxygen scale |
 ## Domain 16 — Reliability, learning curves & hardware service life
 
 _Backings: `operational_costs.csv` launch reliability, spacecraft MTBF, mining success and growth, rig life, trips and salvage rows; `calc.py` `learning_curve_rate`._
