@@ -706,3 +706,326 @@ Extracted data in extracted_data/r1114_palladium_market_and_destination_routes.c
 
 - `spacevalue_lunar_carbon_fixture_2026`, line 33, describes “Amorphous / graphitic carbon” and assigns lunar-surface utility 0.40, direct value USD 19,078.79/kg and a 2,500 kg/year chemical ceiling.
 - `haggerty_etal_2025_carbothermal_carbon_recycle`, printed pp. 2–3, Eq. 4 and Fig. 1, shows methane “fed back into the carbon reactor for recycling” with zero net stoichiometric carbon consumption. The paper describes carbon losses in earlier hardware but gives no recurring solid-carbon purchase quantity. If 1% of circulating carbon were lost, 2,500 kg/year of make-up would imply 250,000 kg/year of gross carbon circulation before any startup fill. rc-1038 records the buyer carrier and make-up demand gap. Extracted data in `extracted_data/r1120_lunar_carbon_recycle_and_makeup.csv`.
+
+## R1121 — Lunar copper conductor and grid procurement scope (2026-11-30)
+
+- `spacevalue_lunar_copper_fixture_2026`, line 7, exports 0.70 utility, USD 33,543.06/kg direct value and 12,500 kg/year of structural allocation for lunar copper.
+- `thomas_granger_csank_2023_lunar_microgrid_cable`, p. 3 Table 1, models “Copper” with “ETFE (Tefzel)” insulation, 10–14 AWG and 2–5 km links. `barth_pike_2022_lunar_fission_power_transmission`, p. 4 Fig. 3, shows a “40 kW, 3 km, 95% efficient aluminum conductor DC cable” design. The studies give cable configurations under different electrical requirements and no recurring refined-copper purchases. rc-1039 records product qualification, conductor substitution and procurement schedule. Extracted data in `extracted_data/r1121_lunar_copper_cable_product.csv`.
+
+## R1122 — Lunar phosphate mineral and soluble nutrient basis (2026-11-30)
+
+- `spacevalue_lunar_phosphate_fixture_2026`, lines 43–44, exports 0.03 utility, USD 1,240.82/kg direct value and a 2,500 kg/year chemical allocation on each lunar phosphate mineral row. At that ceiling the modeled fractions imply 505 kg P in merrillite or 445 kg P in chlorapatite before recovery, considered one mineral at a time.
+- `goins_etal_1996_space_crop_nutrient_solution`, printed p. 3 Table 1, gives “0.5 mM P” supplied as KH2PO4 in a modified Hoagland solution. The test gives a dissolved nutrient recipe and does not establish lunar crop system replenishment, mineral dissolution or procurement. rc-1040 records the product specification and net nutrient demand gap. Extracted data in `extracted_data/r1122_lunar_phosphate_nutrient_basis.csv`.
+
+## R1123 — Phosphate formula yields and measured grain composition (2026-11-30)
+
+- `lewis_jones_2016_l_chondrite_phosphate_chemistry`, Tables 3 and 4, reports sample means in the “P2O5” row of 40.5–41.0 wt% for apatite and 45.5–45.8 wt% for merrillite. Using `prohaska_etal_2022_iupac_olivine_atomic_weights`, Table 1, the reported oxide equivalents convert to about 17.68–17.89 and 19.86–19.99 wt% elemental P, respectively.
+- `spacevalue_lunar_phosphate_fixture_2026`, lines 43–44, assigns 0.202 kg P/kg merrillite and 0.178 kg P/kg chlorapatite. The ideal formula-derived fractions round to the stated values. The grain measurements support their order of magnitude as contained P and do not establish recovery. rc-1041 records formula and analogue provenance. Extracted data in `extracted_data/r1123_phosphate_formula_and_grain_composition.csv`.
+
+## R1130 — Schreibersite and the lunar orthophosphate product (2026-11-30)
+
+- `gull_feng_pasek_2022_seymchan_schreibersite_corrosion`, Table 2 “Yields (%)”, reports 71.12% orthophosphate and 23.40% phosphite of dissolved P in SEY after eight years of meteorite corrosion. `goins_etal_1996_space_crop_nutrient_solution`, printed p. 3 Table 1, uses KH2PO4 at “0.5 mM P” in a crop growth test.
+- `spacevalue_lunar_schreibersite_phosphorus_route_2026` assigns 0.154 kg contained P/kg schreibersite. The breakdown route uses the elemental phosphorus price with an agricultural utility rationale. Complete dissolution at the SEY product split would give 0.109525 kg orthophosphate-P/kg nominal phase as a sensitivity. The experiment measures the dissolved species split and does not verify this phase-to-product recovery or a qualified fertilizer. rc-1048 records the product speciation gap. Extracted data in `extracted_data/r1130_schreibersite_phosphorus_speciation.csv`.
+
+## R1131 — Phosphate sale routes and market units (2026-11-30)
+
+- `spacevalue_phosphate_product_caps_replay_2026`, Earth fixture lines 20 and 29–30 and cargo helper replay, selects USD 0.606/kg for merrillite and USD 0.534/kg for chlorapatite from the elemental yield terms. Each retains its own 1e15 kg/year mineral key. The separate phosphorus key has a 1e9 kg/year ceiling. At ideal yield, an equal mass mixture reaches that elemental ceiling at 5.263e9 kg/year of feed.
+- `spacevalue_lunar_phosphate_fixture_2026` and `spacevalue_lunar_schreibersite_phosphorus_route_2026`, lunar fixture lines 17 and 43–44, place the two directly priced minerals and elemental phosphorus in “in-space chemical” at 2,500 kg/year. An equal mass mineral blend that fills that allocation contains 475 kg P before recovery. rc-1049 records the selected product and market mass basis gap. Extracted data in `extracted_data/r1131_earth_lunar_phosphate_market_units.csv`.
+
+## R1132 — Earth nickel throughput and physical delivery grade (2026-11-30)
+
+- `spacevalue_kamacite_earth_yield_fixture_2026` records a 3.9 million t/year Earth nickel ceiling, matching 2025 estimated mine output from `usgs_mineral_commodity_summaries_2026`. `insg_2026_october_primary_nickel_market`, p. 1, gives “primary nickel production” of 3.875 Mt and “primary nickel usage” of 3.577 Mt in 2025. Its October 2026 forecasts are 3.868 and 3.849 Mt, respectively. An illustrative 0.1% of the forecast usage is 3,849 t/year.
+- `lme_primary_nickel_good_delivery_2026`, physical contract quality and shape terms, lists “min 99.80% purity” for the ASTM route or GB/T Ni9990, specified shapes and approved brands for physical delivery. Mine output and primary use do not establish the qualified nickel volume any buyer would accept from an asteroid supplier. rc-1050 records the grade and market scope. Extracted data in `extracted_data/r1132_earth_nickel_market_and_grade.csv`.
+
+## R1133 — Earth cobalt refined metal market and delivery grade (2026-11-30)
+
+- `spacevalue_cobalt_earth_ceiling_fixture_2026` exports a 310,000 t/year Earth limit and USD 33/kg LME cash reference. The limit matches 2025 estimated mine output from `usgs_mcs2026_cobalt_chapter`. `cobalt_institute_2026_cobalt_market_report_2025`, printed p. 3, reports total demand of 276 kt and supply of 295 kt, including 270 kt mined. Printed p. 17 Fig. 7, “Share of refined cobalt by product type”, shows 241 kt refined output with 32% metal, implying about 77 kt metal output.
+- `lme_cobalt_physical_delivery_grade_2026`, physical contract quality terms, specifies “a minimum of 99.8% purity”, approved brands and a one-tonne lot size. The model limit is roughly four times the 2025 refined-metal production comparator. Production and exchange specifications establish no asteroid cobalt purchase volume. rc-1051 records the market segment and buyer grade gap. Extracted data in `extracted_data/r1133_earth_cobalt_refined_product_market.csv`.
+
+## R1134 — Earth copper refined use and cathode acceptance (2026-11-30)
+
+- `icsg_2026_april_copper_mine_refined_usage`, p. 2 “TOTAL” row, gives 2025 mine output 23.197 Mt, refined production 28.656 Mt and refined usage 28.201 Mt in the April 2026 release. `spacevalue_earth_copper_market_fixture_2026` uses a 23 Mt/year mine-output scale and a stored HG=F price of USD 14.65633/kg; the USD 14.508/kg fallback comes from `worldbank_cmo_pink_sheet`.
+- `cme_comex_copper_chapter_111_physical_grade`, p. 1 Rule 111101, requires “Grade 1 Electrolytic Copper Cathode”, an approved brand and a 25,000 lb lot with 2% tolerance. Refined usage and contract qualification establish no asteroid copper purchase volume. rc-1052 records buyer-product and market scope. Extracted data in `extracted_data/r1134_earth_copper_market_and_cathode_grade.csv`.
+
+## R1135 — Earth silver recycling, demand and physical grade (2026-11-30)
+
+- `spacevalue_earth_silver_market_fixture_2026` exports 26,000 t/year as the Earth silver ceiling, matching 2025 estimated mine output from `usgs_mcs2026_silver_chapter`. `metals_focus_2026_world_silver_supply_demand`, PDF p. 67 Appendix 1, gives 2025 output of 26,331 t mined and 6,145 t recycled, with total supply of 33,914 t and demand of 35,166 t. Industrial demand totals 20,446 t and “Coin & Net Bar Demand” totals 6,770 t.
+- `cme_comex_silver_chapter_112_physical_grade`, p. 1 Rule 112101, specifies “minimum of 999 fineness”, approved brand and a nominal 5,000 troy oz contract lot. Existing market throughput and exchange requirements do not establish an incremental sale volume for asteroid silver. rc-1053 records product and buyer scope. Extracted data in `extracted_data/r1135_earth_silver_market_and_delivery_grade.csv`.
+
+## R1136 — Earth gold demand segments and physical delivery (2026-11-30)
+
+- `spacevalue_earth_gold_market_fixture_2026` exports a 3,300 t/year Earth gold ceiling from estimated mine output in `usgs_mineral_commodity_summaries_2026`. `world_gold_council_2026_full_year_2025_flows`, Table 1 “Gold supply and demand by sector”, estimates 3,671.6 t mined, 1,404.3 t recycled and 5,002.3 t total demand in 2025. Investment accounts for 2,175.3 t, jewellery fabrication 1,638.0 t, central banks and other institutions 863.3 t, and technology 322.8 t.
+- `cme_comex_gold_chapter_113_physical_grade`, p. 1 Rule 113101, requires a “minimum of 995 fineness” and approved brands for physical settlement of the nominal 100 troy oz gold contract. The sector totals do not establish incremental uptake for asteroid gold. rc-1054 records physical grade and buyer scope. Extracted data in `extracted_data/r1136_earth_gold_demand_segments_and_grade.csv`.
+
+## R1137 — Earth molybdenum contained mass and technical oxide (2026-11-30)
+
+- `imoa_2026_molybdenum_2025_first_use`, April 1 release and “First use of new molybdenum”, reports 672.6 million lb of new production and 304,700 t Mo of first use in 2025. `imoa_technical_molybdenum_oxide_product`, Roasting, says technical oxide typically contains “a minimum of 57% molybdenum, and less than 0.1% sulfur”.
+- `spacevalue_molybdenum_earth_product_fixture_2026` exports USD 44 per contained kg Mo, a 260,000 t/year ceiling and 7 ppm Mo in default nickel-iron. At 57% Mo the quote corresponds to USD 25.08/kg physical product. One tonne of model alloy contains 7 g Mo, equivalent to 12.28 g of the 57% product at complete recovery. The grade and first-use comparators establish no asteroid-feed recovery or purchases. rc-1055 records product mass and buyer scope. Extracted data in `extracted_data/r1137_molybdenum_technical_oxide_market.csv`.
+
+## R1138 — Earth tungsten APT product and procurement units (2026-11-30)
+
+- `smm_2026_11_05_tungsten_apt_price` reported USD 2,800/mtu midpoint for CIF Rotterdam 88.5% APT on November 5. `spacevalue_earth_tungsten_apt_fixture_2026` normalizes to USD 353.10/kg W, uses 81,000 t/year as a market ceiling and assigns 1 ppm W to nickel-iron. At 88.5 wt% WO3 equivalent the midpoint is USD 247.80/kg physical APT. A tonne of modeled alloy contains 1 g W, equivalent to about 1.42 g APT at complete recovery and benchmark grade.
+- `elmet_dla_tungsten_offtake_agreement_2026`, printed p. 3 A.1.2.2, gives “Minimum: $150,000,000.00 (guaranteed)” and a USD 2 billion maximum for cumulative orders, with price set at delivery order issuance. The public Table 1 quantities are redacted. Contract products are tungsten ores and concentrates and sodium tungstate. rc-1056 records the benchmark product and order-based buyer scope. Extracted data in `extracted_data/r1138_tungsten_apt_mass_and_procurement.csv`.
+
+## R1139 — Earth rhenium pellet and secondary supply scope (2026-11-30)
+
+- `usgs_mcs2026_rhenium_chapter`, World Mine Production and Reserves and Events, Trends, and Issues, estimates 81 t primary and 20–25 t secondary production in 2025. The secondary estimate excludes rhenium from spent catalysts “retained in a closed-loop system”. `rhenium_alloys_2026_pellet_product_grades`, Rhenium Pellets, offers “99.99% and 99.9% pure on a metals basis”.
+- `spacevalue_rhenium_earth_product_fixture_2026` uses a USD 1,500/kg metal-pellet reference, 62 t/year ceiling and 0.3 ppm Re in default nickel-iron. One tonne of modeled alloy contains 0.3 g Re, worth USD 0.45 at the fixture reference at full recovery and qualified grade. The supply estimates and producer specification establish no asteroid-feed recovery or purchases. rc-1057 records pellet and secondary-market boundaries. Extracted data in `extracted_data/r1139_rhenium_pellet_grade_and_secondary_supply.csv`.
+
+## R1140 — Earth germanium refinery intake and market scope (2026-11-30)
+
+- `umicore_germanium_refinery_feed_grade_2026`, Recycling and Refining, accepts material containing “at least 0.5% germanium” and says more than 50% of its Ge feed is recycled. The page describes both customer tolling and internal scrap recovery. `tolcin_2025_usgs_2020_germanium_refinery_scope`, Introduction and Table 1, estimates 140,000 kg refinery output in 2020 outside the United States, including recycled material. That historical figure matches the magnitude of `spacevalue_earth_germanium_feed_fixture_2026` without establishing the fixture source.
+- `spacevalue_earth_germanium_feed_fixture_2026` uses a USD 2,500/kg zone-refined quote and 40 ppm Ge in default nickel-iron. Matching the stated intake grade requires 125-fold enrichment. At full capture, 40 g contained Ge/t alloy supports at most 8 kg of feed at that threshold. The intake statement does not establish payment, recovery or availability to an asteroid supplier. rc-1058 records the feed and refined product boundary. Extracted data in `extracted_data/r1140_germanium_feed_grade_and_refinery_scope.csv`.
+
+## R1141 — Earth gallium primary and high-purity product scope (2026-11-30)
+
+- `spacevalue_earth_gallium_market_fixture_2026` uses 760,000 kg/year and USD 500/kg high-purity reference price, with 20 ppm contained Ga in default nickel-iron. `usgs_mineral_commodity_summaries_2025`, Gallium p. 75, reports “about 320,000 kilograms” of high-purity refined production for 2024 and separate capacity estimates. The model limit is 2.375 times that refined output. `usgs_mcs2026_gallium_chapter`, p. 83 world total, estimates 900,000 kg low-purity primary output for 2025.
+- `nichia_high_purity_gallium_product_2026`, High-purity Gallium product table, specifies “6N (99.9999%)” and “7N (99.99999%)” metal. One tonne of modeled nickel-iron has 20 g Ga before purification. The listed grade and production figures establish no asteroid feed recovery or purchaser throughput. rc-1059 records the market-product basis. Extracted data in `extracted_data/r1141_gallium_primary_and_high_purity_scale.csv`.
+
+## R1142 — Earth titanium sponge buyer qualification (2026-11-30)
+
+- `midhani_2025_grade_ii_titanium_sponge_eoi`, Invitation to Tender and Annexure I, solicits a 1,500 kg “TITANIUM SPONGE GRADE – II UNWROUGHT” lot against a separately stated annual requirement of about 600 t. Annexure I specifies Kroll manufacture, vacuum distillation and at most 0.060 wt% oxygen. The document is an expression of interest.
+- `spacevalue_earth_titanium_sponge_route_fixture_2026` uses a USD 13/kg sponge reference and a 320,000 t/year ceiling. `usgs_mcs2026_titanium_chapter`, printed p. 197, estimates 370,000 t of 2025 sponge output. The 0.316 and 0.352 kg/kg model Ti fractions imply 4.75 t ilmenite or 4.26 t perovskite for the EOI lot at full recovery into qualifying sponge. The source provides a buyer specification and planning quantity, with no evidence for qualification of asteroid feed. rc-1060 records the product and intake gap. Extracted data in `extracted_data/r1142_earth_titanium_sponge_qualification.csv`.
+
+## R1143 — Earth ilmenite pigment-feed comparator (2026-11-30)
+
+- `usgs_mcs2026_titanium_minerals_ilmenite_imports`, PDF p. 1 and footnote 6, estimates USD 300/t landed duty-paid import value for ilmenite in 2025 and reports that “More than 95%” of domestic titanium mineral concentrate use went to pigment producers. `tronox_2025_ilmenite_pigment_feed_grades`, PDF p. 16, shows “Sulfate (SP) ilmenite” at 44–56 wt% TiO2 and chloride grade at 56–64 wt%.
+- `spacevalue_earth_titanium_sponge_route_fixture_2026` exports 0.316 kg Ti/kg ilmenite and USD 13/kg Ti sponge. The phase is about 52.72 wt% TiO2 equivalent by formula conversion, within the listed sulfate band. The model credits USD 4,108/t of gross titanium contribution before recovery, versus the USD 300/t landed concentrate comparator. Neither grade arithmetic nor the aggregate import value establishes a transaction for asteroid ilmenite. rc-1061 records the alternative product route and evidence gap. Extracted data in `extracted_data/r1143_earth_ilmenite_pigment_feed_route.csv`.
+
+## R1144 — Mars silicate product and local regolith competition (2026-11-30)
+
+- `nasa_2014_hidh_mars_regolith_shielding`, printed p. 537 Fig. 6.8-13 and discussion, cites diminishing shielding effectiveness after “about 20 g/cm²” of local Mars regolith in a modeled habitat. `spacevalue_mars_surface_silicates_fixture_2026` exports 0.02 utility, USD 3,520.11/kg direct value and a 3,000 kg/year shielding allocation. The allocated mass covers 15 m2 at 20 g/cm2 by mass alone.
+- `chow_etal_2017_mars_regolith_compaction`, pp. 1 and 4, found roughly 30–50 MPa flexural strength in dried Mars-1a compacted in ambient conditions, with “Nanoparticulate iron oxide” identified as the bonding agent. Neither material comparison establishes qualification, installed cost or recurring demand for asteroid silicates. rc-1062 records the installation and local-material gap. Extracted data in `extracted_data/r1144_mars_silicates_local_regolith_comparator.csv`.
+
+## R1145 — Mars sulfur binder and local elemental sulfur (2026-11-30)
+
+- `wan_wendner_cusatis_2016_mars_sulfur_concrete`, preprint Conclusions, identifies “50% sulfur and 50% Martian soil simulant” as the preferred lab mix. `nasa_2024_curiosity_convict_lake_elemental_sulfur`, PIA26307, reports that APXS found “the crystalline material is elemental sulfur” at Convict Lake. The observation supplies no accessible quantity or recovery rate.
+- `spacevalue_mars_sulfur_and_troilite_fixture_2026` assigns elemental sulfur 0.05 utility, USD 9,109.37/kg and a 1,000 kg/year chemical allowance. An illustrative 50 wt% binder scenario converts the allowance to 2,000 kg of mix. At 0.365 kg S per kg modeled troilite, filling the allowance requires 2.74 t of that phase before processing losses. rc-1063 records qualified binder, local availability and project demand. Extracted data in `extracted_data/r1145_mars_sulfur_binder_and_local_supply.csv`.
+
+## R1146 — Mars-orbit water lots and moon supply (2026-11-30)
+
+- `palaszewski_2021_mars_moons_propellant_scenarios`, PDF p. 6, uses “approximately 100 MT of water” for 78 t of hydrolox in a Mars Base Camp lander example. The study uses the water batch as a design guide and explores moon water grades from 1e-5 to 1e-1 mass fraction as assumptions. `fraeman_etal_2014_phobos_deimos_metal_oh`, abstract, reports “a 2.8 μm metal–OH absorption present on both moons” without an extractable water estimate.
+- `spacevalue_mars_orbit_water_market_fixture_2026` gives Mars-orbit water 1.00 utility, USD 8,951.10/kg direct value and a 33,000 kg/year shared propellant allocation. The 100 t architecture batch equals 3.03 years at that allocation with no other buyers or losses. Neither study establishes orbital purchase cadence or competing supplier throughput. rc-1064 records buyer lot, local sourcing and orbit scope. Extracted data in `extracted_data/r1146_mars_orbit_water_lot_and_local_supply.csv`.
+
+## R1147 — Mars-surface water stock and propellant plant demand (2026-11-30)
+
+- `oleson_etal_2024_compass_mars_propellant_water_options`, PDF pp. 2–3, designs 300 t of LOX/methane production in 20 months, with a “150 t of water stock” traded between Earth delivery, subsurface ice and surface soil. The delivered case stages the water before propellant production.
+- `spacevalue_mars_surface_water_market_fixture_2026` gives 0.25 water utility, USD 46,373.72/kg direct value and an 11,000 kg/year propellant allocation. Spreading the design stock over the propellant production window gives a 90 t/year water equivalent, with the model allocation equal to 12.2% of that comparator. The modeled stock and production period establish no recurring purchases or local-water operating cost. rc-1065 records the stock, intake and competing supply gap. Extracted data in `extracted_data/r1147_mars_surface_compass_water_balance.csv`.
+
+## R1148 — Mars CO2 intake and supplemental import scope (2026-11-30)
+
+- `oleson_etal_2024_compass_mars_propellant_water_options`, PDF p. 5, uses “atmospheric CO2” and water to produce methane at about 4.6 kg/h. The rate represents 12.65 kg CO2-equivalent/h incorporated into methane at ideal carbon conversion. `reeves_2016_ksc_marco_polo_co2_module_demonstration` reports an 88 g/h CO2 collection test on a separate ground demonstrator.
+- `spacevalue_mars_surface_co2_market_fixture_2026` assigns Mars CO2 0.02 utility, USD 3,523.20/kg and 1,000 kg/year in the shared chemical class. Using the entire allowance as chemically available feed would support at most 363.6 kg of methane or 79.1 hours at the design rate. The studies do not establish a shortfall in locally collected CO2 or a purchase rate. rc-1066 records intake conditions and residual demand. Extracted data in `extracted_data/r1148_mars_co2_plant_intake_and_market.csv`.
+
+## R1149 — Mars habitat ammonia and the propellant allocation (2026-11-30)
+
+- `masangkay_sweterlitsch_frahlman_2026_supplying_nitrogen_moon_mars_ices2026_238`, printed p. 14 Table 5 “Air save” and “No air save” rows, gives 119–729 kg and 1,092–4,620 kg N2 per Mars surface mission. With the ideal NH3 conversion from `nist_webbook_ammonia_molecular_weight` and `ciaaw_abridged_atomic_weight_nitrogen`, the maxima require 886 and 5,617 kg NH3.
+- `spacevalue_mars_surface_water_market_fixture_2026` and `spacevalue_mars_surface_ammonia_market_fixture_2026` resolve to the same “in-space propellant” market at 11,000 kg/year. Charging either ideal habitat maximum against one year leaves 10,114 or 5,383 kg for water if each is the sole other buyer. The paper gives habitat nitrogen requirements and does not establish an ammonia purchase or timing. rc-1067 records the end-use and shared allocation boundary. Extracted data in `extracted_data/r1149_mars_habitat_ammonia_propellant_pool.csv`.
+
+## R1150 — LEO water flight use and market throughput (2026-11-30)
+
+- `iss_national_lab_2023_furphy_water_transfer` reports a Furphy tanker “filled with three gallons of water” and a successful in-station transfer between tanks. The three gallons describe initial inventory. `momentus_2023_vigoride5_water_met_first_orbit_raise` reports Vigoride-5 raised orbit using “distilled water as propellant”.
+- `spacevalue_leo_water_market_fixture_2026` assigns LEO water 1.00 utility, USD 2,351.96/kg direct value and a 275,000 kg/year shared propellant allocation. Assuming U.S. gallons and water density of about 1 kg/L, the annual model allocation represents about 24,200 initial Furphy inventories by mass. The demonstrations establish flight handling and use without purchaser uptake or replenishment schedules. rc-1068 records product, compatible buyer and cadence requirements. Extracted data in `extracted_data/r1150_leo_water_flight_and_buyer_scale.csv`.
+
+## R1151 — LEO nickel-iron feed qualification and print scale (2026-11-30)
+
+- `esa_2022_iss_metal_printer_316l_specimen`, p. 4, specifies “Stainless Steel 316L” for the specimen. `esa_2024_iss_metal_printer_flight_demonstration` describes stainless-steel wire feed and four planned prints of less than 250 g each, with two to four weeks per print. ESA reported the first full part in September 2024.
+- `spacevalue_leo_nickel_iron_market_fixture_2026` assigns LEO nickel-iron 0.70 utility, USD 1,558.08/kg direct value and a 125,000 kg/year shared structural allowance. The declared 90% Fe, 9% Ni and 0.5% Co assay leaves 316L wire qualification and conversion yield unresolved. The model allowance exceeds 125,000 planned four-print batches by finished mass alone. rc-1069 records feed qualification and buyer throughput. Extracted data in `extracted_data/r1151_leo_nickel_iron_wire_and_print_scale.csv`.
+
+## R1152 — LEO ammonia coolant stock and market allocation (2026-11-30)
+
+- `macatangay_2009_iss_liquid_ammonia_inventory`, p. 3, lists “Per loop: 272kg (600lbs)” for the ISS External Active Thermal Control System. Two such charges total 544 kg of coolant inventory.
+- `spacevalue_leo_ammonia_market_fixture_2026` assigns LEO ammonia 0.60 utility, USD 1,330.44/kg direct value and the same 275,000 kg/year propellant allocation as `spacevalue_leo_water_market_fixture_2026`. Allocating the full ceiling to coolant would represent about 506 two-loop fill equivalents per year by mass. The cited inventory establishes the size of a fill. Annual procurement and recharge cadence remain unverified. rc-1070 records buyer use and throughput. Extracted data in `extracted_data/r1152_leo_ammonia_coolant_inventory_and_market.csv`.
+
+## R1153 — LEO silicates and finished debris shielding (2026-11-30)
+
+- `cline_davis_resendez_aston_2025_basalt_mmod_fabric`, PDF p. 1 abstract, evaluated basalt fabric, described as “glass fiber made from melting volcanic rocks,” as a Nextel substitute in micrometeoroid and orbital debris shields. The stuffed Whipple tests showed “conflicting results depending on the geometric scale of the tests.”
+- `spacevalue_leo_silicates_market_fixture_2026` assigns bulk LEO silicates 0.25 utility, USD 432.72/kg and a 75,000 kg/year shared shielding allocation. The tests address fabricated material in specific shield configurations. Asteroid feed suitability, conversion yield, installed shield qualification and buyer volume remain unverified. rc-1071 records the debris-shield product basis. Extracted data in `extracted_data/r1153_leo_silicates_mmod_product.csv`.
+
+## R1154 — LEO carbon dioxide and onboard Sabatier feed (2026-11-30)
+
+- `barta_anderson_lange_2015_iss_eclss_co2_mass_flow`, PDF p. 5 (slide 4), shows the “ISS ECLSS” three-person, one-year mass flow. Crew-generated CO2 totals 1,139 kg. The removal assembly sends 617 kg to the Sabatier reactor and vents 522 kg. Oxygen generation supplies 112 kg of hydrogen to the reactor. The illustrated flow includes zero imported CO2.
+- `spacevalue_leo_co2_market_fixture_2026` assigns LEO CO2 0.30 utility, USD 563.56/kg and a 25,000 kg/year shared chemical allowance. That allocation is about 40.5 times the illustrated internal Sabatier feed. rc-1072 records the need to quantify residual external intake after onsite recovery and hydrogen constraints. Extracted data in `extracted_data/r1154_leo_co2_sabatier_internal_supply.csv`.
+
+## R1156 — Cislunar silicate shielding geometry and buyer scope (2026-11-30)
+
+- `george_etal_2024_artemis_i_orion_radiation`, p. 49 and Fig. 2a, reports measured Artemis I inner-belt peak absorbed dose rates of 287 and 134 µGy/min in Orion's crew cabin and “storm shelter”, respectively. The simulated October 1989 solar-particle event gives 414 and 95 µGy/min. No solar-particle event occurred on the mission. In Extended Data Fig. 6 (PDF p. 14), a vehicle CAD model gives over 20 g/cm² along 80% of rays from the shelter detector.
+- `spacevalue_cislunar_silicate_shielding_fixture_2026` gives both cislunar silicates and phyllosilicates 0.25 utility, USD 1,603.10/kg after processing and one shared shielding allocation of 15,000 kg/year. The Orion results depend on the vehicle shielding geometry and radiation environment. The study supplies no qualified silicate product mass or annual orders at a cislunar depot. rc-1074 records the installed-product and buyer evidence needed for this market. Extracted data in `extracted_data/r1156_cislunar_silicate_shielding_market.csv`.
+
+## R1157 — Lunar oxygen solicitation and delivery scope (2026-11-30)
+
+- `nasa_glenn_2026_leia_oxygen_topic2_performance`, Attachment B2 §§1.1.1, 1.2.1 and 1.7.1, requires scalability to 10 t O2/year, encourages a 1 t/year pilot at 200 operating days/year, and requires 48 hours of integrated ground operation. Section 1.5.2 gives notional contaminant limits below 1% non-condensables and 0.5% condensables for downstream liquefaction. Section 1.9.1 reads “Capture and storage of products is not required.”
+- `spacevalue_lunar_silicates_shielding_fixture_2026` gives the lunar silicates row USD 1,240.77/kg and the fixture has no standalone oxygen row. The solicitation gives a local production design benchmark before liquefaction, storage and delivery. It supplies no purchase mass or price for oxygen delivered on the Moon. Existing rc-1036 stays open with the new product evidence. Extracted data in `extracted_data/r1157_leia_lunar_oxygen_procurement_scope.csv`.
+
+## R1159 — GEO hydrazine transfer lot and serviceable fleet (2026-11-30)
+
+- `orbitfab_kamino_geo_hydrazine_mission_2026`, “Kamino Mission”, lists “50 kg of hydrazine” for a GEO-adjacent demonstration with RAFTI-enabled clients and a GRIP interface. The operator lists Q2 2027 and “In test”. The mass is a planned mission delivery.
+- `spacevalue_geo_fleet_to_propellant_allocation_2026` derives the 44,600 kg/year GEO import scenario from 613 active payloads and an assumed stationkeeping rate, then allocates 55% to propellant. The resulting 24,530 kg/year equals about 491 Kamino-size lots per year by mass. The two figures measure different scopes. Kamino supplies one planned transfer case with identified hardware and no recurring cadence. rc-1076 records the gap between gross fleet consumption and annual purchases by externally serviceable clients. Extracted data in `extracted_data/r1159_geo_hydrazine_transfer_and_serviceable_market.csv`.
+
+## R1160 — GTO depot market and client injection orbit (2026-12-01)
+
+- `eumetsat_2025_mtgs1_supersynchronous_transfer`, “How is this LEOP different” and “Then what?”, compares MTG-I1's standard transfer (about 250 km perigee, just under 36,000 km apogee, about 6°) with MTG-S1's “super synchronous transfer orbit” (about 300 km perigee, 65,000 km apogee, 21°). MTG-S1 used three perigee-raising and two apogee-lowering maneuvers.
+- `spacevalue_gto_standard_orbit_market_record_2026` uses one standard-orbit delivery benchmark (2,455 m/s LEO to GTO) and one 81,600 kg/year total. The GTO water fixture shows 0.80 utility, USD 3,931.71/kg after processing and a 44,880 kg/year shared propellant allowance. The published injection profiles establish that transfer-orbit clients can have different rendezvous requirements. They give no refueling purchases, interface acceptance, or accessible fraction of the annual launch cohort. rc-1077 records the orbit matching required for a depot-specific valuation and market. Extracted data in `extracted_data/r1160_gto_market_orbit_compatibility.csv`.
+
+## R1162 — Helium-3 Earth buyer and asteroid feed scope (2026-12-01)
+
+- `bluefors_2025_interlune_helium3_offtake`, September 16 release, says Bluefors agreed to purchase “up to ten thousand liters of helium-3 annually” in 2028–2037 for terrestrial cryogenics. The named supplier is Interlune. The public announcement gives no unit price or liter reference conditions. `nasa_2026_interlune_resource_development_award`, award paragraph, gives USD 6.9 million for a NASA technology-development contract.
+- `nagao_etal_2011_itokawa_noble_gas_grains`, p. 1128 abstract, reports noble-gas isotope analysis in “three rocky grains” returned from Itokawa and identifies implanted solar helium. The abstract quantifies neither a representative asteroid isotope grade nor recovery at production scale. `spacevalue_helium3_catalog_coverage_record_2026` records zero helium product rows in each of the Earth and lunar-surface fixtures. rc-1079 records a named Earth-side buyer and the evidence required before assigning asteroid-derived revenue. Extracted data in `extracted_data/r1162_helium3_earth_buyer_and_feed_scope.csv`.
+
+## R1163 — Lunar paving product and local silicate supply (2026-12-01)
+
+- `gines_palomares_etal_2023_paver_lunar_simulant`, Abstract and Results, describes “interlocking capabilities” for elements about 250 × 250 mm produced by laser melting lunar-regolith simulant. Ten 10 mm cubes averaged 93.97 MPa compressive strength with a 55.88 MPa standard deviation. The Discussion reports cracking in a 22 mm three-layer sample. These measurements establish laboratory processing and coupon-scale properties.
+- `spacevalue_lunar_silicates_shielding_fixture_2026` assigns lunar silicates 0.03 utility, USD 1,240.77/kg after processing and a shared 7,500 kg/year shielding allowance. Paving would compete with locally processed regolith and requires a qualified installed product. The experiment gives no imported feed qualification, installed cost or buyer order schedule. rc-1080 records the paving-specific comparison. Extracted data in `extracted_data/r1163_lunar_paving_product_and_local_supply.csv`.
+
+## R1164 — Mars structural metal imports and local iron products (2026-12-01)
+
+- `nababan_etal_2025_mgs1_iron_alloy_reduction`, p. 707 abstract, reports tests of MGS-1 simulant at 4–10 mbar. “Pure metallic iron” formed at 1,000–1,070 °C, and smelting at 1,150–1,450 °C gave liquid Fe-Si alloys and silica-rich slag. The abstract reports laboratory products. It gives no installed structural grade, plant cost or production cadence.
+- `spacevalue_mars_surface_structural_metals_fixture_2026` assigns Mars-surface iron and nickel-iron 0.40 utility and about USD 74,293 and USD 74,292/kg after processing. Magnetite gets 0.15 utility and about USD 27,703/kg. The three rows draw on a shared 5,000 kg/year structural allocation. The local products are a supply comparator whose equivalence depends on finished grade and use. rc-1081 records that comparison and residual buyer scope. Extracted data in `extracted_data/r1164_mars_structural_metal_local_supply.csv`.
+
+## R1165 — Mars-orbit habitat structure and procurement location (2026-12-01)
+
+- `ziglar_elsperman_2024_mars_transit_habitat_structure`, p. 2, uses “aluminum lithium material” for the metallic configurations and trades composite and inflatable alternatives. The p. 4 design assumptions specify a 26.4 t whole-habitat dry-mass limit and 15-year life. The concept of operations launches the habitat, attaches it to Gateway and sends the assembled habitat to Mars orbit.
+- `spacevalue_mars_orbit_iron_market_fixture_2026` gives Mars-orbit iron and nickel-iron 0.70 utility, about USD 6,178/kg after processing and a shared 15,000 kg/year structural allocation. The habitat concept supplies an engineered structure comparator and places primary structure upstream of Mars-orbit arrival. It gives no Mars-orbit iron or nickel-iron procurement or replacement cadence. rc-1082 records the product and procurement boundary. Extracted data in `extracted_data/r1165_mars_orbit_structural_buyer_scope.csv`.
+
+## R1168 — Cislunar logistics buyer and Gateway staging scope (2026-12-01)
+
+- `nasa_2020_gateway_logistics_services_award`, contract paragraph, says the Gateway logistics-services award guaranteed “two missions per logistics services provider” for delivery of cargo, experiments and other supplies to Gateway. `nasa_oig_2026_ml26_002_gateway_staging_shift`, p. 1, reports NASA's 2026 shift from Gateway staging toward “building a permanent Moon base”. The memo gives no disposition for the individual logistics award.
+- `spacevalue_cislunar_nrho_import_scenario_2026` models an NRHO depot with 100,000 kg/year in total imports and 55,000 kg/year in the shared propellant allocation. The historical award concerns cargo-delivery services. It supplies no depot purchase quantity for asteroid commodities or annual buying cadence. rc-1085 records the architecture and buyer assumptions needed for an NRHO market. Extracted data in `extracted_data/r1168_cislunar_gateway_buyer_scope.csv`.
+
+## R1169 — Earth chromite concentrate grade and sale route (2026-12-01)
+
+- `tharisa_2024_metallurgical_chromite_product_grade`, PDF p. 39, gives typical metallurgical concentrate grade of 40–42% Cr2O3, with silica “lower than 5.0%”. Stoichiometric conversion gives 27.37–28.74 wt% elemental Cr. `usgs_mcs2026_chromium_chapter`, printed p. 66, reports a 2025 estimate of USD 290/t for “Chromite ore (gross weight)”.
+- `spacevalue_earth_chromite_contained_value_fixture_2026` leaves the Earth chromite direct price blank and credits contained fractions of 0.465 Cr and 0.25 Fe. At the fixture's elemental prices the full contained value is USD 5.19475/kg model phase. The USD 0.29/kg ore benchmark has a different product and mass basis, and is not a quote for Tharisa's specific grade. rc-1086 records the concentrate-sale comparator and the need for qualification, beneficiation and offtake evidence. Extracted data in `extracted_data/r1169_earth_chromite_concentrate_sale_route.csv`.
+
+## R1170 — Earth graphite concentrate and active anode offtake (2026-12-01)
+
+- `nmg_2026_q3_graphite_offtake_products`, PDF pp. 13 and 15, describes 13,000 t/year of active anode material for Panasonic Energy, subject to the start of commercial operations and “final product qualification”. It separately describes a Canadian supply and marketing agreement for 30,000 t/year of graphite concentrate. `nmg_2026_sec_graphite_anode_price_spec` defines a high-energy anode pricing comparator at ≥99.97% C and 360–370 mAh/g. Those figures describe the cited price benchmark.
+- `spacevalue_earth_carbon_product_fixture_2026` values generic “Amorphous / graphitic carbon” at USD 0.20/kg with a 10^12 kg/year ceiling. The filings identify grade-dependent products and conditional volumes for specified projects. They give no accepted asteroid feed, saleable conversion yield or offtake for generic carbon. rc-1087 records the product and buyer comparison. Extracted data in `extracted_data/r1170_earth_graphite_products_and_offtake.csv`.
+
+## R1171 — LEO supported palladium catalyst and replacement demand (2026-12-01)
+
+- `perry_carrasquillo_harris_2006_iss_palladium_bed`, printed p. 4, describes the ISS trace contaminant oxidizer bed as “approximately 1 kg of 0.5% palladium (Pd) catalyst” on alumina pellets. This gives about 5 g Pd per bed. The figure is a component inventory.
+- `spacevalue_leo_palladium_market_fixture_2026` assigns LEO palladium 0.00 utility and routes it to Earth at about USD 13,613/kg with a 190,000 kg/year market cap. The ISS example establishes a use for an engineered supported catalyst. It gives no raw-metal purchase or bed replacement cadence. rc-1088 records the supported-product and buyer boundary. Extracted data in `extracted_data/r1171_leo_palladium_catalyst_bed_scope.csv`.
+
+## R1172 — Lunar platinum and regenerative fuel-cell stack procurement (2026-12-01)
+
+- `infinity_2026_nasa_lunar_fuel_cell_delivery`, Q3 update, reports delivering a “2 kW fuel cell stack” to NASA Glenn for a lunar regenerative fuel-cell prototype. `usaspending_80nssc25c0453_rfc_development` records a NASA Phase III R&D award for a 2 kW regenerative fuel-cell project. Neither record provides the delivered stack's catalyst inventory. Applying `srinivasan_et_al_1994_pemfc_space_electric_vehicle_dual_use_transfer_vol2`'s historical low-loading comparator of 1.2 g Pt/kW (p. 411) gives an illustrative 2.4 g Pt per 2 kW stack.
+- `spacevalue_lunar_surface_platinum_fixture_2026` assigns lunar-surface platinum 0.00 direct utility and an Earth-return route at about USD 11,556/kg with a 170,000 kg/year terrestrial cap. The procurement supplies a component-scale technology-development example on Earth. It gives no lunar catalyst purchase, replacement schedule, or evidence of acceptance of asteroid-derived platinum. rc-1089 records that buyer and product scope. Extracted data in `extracted_data/r1172_lunar_platinum_fuel_cell_buyer_scope.csv`.
+
+## R1173 — Mars nickel catalyst bed and structural market scope (2026-12-01)
+
+- `franco_2019_sabatier_catalyst_mars_isru_ices2019_077`, pp. 2–3, identifies SNG 8000 as “nickel-based”. Table 1 gives a mean pellet charge of 27.89 ± 0.485 g for that product and 20.01 ± 0.557 g and 14.30 ± 0.305 g for two supported ruthenium alternatives. These are total catalyst charges in experimental reactors. Table 1 supplies no contained nickel assay.
+- `spacevalue_mars_surface_nickel_catalyst_scope_2026` assigns Mars-surface nickel 0.70 utility, USD 130,199.95/kg after processing and a 5,000 kg/year shared structural allowance. The experiments supply catalyst-product and charge benchmarks. They give no production-plant order volume, material qualification for asteroid nickel or annual replacement rate. rc-1090 records the catalyst-specific market scope. Extracted data in `extracted_data/r1173_mars_nickel_sabatier_bed_scope.csv`.
+
+## R1174 — Lunar water import scenario and site-specific local supply (2026-12-01)
+
+- `colaprete_etal_2010_lcross_cabeus_water_ice`, Abstract, estimates water ice at “5.6 ± 2.9% by mass” at the Cabeus impact site using the excavated material estimated to have reached sunlight. `li_etal_2018_lunar_polar_exposed_water_ice`, Abstract and Discussion, reports ice signatures in about 3.5% of the cold traps assessed. The latter measures surface detections and cannot be read as a subsurface grade or resource tonnage.
+- `spacevalue_lunar_surface_water_market_fixture_2026` assigns lunar surface water 0.60 utility, USD 28,733.10/kg after processing and a 27,500 kg/year shared propellant allowance. If the full allowance were water and local feed matched the central Cabeus grade, about 491 t/year of feed would contain that water at ideal recovery. Neither observation sets site throughput, product qualification or residual purchases. rc-1091 records the local-supply and buyer scope. Extracted data in `extracted_data/r1174_lunar_surface_water_local_feed_scope.csv`.
+
+## R1175 — Lunar habitat nitrogen and shared water-ammonia allowance (2026-12-01)
+
+- `lynch_et_al_2023_logistics_rates_beyond_leo`, pp. 17–18 Tables 16, 18 and 20, gives a two-person, 14-day nonregenerative habitat case with 113.7 kg of water and “Nitrogen, Total” of 17.1 kg. Including the carrier and bag gives 75.6 kg for nitrogen logistics. Using `nist_webbook_ammonia_molecular_weight` and `ciaaw_abridged_atomic_weight_nitrogen`, the ideal feed equivalent of the nitrogen gas alone is 20.79 kg NH3.
+- `spacevalue_lunar_surface_ammonia_market_fixture_2026` assigns ammonia 0.60 utility and USD 28,733.58/kg, and it shares a 27,500 kg/year propellant allowance with `spacevalue_lunar_surface_water_market_fixture_2026`. If this mission consumed water and converted ammonia to its nitrogen at ideal recovery, their combined mass would be 134.49 kg. The logistics case supplies no ammonia purchase or annual mission cadence. rc-1092 records the lunar demand and allocation scope. Extracted data in `extracted_data/r1175_lunar_habitat_nitrogen_and_water_allocation.csv`.
+
+## R1176 — Earth magnetite concentrate grade and realised price (2026-12-01)
+
+- `fortescue_2022_iron_bridge_concentrate_grade`, product paragraph, describes a “67% Fe magnetite concentrate” design product. `fortescue_2026_iron_bridge_magnetite_sales`, printed p. 38, reports a FY26 “Magnetite realised price” of USD 120/dry tonne and Iron Bridge shipments of 9.0 million wet tonnes. The price and volume have different moisture bases.
+- `spacevalue_earth_magnetite_contained_value_fixture_2026` leaves the Earth magnetite direct price blank and credits 0.724 kg Fe/kg phase. With iron at USD 0.319/kg, the gross contained proxy is USD 0.230956/kg phase. Fortescue's USD 0.12/kg dry concentrate is a product-specific comparator. It supplies no asteroid feed sale quote or buyer commitment. rc-1093 records the qualified concentrate route and dry-mass basis. Extracted data in `extracted_data/r1176_earth_magnetite_concentrate_sale_route.csv`.
+
+## R1184 — Lunar ilmenite wet-route iron recovery (2026-12-01)
+
+- **wajima_2026_ilmenite_iron_electrodeposition** (Results and Discussion, ACS Omega 11:66091–66099): commercial ilmenite leaching gave maximum dissolved Fe of 1.56 mmol/g (23.7%) and Ti of 1.63 mmol/g (24.8%). Electrode deposits were observed by SEM-EDS, but “the recovered iron was not quantified.”
+- Spacevalue `spacevalue/catalog.py` and `spacevalue/cargo.py` at `2c3d2143d99afab9ffc6e9b9b29e23af3b6c2bda` use ideal ilmenite coefficients of 0.368 Fe and 0.316 Ti to form an elemental value proxy. The bench experiment constrains dissolution only. Lunar structural product value requires quantified recovery and a qualified output.
+
+**Verdict.** Open **rc-1099** for wet-route recovery and product scope. Extracted data in `extracted_data/r1184_lunar_ilmenite_wet_iron_route.csv`.
+
+## R1185 — Lunar aluminum alloy structural utility (2026-12-01)
+
+- **belvin_etal_2006_lunar_habitat_structures** (PDF p. 10, Rigid Habitat Systems): Apollo used an “aluminum alloy” rigid structure. Its ascent-stage structural subsystem weighed 465 kg, 22.5% of ascent-stage dry mass, and included equipment supports. The ESAS sizing study used 2024-T3 as its baseline and estimated a 14% mass reduction using aluminum-lithium 2195.
+- Spacevalue `spacevalue/catalog.py` at `2c3d2143d99afab9ffc6e9b9b29e23af3b6c2bda` defers aluminum extraction and gives hibonite an empty elemental yield with a rock proxy. The NASA evidence establishes an alloy application on the lunar surface. The 465 kg subsystem mass cannot establish annual demand for qualified alloy or raw mineral feed.
+
+**Verdict.** Open **rc-1100** for structural-use citation and product scope. Extracted data in `extracted_data/r1185_lunar_aluminum_pressure_structure.csv`.
+
+## R1186 — Lunar aluminum wire from highlands simulant (2026-12-01)
+
+- **walls_etal_2026_lunar_simulant_aluminum_wire** (p. 3769, Abstract): the experimental route beneficiates LHS-1 highlands simulant, refines alumina and produces aluminum reported as at least 99% pure. The abstract reports that the metal was “shaped into a wire spool” for potential electron-beam additive manufacturing.
+- Spacevalue `spacevalue/catalog.py` at `008f8a82b55c574cb99802485f9a1c07c26ea6f0` gives plagioclase empty elemental yields and maps it to shielding. The source supports a local aluminum wire supply scenario for compatible users. The abstract supplies neither lunar production throughput nor buyer volumes. The demonstrated product scope is wire feedstock.
+
+**Verdict.** Open **rc-1101** for local wire supply and residual import scope. Extracted data in `extracted_data/r1186_lunar_aluminum_wire_local_supply.csv`.
+
+## R1187 — Feed provenance in the lunar aluminum wire experiment (2026-12-01)
+
+- **walls_etal_2026_lunar_simulant_aluminum_wire** (Materials and methods, manuscript p. 5, Table 1 and Figure 6): three “99.9 % pure” alumina pellets were used in electrolysis. Table 1 gives 99.16% Al in the analyzed product. Figure 6 shows a spool and a circular 1 mm wire cross section. The methods do not establish a link between those pellets and LHS-1.
+- The data qualify the local supply evidence for Spacevalue's lunar plagioclase row, which has empty elemental yields and routes to shielding. The observed output constrains an alumina-to-wire bench case. A feed-to-wire mass balance would require a traced simulant input and quantified losses.
+
+**Verdict.** Refined the experiment scope in **rc-1101**. Extracted data in `extracted_data/r1187_lunar_aluminum_wire_test_boundary.csv`.
+
+## R1188 — Lunar highlands electrolysis product scope (2026-12-01)
+
+- **schild_etal_2025_highlands_electrolysis_products** (p. 1, Abstract): the LHS-1 direct electrolysis experiment removed 97–99% of the oxygen in its feed. The reduced material was a “complex and heterogeneous mix of alloys” that included Al-Si-Ca and Al-Si-Fe phases in multiphase particles. The authors found mechanical separation unsuitable for isolating specific alloys and detected Cr, Mn, Ni and Mo from reactor materials.
+- Spacevalue `spacevalue/catalog.py` at `008f8a82b55c574cb99802485f9a1c07c26ea6f0` gives plagioclase empty elemental yields and maps it to shielding. The experiment supports a separate lunar process scenario for mixed metallic output. Qualified metal recovery, captured oxygen delivery and buyer demand require additional evidence.
+
+**Verdict.** Open **rc-1102** for direct electrolysis product scope. Extracted data in `extracted_data/r1188_highlands_electrolysis_product_scope.csv`.
+
+## R1189 — Anorthite leach yield and separate metal test (2026-12-01)
+
+- **ortega_etal_2025_anorthite_alumina_stage** (Section 3.1, Table 1, and p. 17 abstract): the best reported leach-stage yield was 44% at 140 °C. The paper specifies “Stock alumina and calcium chloride were used for the electrolysis portion”. The reported metallic spheroid composition exceeded 85% Al by mass.
+- Spacevalue's lunar plagioclase row defers elemental aluminum yields. The measured leach stage provides a local processing comparator. A linked process mass balance would require electrolysis recovery measured on alumina from the same feed.
+
+**Verdict.** Added anorthite leach-stage evidence to **rc-1101**. Extracted data in `extracted_data/r1189_anorthite_leach_and_stock_alumina.csv`.
+
+## R1190 — Vacuum regolith electrolysis oxygen energy basis (2026-12-01)
+
+- **meier_etal_2025_vacuum_regolith_electrolysis** (poster p. 1, Molten Regolith Electrolysis Testing): “Approximately 0.6 moles of O2 per kW-hr measured” and an average oxygen rate of 0.1 kg/h. Using 31.998 g/mol gives approximately 52 kWh/kg of measured oxygen output.
+- Spacevalue `spacevalue/catalog.py` generic plagioclase processing uses 1 kWh/kg phase. The NASA experiment quantifies oxygen output from molten-regolith electrolysis. A matched valuation input would require feed mass, plant energy boundaries and product conditioning. The experiment is separate from Schild et al.'s molten-salt process.
+
+**Verdict.** Added the oxygen output and energy comparator to **rc-1102**. Extracted data in `extracted_data/r1190_vacuum_regolith_oxygen_energy.csv`.
+
+## R1191 — Transient oxygen liquefaction and delivered product scope (2026-12-01)
+
+- **grotenrath_etal_2021_transient_oxygen_liquefaction** (PDF pp. 6–8): a prototype tank simulation initialized at 5% fill and plotted results to about 95% by volume. At the same mean gaseous oxygen inlet flow, sinusoidal and stepped cases showed “under 2% of variation” in average pressure and temperatures.
+- Spacevalue's lunar bulk silicate fixture in **rc-1036** has no standalone oxygen product. The NASA simulation treats liquefaction as a distinct stage receiving gaseous oxygen, and conditions the analysis on a specific tank and cooling system. It supplies no measured lunar storage or delivered propellant rate.
+
+**Verdict.** Added conditioning evidence to **rc-1036**. Extracted data in `extracted_data/r1191_oxygen_liquefaction_delivery_boundary.csv`.
+
+## R1192 — Measured oxygen liquefaction prototype rate (2026-12-01)
+
+- **johnson_etal_2023_cryofill_oxygen_prototype** (PDF p. 8, Figure 10): the maximum-rate test used 276 kPa tank pressure with the system heaters off. The apparatus achieved “1.56 kg/hr” over 48 h, about 75 kg by rate integration.
+- Spacevalue's lunar bulk silicate fixture in **rc-1036** has no standalone oxygen product. The demonstration quantifies conversion of supplied gaseous oxygen in a prototype. Lunar production, storage and delivery losses remain separate inputs to any saleable propellant scenario.
+
+**Verdict.** Added measured conditioning throughput to **rc-1036**. Extracted data in `extracted_data/r1192_cryofill_measured_oxygen_liquefaction.csv`.
+
+## R1193 — Passive oxygen storage loss in CryoFILL (2026-12-01)
+
+- **johnson_etal_2025_cryofill_boiloff_test** (Table 10, Figure 25, and Section 5.1): Test 1 started at 50% fill and 207 kPa with a 250 K cold wall. The measured oxygen boil-off was “0.179 g/s (0.64 kg/h)” averaged over elapsed hours 135–140 with venting allowed.
+- Spacevalue's lunar bulk silicate fixture has no standalone oxygen product. The passive vent loss is an input comparator for a specified tank and thermal boundary. A saleable oxygen scenario requires its own storage duration, thermal design and delivery point.
+
+**Verdict.** Added the passive storage comparator to **rc-1036**. Extracted data in `extracted_data/r1193_cryofill_passive_oxygen_loss.csv`.
+
+## R1194 — Lunar life-support oxygen use basis (2026-12-01)
+
+- **chen_sweterlitsch_2022_lunar_life_support_oxygen** (p. 3, Table 2): “Cabin: Metabolic” uses 0.82 kg O2 per crewmember-day. Medical oxygen is 8.2 kg per habitat, modeled as contingency inventory. Cabin leakage uses 0.14 vol% per day. EVA use is accounted for separately.
+- Spacevalue's lunar surface catalog at `008f8a82b55c574cb99802485f9a1c07c26ea6f0` has no standalone life-support oxygen product. The metabolic input gives 299.3 kg per crewmember for 365 occupied days. Imported demand depends on occupancy and usable local supply.
+
+**Verdict.** Open **rc-1103** for crew oxygen demand and inventory scope. Extracted data in `extracted_data/r1194_lunar_breathing_oxygen_use.csv`.
+
+## R1195 — Lunar EVA oxygen quantity and delivery pressure (2026-12-01)
+
+- **chen_sweterlitsch_2022_lunar_life_support_oxygen** (p. 4, Table 3): the six-hour surface-habitat EVA uses 0.6656 kg O2 per crewmember-EVA, including 0.6566 kg at high pressure. The four-hour pressurized-rover EVA uses 0.9483 kg, including 0.9393 kg at high pressure.
+- The paper's nominal four-crewmember, 30-day case requires 159.2 kg O2, comprising 86.7 kg cabin metabolic, 63.4 kg EVA, 8.2 kg contingency stock and 0.9 kg leakage. EVA accounts for about 40% of that requirement. Spacevalue's lunar catalog has no standalone oxygen end-use row. A lunar supply scenario needs a pressure-compatible oxygen stream for EVA.
+
+**Verdict.** Added pressure-specific EVA demand evidence to **rc-1103**. Extracted data in `extracted_data/r1195_lunar_eva_oxygen_pressure_split.csv`.
+
+## R1196 — Recycled water and residual lunar oxygen supply (2026-12-01)
+
+- **chen_sweterlitsch_2022_lunar_life_support_oxygen** (p. 13): the modeled habitat water balance leaves “1.16 kg/CM-day of recovered water” for electrolysis after other uses. Nominal water requirements for oxygen generation are 1.30 kg per crewmember-day for the surface habitat and 1.83 for the rover. The authors estimate up to 1.68 kg per crewmember-day of excess water if trash processing also recovers water.
+- Equal staffing gives an average requirement of 1.565 kg per crewmember-day. With complete pooling, the modeled shortage of water for electrolysis is 0.405 kg per crewmember-day without trash recovery and the modeled surplus with it is 0.115 kg. The study places the electrolyzer in the habitat. Rover service still requires transfer capacity and pressure compatibility. Spacevalue's lunar catalog has no standalone crew oxygen end use.
+
+**Verdict.** Added the internal supply balance to **rc-1103**. Extracted data in `extracted_data/r1196_lunar_oxygen_water_recovery_balance.csv`.
+
+## R1197 — Mars atmospheric oxygen production and residual imports (2026-12-01)
+
+- **nasa_2023_moxie_completed_oxygen_runs** (NASA mission results, performance paragraph): MOXIE generated 122 g O2 cumulatively over 16 runs. NASA reports a peak of “12 grams of oxygen an hour” at “98% purity or better” and 9.8 g on the final run.
+- Spacevalue `spacevalue/catalog.py` at `008f8a82b55c574cb99802485f9a1c07c26ea6f0` has no standalone Mars oxygen product. The experiment demonstrates a competing local feed route. Residual imported oxygen requires a sustained capacity and a product specification matched to the buyer.
+
+**Verdict.** Open **rc-1104** for atmospheric supply scope. Extracted data in `extracted_data/r1197_mars_moxie_local_oxygen_supply.csv`.

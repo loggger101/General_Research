@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Cabin metabolic oxygen,0.82,kg O2/crewmember-day,"p. 3, Table 2",Trade study input
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Medical oxygen inventory,8.2,kg O2/habitat,"p. 3, Table 2",Contingency stock modeled at five days equivalent; not recurring consumption
+chen_sweterlitsch_2022_lunar_life_support_oxygen,Cabin leakage assumption,0.14,vol%/day,"p. 3, Table 2",Transfer from ISS laboratory module
+,Continuous metabolic use per crewmember,299.3,kg O2/crewmember-year,Calculated from Table 2,"365 occupied days; excludes EVA, leakage and reserves"

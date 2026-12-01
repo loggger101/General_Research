@@ -1,0 +1,13 @@
+source_id,item,value,unit,location_in_source,notes
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Pallas 2.72 µm NOPL hydrogen,1.17,wt% H,p. 9 Table 3,Reported uncertainty ±0.29 wt% H; spectral surface estimate
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Pallas B21 hydrogen,0.88,wt% H,p. 9 Table 3,Reported uncertainty ±0.08 wt% H; spectral surface estimate
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Pallas R03 hydrogen,0.78,wt% H,p. 9 Table 3,Reported uncertainty ±0.09 wt% H; spectral surface estimate
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Pallas weighted average hydrogen,0.88,wt% H,p. 9 Table 3,Reported uncertainty ±0.15 wt% H; spectral surface estimate
+,Pallas weighted surface H2O equivalent,7.8637,wt% H2O equivalent,(2 × 1.008 + 15.999) / (2 × 1.008) times reported wt% H,Reported H uncertainty maps to ±1.3404 percentage points. Assumes all estimated H is assigned to H2O equivalent.
+asteroidcatalog_large_body_bc_water_proxy_2026,Pallas B-class comparator,20,wt% water proxy,B/C reference rows and _ICE_BOUND phase map,Class scenario bulk-mass basis
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Hygiea 2.72 µm NOPL hydrogen,0.96,wt% H,p. 9 Table 3,Reported uncertainty ±0.24 wt% H; spectral surface estimate
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Hygiea B21 hydrogen,0.57,wt% H,p. 9 Table 3,Reported uncertainty ±0.05 wt% H; spectral surface estimate
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Hygiea R03 hydrogen,0.41,wt% H,p. 9 Table 3,Reported uncertainty ±0.05 wt% H; spectral surface estimate
+rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen,Hygiea weighted average hydrogen,0.53,wt% H,p. 9 Table 3,Reported uncertainty ±0.15 wt% H; spectral surface estimate
+,Hygiea weighted surface H2O equivalent,4.7361,wt% H2O equivalent,(2 × 1.008 + 15.999) / (2 × 1.008) times reported wt% H,Reported H uncertainty maps to ±1.3404 percentage points. Assumes all estimated H is assigned to H2O equivalent.
+asteroidcatalog_large_body_bc_water_proxy_2026,Hygiea C-class comparator,15,wt% water proxy,B/C reference rows and _ICE_BOUND phase map,Class scenario bulk-mass basis

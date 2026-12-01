@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+bluefors_2025_interlune_helium3_offtake,Bluefors stated maximum,10000,L/year,"September 16 release, opening dateline paragraph","Forward agreement; reference gas temperature, pressure and price not disclosed"
+bluefors_2025_interlune_helium3_offtake,Announced first delivery year,2028,year,Same paragraph,Announced schedule
+bluefors_2025_interlune_helium3_offtake,Announced last delivery year,2037,year,Same paragraph,Announced schedule
+nagao_etal_2011_itokawa_noble_gas_grains,Itokawa grains analyzed for noble gas isotopes,3,grains,p. 1128 abstract,Solar helium observed in returned grains; no body-level grade inferred
+nasa_2026_interlune_resource_development_award,NASA Interlune technology-development award,6900000,USD,Award paragraph,"Firm-fixed-price development contract, not an isotope purchase"
+spacevalue_helium3_catalog_coverage_record_2026,Earth fixture helium-named product rows,0,rows,"Fixture 1.22.1, name column",No isotope-specific sale row
+spacevalue_helium3_catalog_coverage_record_2026,Lunar surface fixture helium-named product rows,0,rows,"Fixture 1.22.1, name column",No isotope-specific sale row

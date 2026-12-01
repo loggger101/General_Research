@@ -1,0 +1,40 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_troilite_earth_yield_fixture_2026,Troilite Fe and S yields,0.635; 0.365,kg/kg phase,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 43,No Cr or Ti yield.
+spacevalue_troilite_earth_yield_fixture_2026,Fe; S; Ti; Cr reference prices,0.319; 0.10; 13; 11,USD/kg product,"tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv lines 18-19, 22-23","Reference product prices, no multiplier for trace recoverability."
+,FeS default contained proxy,0.239065,USD/kg phase,0.635 times 0.319 plus 0.365 times 0.10,Before costs.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Fe,62.52,wt percent,"Table 3, Troilite column 1","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 S,36.58,wt percent,"Table 3, Troilite column 1","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Ti,0.35,wt percent,"Table 3, Troilite column 1","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Cr,0.4,wt percent,"Table 3, Troilite column 1","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 1 Analytical total,99.85,wt percent,"Table 3, Troilite column 1","Reported mass fraction, no renormalization."
+,Spot 1 four-element gross upper bound,0.325519,USD/kg phase,Raw mass fractions times fixed fixture prices,All four element yields valued at full reference product price; no recovery.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Fe,61.25,wt percent,"Table 3, Troilite column 2","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 S,36.88,wt percent,"Table 3, Troilite column 2","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Ti,0.36,wt percent,"Table 3, Troilite column 2","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Cr,0.46,wt percent,"Table 3, Troilite column 2","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 2 Analytical total,99.05,wt percent,"Table 3, Troilite column 2","Reported mass fraction, no renormalization."
+,Spot 2 four-element gross upper bound,0.329668,USD/kg phase,Raw mass fractions times fixed fixture prices,All four element yields valued at full reference product price; no recovery.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Fe,61.66,wt percent,"Table 3, Troilite column 3","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 S,36.56,wt percent,"Table 3, Troilite column 3","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Ti,0.38,wt percent,"Table 3, Troilite column 3","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Cr,0.46,wt percent,"Table 3, Troilite column 3","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 3 Analytical total,99.14,wt percent,"Table 3, Troilite column 3","Reported mass fraction, no renormalization."
+,Spot 3 four-element gross upper bound,0.333255,USD/kg phase,Raw mass fractions times fixed fixture prices,All four element yields valued at full reference product price; no recovery.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Fe,62.88,wt percent,"Table 3, Troilite column 4","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 S,36.43,wt percent,"Table 3, Troilite column 4","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Ti,0.34,wt percent,"Table 3, Troilite column 4","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Cr,0.32,wt percent,"Table 3, Troilite column 4","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 4 Analytical total,99.97,wt percent,"Table 3, Troilite column 4","Reported mass fraction, no renormalization."
+,Spot 4 four-element gross upper bound,0.316417,USD/kg phase,Raw mass fractions times fixed fixture prices,All four element yields valued at full reference product price; no recovery.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Fe,62.84,wt percent,"Table 3, Troilite column 5","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 S,36.36,wt percent,"Table 3, Troilite column 5","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Ti,0.35,wt percent,"Table 3, Troilite column 5","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Cr,0.37,wt percent,"Table 3, Troilite column 5","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 5 Analytical total,99.92,wt percent,"Table 3, Troilite column 5","Reported mass fraction, no renormalization."
+,Spot 5 four-element gross upper bound,0.32302,USD/kg phase,Raw mass fractions times fixed fixture prices,All four element yields valued at full reference product price; no recovery.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Fe,61.95,wt percent,"Table 3, Troilite column 6","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 S,36.45,wt percent,"Table 3, Troilite column 6","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Ti,0.41,wt percent,"Table 3, Troilite column 6","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Cr,0.36,wt percent,"Table 3, Troilite column 6","Reported mass fraction, no renormalization."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Spot 6 Analytical total,99.28,wt percent,"Table 3, Troilite column 6","Reported mass fraction, no renormalization."
+,Spot 6 four-element gross upper bound,0.326971,USD/kg phase,Raw mass fractions times fixed fixture prices,All four element yields valued at full reference product price; no recovery.

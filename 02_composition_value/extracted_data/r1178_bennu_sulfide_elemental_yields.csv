@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+righter_2026_bennu_ten_aggregate_mineralogy,Pyrrhotite nickel low,0.63,wt%,"Table 4, OREX-803174-1-Pyr4",Nominal EMPA point assay
+righter_2026_bennu_ten_aggregate_mineralogy,Pyrrhotite nickel high,1.48,wt%,"Table 4, OREX-803166-0-Pyr2",Nominal EMPA point assay
+righter_2026_bennu_ten_aggregate_mineralogy,Pentlandite nickel low,29.6,wt%,"Table 4, OREX-803167-0-Pnt1",Nominal EMPA point assay
+righter_2026_bennu_ten_aggregate_mineralogy,Pentlandite nickel high,35.5,wt%,"Table 4, OREX-803174-3-Pnt1",Nominal EMPA point assay
+righter_2026_bennu_ten_aggregate_mineralogy,Pentlandite cobalt low,0.86,wt%,"Table 4, OREX-803165-0-Pnt3",Nominal EMPA point assay
+righter_2026_bennu_ten_aggregate_mineralogy,Pentlandite cobalt high,1.9,wt%,"Table 4, OREX-803168-0-Pnt4",Nominal EMPA point assay
+,Pyrrhotite nickel,0,wt%,spacevalue/catalog.py _new_mineral,Implicit zero for absent element
+,Pentlandite nickel,34.2,wt%,spacevalue/catalog.py _new_mineral,Implicit zero for absent element
+,Pentlandite cobalt,0,wt%,spacevalue/catalog.py _new_mineral,Implicit zero for absent element

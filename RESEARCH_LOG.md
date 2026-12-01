@@ -1,4 +1,81 @@
 # Research log
+- **Round 1197** (2026-12-01): Added final MOXIE measurements as a Mars surface oxygen supply comparator. Opened rc-1104 for local supply and residual import scope.
+- **Round 1196** (2026-12-01): Added the NASA lunar outpost water recovery balance to rc-1103 and quantified its sensitivity to modeled trash water recovery.
+- **Round 1195** (2026-12-01): Added the lunar outpost trade study’s high-pressure EVA budget and four-person oxygen case to rc-1103.
+- **Round 1194** (2026-12-01): Compared a lunar outpost oxygen use budget with Spacevalue’s end-use coverage. Added rc-1103 for metabolic demand and contingency inventory.
+- **Round 1193** (2026-12-01): Added NASA CryoFILL’s measured passive oxygen boil-off and tank conditions to rc-1036.
+- **Round 1192** (2026-12-01): Added NASA CryoFILL’s measured oxygen liquefaction throughput to rc-1036 as a downstream prototype comparator.
+- **Round 1191** (2026-12-01): Added a NASA transient oxygen liquefaction model to rc-1036 to substantiate the gas-to-liquid conditioning boundary.
+- **Round 1190** (2026-12-01): Added NASA vacuum regolith electrolysis oxygen output and energy evidence to rc-1102.
+- **Round 1189** (2026-12-01): Added anorthite leaching results and the separate stock-alumina electrolysis scope to rc-1101.
+- **Round 1188** (2026-12-01): Compared direct lunar highlands simulant electrolysis products with Spacevalue’s plagioclase treatment. Added rc-1102 for mixed-alloy and oxygen output scope.
+- **Round 1187** (2026-12-01): Read the aluminum wire experiment methods and refined rc-1101 to reflect the alumina-pellet feed and unestablished simulant provenance.
+- **Round 1186** (2026-12-01): Compared lunar highlands simulant aluminum wire evidence with Spacevalue’s unassigned plagioclase yields. Added rc-1101 for local supply and residual import scope.
+- **Round 1185** (2026-12-01): Compared documented lunar aluminum alloy use with Spacevalue’s deferred extraction treatment. Added rc-1100 for structural-use citation and product scope.
+- **Round 1184** (2026-12-01): Compared wet-route ilmenite iron dissolution and deposition evidence with Spacevalue's lunar elemental proxy. Added rc-1099 for recovery and product scope.
+- **Round 1183** (2026-12-01): Added an Earth contained-metal value sensitivity to rc-1097 by holding Spacevalue’s fixture prices fixed and substituting the paired Bennu chromite spot assays.
+- **Round 1182** (2026-12-01): Compared 17 Bennu magnetite total-iron assays with Spacevalue’s ideal Fe coefficient. Added rc-1098 for citation and oxide reporting basis.
+- **Round 1181** (2026-12-01): Compared Bennu chromite spot assays with Spacevalue's ideal iron and chromium coefficients. Added rc-1097 for the contained-element basis.
+- **Round 1180** (2026-12-01): Compared a Bennu ilmenite oxide assay with Spacevalue's ideal Fe and Ti coefficients. Added rc-1096 for the feed composition basis.
+- **Round 1179** (2026-12-01): Compared returned Bennu niningerite grains with the catalog B-type sulfide phase list. Added rc-1095 for occurrence documentation.
+- **Round 1178** (2026-12-01): Added returned Bennu sulfide point assays to the existing Spacevalue elemental-yield candidates rc-988 and rc-989.
+- **Round 1177** (2026-12-01): Compared returned Bennu sulfide counts and grain chemistry with the catalog pentlandite mass assumption. Added rc-1094 for Bennu-specific sensitivity and citation scope.
+- **Round 1176** (2026-12-01): Compared the Earth magnetite contained-iron proxy with an actual concentrate grade, realised dry price and wet shipment volume. Added rc-1093 for saleable product and buyer scope.
+- **Round 1175** (2026-12-01): Compared a lunar habitat nitrogen and water logistics example with Spacevalue's shared propellant allowance. Added rc-1092 for buyer use and pooling scope.
+- **Round 1174** (2026-12-01): Compared the lunar surface water allowance with site-specific polar ice observations. Added rc-1091 for local output and residual imports.
+- **Round 1173** (2026-12-01): Compared the Mars nickel structural allowance with measured Sabatier catalyst charges. Added rc-1090 for catalyst specification and recurring buyer demand.
+- **Round 1172** (2026-12-01): Compared lunar platinum routing with NASA fuel-cell development procurement and a historical loading sensitivity. Added rc-1089 for catalyst and buyer scope.
+- **Round 1171** (2026-12-01): Compared the LEO palladium Earth-return route with the ISS supported catalyst inventory. Added rc-1088 for qualified product and replacement orders.
+- **Round 1170** (2026-12-01): Compared generic Earth carbon valuation with separate graphite concentrate and active anode agreements. Added rc-1087 for grade, conversion and buyer evidence.
+- **Round 1169** (2026-12-01): Compared modeled Earth chromite contained value with producer grade and USGS bulk ore pricing. Added rc-1086 for a qualified concentrate-sale route.
+- **Round 1168** (2026-12-01): Compared the cislunar depot market with the historic Gateway logistics award and NASA's staging shift. Added rc-1085 for current buyer and procurement scope.
+- **Round 1167** (2026-12-01): Compared three surface hydration observations with S, Xk and M zero bulk water credits. Added rc-1084 for body-specific citation and water-state scope.
+- **Round 1166** (2026-12-01): Compared Lutetia surface spectroscopy with its conditional Xc-to-M metal inference. Added rc-1083 for body-specific composition and valuation scope.
+- **Round 1165** (2026-12-01): Compared Mars-orbit structural metal valuation with a transit habitat material trade and predeployment sequence. Added rc-1082 for product qualification and procurement location.
+- **Round 1164** (2026-12-01): Compared Mars structural commodity values with iron and Fe-Si produced from a regolith simulant. Added rc-1081 for qualified product and residual import demand.
+- **Round 1163** (2026-12-01): Compared lunar silicate valuation with locally processed paving simulant and its qualification limits. Added rc-1080 for installed paving and residual import demand.
+- **Round 1162** (2026-12-01): Compared a named Earth helium-3 buyer with returned Itokawa grain evidence and Spacevalue product coverage. Added rc-1079 for isotope-specific sale scope.
+- **Round 1161** (2026-12-01): Compared Pallas and Hygiea JWST surface hydrogen estimates with the B/C bulk water scenarios. Added rc-1078 for body-specific citation and recovery scope.
+- **Round 1160** (2026-12-01): Compared the GTO depot market and delivery benchmark with two Meteosat injection orbits. Added rc-1077 for orbit-specific buyer reach and valuation.
+- **Round 1159** (2026-11-30): Compared the GEO propellant allowance with the planned Kamino hydrazine transfer. Added rc-1076 for serviceable fleet eligibility and recurring purchases.
+- **Round 1158** (2026-11-30): Compared Polana's wavelength-dependent spectral interpretation with the B/C water proxy. Added rc-1075 for classification provenance and water sensitivity.
+- **Round 1157** (2026-11-30): Added NASA's lunar oxygen solicitation to rc-1036 and documented the ground-test output, conditioning and delivery scope.
+- **Round 1156** (2026-11-30): Compared the cislunar silicate shielding allocation with measured and simulated Artemis I dose. Added rc-1074 for installed shielding and buyer orders.
+- **Round 1155** (2026-11-30): Compared Bennu returned-sample accessory modes with the AsteroidCatalog B-type scenario after density conversion. Added rc-1073 for a Bennu-specific composition sensitivity.
+- **Round 1154** (2026-11-30): Compared LEO carbon dioxide valuation with the ISS internal Sabatier feed balance. Added rc-1072 for residual external demand.
+- **Round 1153** (2026-11-30): Compared LEO silicate valuation with basalt fabric debris-shield testing. Added rc-1071 for product qualification and buyer demand.
+- **Round 1152** (2026-11-30): Compared LEO ammonia allocation with the ISS external thermal-control inventory. Added rc-1070 for coolant fills and recurring demand.
+- **Round 1151** (2026-11-30): Compared the modeled LEO nickel-iron allowance with ISS printing wire requirements and planned print mass. Added rc-1069 for feed qualification and buyer throughput.
+- **Round 1150** (2026-11-30): Compared LEO water valuation and market scale with the Furphy fluid transfer and Vigoride orbit raise. Added rc-1068 for compatible product and buyer throughput.
+- **Round 1149** (2026-11-30): Replayed the shared Mars water and ammonia propellant allocation with two habitat nitrogen cases. Added rc-1067 for buyer end use and pooling scope.
+- **Round 1148** (2026-11-30): Converted modeled Mars CO2 imports into a supplemental methane-plant feed equivalent. Added rc-1066 for local collection cost and residual need.
+- **Round 1147** (2026-11-30): Compared modeled Mars-surface water sales with Compass plant water stock and local supply alternatives. Added rc-1065 for delivery timing and residual import scope.
+- **Round 1146** (2026-11-30): Compared the Mars-orbit water ceiling with a concept refueling batch and spectral evidence from the Martian moons. Added rc-1064 for buyer cadence and competing supply.
+- **Round 1145** (2026-11-30): Compared modeled Mars sulfur with a simulant concrete recipe and an in-situ elemental sulfur observation. Added rc-1063 for binder qualification and competing local supply.
+- **Round 1144** (2026-11-30): Compared Mars silicates with local-regolith shielding and compacted simulant construction studies. Added rc-1062 for installed product and competing supply.
+- **Round 1143** (2026-11-30): Compared Earth ilmenite yield valuation with an actual pigment-feed price series and producer grade ranges. Added rc-1061 for the bulk feed sale route.
+- **Round 1142** (2026-11-30): Compared Earth titanium oxide yield valuation with an actual titanium sponge qualification request. Added rc-1060 for product acceptance and buyer volume.
+- **Round 1141** (2026-11-30): Compared the Earth gallium production proxy with refined output and producer metal grades. Added rc-1059 for trace recovery and buyer-product scope.
+- **Round 1140** (2026-11-30): Compared modeled trace germanium with a refinery intake grade and a dated production estimate that includes recycling. Added rc-1058 for feed and product qualification.
+- **Round 1139** (2026-11-30): Compared Earth rhenium pellet pricing with producer grades and primary and secondary supply. Added rc-1057 for recovery, product and buyer scope.
+- **Round 1138** (2026-11-30): Reconciled the Earth tungsten quote with physical APT mass and clarified the product and quantity scope of a DLA procurement. Added rc-1056 for product qualification and buyer terms.
+- **Round 1137** (2026-11-30): Compared the molybdenum price and ceiling with IMOA first use and technical oxide grade. Added rc-1055 for contained mass and buyer-product scope.
+- **Round 1136** (2026-11-30): Compared the Earth gold ceiling with measured market flows and COMEX physical delivery grade. Added rc-1054 for buyer segment and qualification.
+- **Round 1135** (2026-11-30): Compared the Earth silver ceiling with mine output, recycling, end-use demand and COMEX delivery grade. Added rc-1053 for buyer segment and qualification.
+- **Round 1134** (2026-11-30): Compared Earth copper mine-output scale with refined use and COMEX cathode delivery rules. Added rc-1052 for buyer product and market scope.
+- **Round 1133** (2026-11-30): Compared Earth cobalt valuation with refined metal output, total demand and exchange qualification. Added rc-1051 for the buyer product and market segment.
+- **Round 1132** (2026-11-30): Compared modeled Earth nickel depth with INSG primary output and use and LME physical delivery terms. Added rc-1050 for buyer and grade scope.
+- **Round 1131** (2026-11-30): Replayed phosphate price and market-key selection for Earth and lunar fixtures. Added rc-1049 for market ceilings that follow the sold product.
+- **Round 1130** (2026-11-30): Compared the schreibersite phosphorus yield route with measured corrosion products and a crop nutrient recipe. Added rc-1048 for orthophosphate product scope.
+- **Round 1129** (2026-11-30): Quantified a fixed-mass Xe schreibersite sensitivity from EH3 modes and compared measured grades with Spacevalue. Added rc-1047 for phosphorus carrier scope.
+- **Round 1128** (2026-11-30): Combined published EH3 perryite modes and phase grades in a fixed-mass Xe nickel sensitivity. Added rc-1046 for representation of the second nickel carrier.
+- **Round 1127** (2026-11-30): Traced Xe kamacite mass into Spacevalue nickel valuation and substituted measured EH3 grain grades in a sensitivity check. Added rc-1045 for analogue scope.
+- **Round 1126** (2026-11-30): Compared Earth-route troilite yields with measured chromium and titanium in EH3 grains. Added rc-1044 for ideal-formula and trace-credit scope.
+- **Round 1125** (2026-11-30): Tested the Spacevalue daubreelite chromium assumption against EH3 grain chemistry and replayed its contained-element value. Added rc-1043 for formula and assay provenance.
+- **Round 1124** (2026-11-30): Compared Spacevalue niningerite yields with spot analyses from an EH3 meteorite and replayed the Earth contained-element proxy. Added rc-1042 for assay provenance and sensitivity.
+- **Round 1123** (2026-11-30): Checked Spacevalue phosphate yields against ideal formulas and measured L-chondrite grain compositions. Added rc-1041 for contained-phosphorus provenance.
+- **Round 1122** (2026-11-30): Compared lunar phosphate mineral allocations with the soluble phosphorus basis in a controlled crop trial. Added rc-1040 for buyer product and net crop demand.
+- **Round 1121** (2026-11-30): Compared the lunar copper valuation and structural allocation with copper and aluminum lunar power-cable designs. Added rc-1039 for buyer product and project procurement scope.
 - **Round 1120** (2026-11-30): Compared modeled lunar carbon sales with the recyclable carrier in a regolith oxygen production process. Added rc-1038 for buyer form and net make-up demand.
 - **Round 1119** (2026-11-30): Traced hibonite-bound aluminum from a modeled L-class asteroid to the lunar bulk-price route and checked a local wire-feedstock concept. Added rc-1037 for product and competing supply scope.
 - **Round 1118** (2026-11-30): Compared the lunar bulk silicate valuation with a vacuum demonstration of oxygen recovery from local regolith simulant. Added rc-1036 for coproduct scope and competing local supply.

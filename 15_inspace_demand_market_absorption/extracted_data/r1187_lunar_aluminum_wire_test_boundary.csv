@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+walls_etal_2026_lunar_simulant_aluminum_wire,Electrolysis feed purity,99.9,% alumina,"Materials and methods, manuscript p. 5",Pellet provenance not established
+walls_etal_2026_lunar_simulant_aluminum_wire,Electrolysis feed pellets,3,count,"Materials and methods, manuscript p. 5",No linked simulant mass
+walls_etal_2026_lunar_simulant_aluminum_wire,Analyzed product aluminum,99.16,%,Table 1,EMPA concentration
+walls_etal_2026_lunar_simulant_aluminum_wire,Drawn wire cross section diameter,1,mm,Figure 6B,Wire product geometry

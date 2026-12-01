@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_mars_surface_co2_market_fixture_2026,Mars CO2 utility,0.02,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 15,Launch-cost avoidance scenario.
+spacevalue_mars_surface_co2_market_fixture_2026,Mars CO2 direct value,3523.1989490487954,USD/kg CO2,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 15,Derived in-space value.
+spacevalue_mars_surface_co2_market_fixture_2026,Mars shared chemical allocation,1000,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 15,Assume sole use by one CO2 buyer for sensitivity.
+oleson_etal_2024_compass_mars_propellant_water_options,Compass plant methane output,4.6,kg CH4/h,"PDF p. 5, propellant production pallet","Design output, not measured intake."
+oleson_etal_2024_compass_mars_propellant_water_options,Compass carbon source,Local atmospheric CO2,feed,PDF pp. 2 and 5,Scroll pump collection and gas conditioning integrated.
+reeves_2016_ksc_marco_polo_co2_module_demonstration,Tested MARCO POLO pressurized CO2,88,g CO2/h,Demonstration results,"Ground analog collection module, not Compass throughput."
+,Ideal CO2 incorporated in methane carbon,12.65,kg CO2 equivalent/h,4.6 times 44/16,"100% carbon conversion, no other carbon source."
+,CH4 equivalent of full annual class allocation,363.636,kg CH4,1000 times 16/44,Stoichiometric bound.
+,Full allowance at concept methane rate,79.051,h,1000/(4.6 times 44/16),"Ideal supplement equivalent, not operating schedule."

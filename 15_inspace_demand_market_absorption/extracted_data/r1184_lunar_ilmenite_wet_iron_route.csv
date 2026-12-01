@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+wajima_2026_ilmenite_iron_electrodeposition,Maximum dissolved iron,1.56,mmol/g,"Results and Discussion, acid dissolution",Commercial ilmenite wet route
+wajima_2026_ilmenite_iron_electrodeposition,Reported iron dissolution percentage,23.7,%,"Results and Discussion, acid dissolution",Leach stage only
+wajima_2026_ilmenite_iron_electrodeposition,Maximum dissolved titanium,1.63,mmol/g,"Results and Discussion, acid dissolution",Dissolved titanium
+wajima_2026_ilmenite_iron_electrodeposition,Reported titanium dissolution percentage,24.8,%,"Results and Discussion, acid dissolution",Leach stage only
+wajima_2026_ilmenite_iron_electrodeposition,Overall iron recovery,unquantified,fraction,"Results and Discussion, electrodeposition",Deposit mass insufficient for yield or XRD
+,Nominal model iron content,0.368,kg Fe/kg phase,spacevalue/catalog.py ilmenite,Ideal contained coefficient
+,Nominal model titanium content,0.316,kg Ti/kg phase,spacevalue/catalog.py ilmenite,Ideal contained coefficient

@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+arredondo_etal_2024_iris_massalia_molecular_water,Iris molecular water,454,µg/g,Abstract; Table 4,"Surface estimate, ±202 µg/g"
+arredondo_etal_2024_iris_massalia_molecular_water,Massalia molecular water,448,µg/g,Abstract; Table 4,"Surface estimate, ±209 µg/g"
+jarmak_etal_2024_psyche_water_hydroxyl,Psyche 3 µm band depths,4.3–6,percent,Abstract,"Two observations, interpreted mainly as OH"
+jarmak_etal_2024_psyche_water_hydroxyl,Psyche molecular-water upper limit,39,ppm,Abstract,Surface upper limit from standard deviation near the 6 µm feature
+asteroidcatalog_zero_water_scope_record_2026,S-class ice fraction,0,kg/kg bulk,"reference/taxonomy_composition.csv, S row",Zero bulk water credited
+asteroidcatalog_zero_water_scope_record_2026,Xk-class ice fraction,0,kg/kg bulk,"reference/taxonomy_composition.csv, Xk row",Zero bulk water credited
+asteroidcatalog_zero_water_scope_record_2026,M-class ice fraction,0,kg/kg bulk,"reference/taxonomy_composition.csv, M row",Zero bulk water credited

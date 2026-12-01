@@ -1,0 +1,9 @@
+source_id,item,value,unit,location_in_source,notes
+gines_palomares_etal_2023_paver_lunar_simulant,Approximate maximum interlocking sample dimensions,250 × 250,mm,Abstract,Laser-melted EAC-1A simulant
+gines_palomares_etal_2023_paver_lunar_simulant,Compression test coupon count,10,coupons,"Results, Compression strength",Cut cubes with glass and crystalline phases
+gines_palomares_etal_2023_paver_lunar_simulant,Compression test cube side,10,mm,"Results, Compression strength",Different scale from paving elements
+gines_palomares_etal_2023_paver_lunar_simulant,Mean compressive strength,93.97,MPa,"Results, Compression strength",Standard deviation 55.88 MPa
+gines_palomares_etal_2023_paver_lunar_simulant,Three-layer sample thickness,22,mm,"Discussion, paragraph beginning Finally",Cracks developed in previously consolidated layers
+spacevalue_lunar_silicates_shielding_fixture_2026,Lunar silicates utility,0.03,fraction,"Lunar-surface fixture 1.22.1, silicates",Model output
+spacevalue_lunar_silicates_shielding_fixture_2026,Lunar silicates direct value after processing,1240.7727809697237,USD/kg,"Lunar-surface fixture 1.22.1, silicates",Model output
+spacevalue_lunar_silicates_shielding_fixture_2026,Lunar shielding allocation,7500,kg/year,"Lunar-surface fixture 1.22.1, silicates","Shared class ceiling, not paving demand"

@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_mars_surface_silicates_fixture_2026,Mars silicates utility,0.02,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 51,Model scenario.
+spacevalue_mars_surface_silicates_fixture_2026,Mars silicates direct value,3520.106892618649,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 51,Royalties and sale qualification not inferred.
+spacevalue_mars_surface_silicates_fixture_2026,Mars silicates shielding ceiling,3000,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 51,Shared class allowance.
+nasa_2014_hidh_mars_regolith_shielding,Local shielding comparison loading,20,g/cm2,"printed p. 537, Fig. 6.8-13 and text",Loading discussed for diminishing effectiveness in modeled habitat case.
+chow_etal_2017_mars_regolith_compaction,Mars-1a flexural strength,30-50,MPa,p. 4 summary,Ambient high-pressure compaction test.
+chow_etal_2017_mars_regolith_compaction,Bonding agent,Nanoparticulate iron oxide,material,p. 1 Abstract,Specific to tested simulant and preparation.
+,Coverage at comparison loading,15,m2,3000 kg divided by 200 kg/m2,"Coverage by mass alone, no dose equivalence."

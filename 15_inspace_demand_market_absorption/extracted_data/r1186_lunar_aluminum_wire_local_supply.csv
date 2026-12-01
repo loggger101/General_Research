@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+walls_etal_2026_lunar_simulant_aluminum_wire,Starting feed material,LHS-1,simulant designation,"p. 3769, Abstract",Lunar highlands simulant
+walls_etal_2026_lunar_simulant_aluminum_wire,Reported product aluminum purity,>=99,%,"p. 3769, Abstract",Authors compare with alloy 1100
+walls_etal_2026_lunar_simulant_aluminum_wire,Demonstrated product form,wire spool,product form,"p. 3769, Abstract",Potential electron-beam additive manufacturing feed
+,Catalog plagioclase aluminum yield,unassigned,model treatment,spacevalue/catalog.py plagioclase,Empty elemental yields

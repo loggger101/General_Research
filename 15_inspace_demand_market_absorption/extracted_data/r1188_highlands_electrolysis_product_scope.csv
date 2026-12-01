@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+schild_etal_2025_highlands_electrolysis_products,Oxygen extracted from simulant feedstock,97–99,% of feed oxygen,"p. 1, Abstract",Residual oxygen assessed by inert gas fusion
+schild_etal_2025_highlands_electrolysis_products,Main metallic phases,Al2Si2Ca; AlSiCa; Al-Si-Fe compounds,phase examples,"p. 1, Abstract",Often occur in multiphase particles
+schild_etal_2025_highlands_electrolysis_products,Reactor-derived contaminants,Cr; Mn; Ni; Mo,elements,"p. 1, Abstract",Detected in metallic products
+,Plagioclase molten-salt metal product,unassigned,model treatment,spacevalue/catalog.py plagioclase,Empty elemental yields; shielding category

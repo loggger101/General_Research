@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+ortega_etal_2025_anorthite_alumina_stage,Highest reported leach-stage yield,44,%,"Section 3.1, Table 1",Authors' reported stage yield
+ortega_etal_2025_anorthite_alumina_stage,Temperature for highest reported leach-stage yield,140,deg C,"Section 3.1, Table 1",Study conditions
+ortega_etal_2025_anorthite_alumina_stage,Electrolysis input,stock alumina,feed identity,Section 3.1,Separate from leached anorthite
+ortega_etal_2025_anorthite_alumina_stage,Metallic spheroid aluminum,>85,mass% Al,"p. 17, Abstract","Composition of spheroids, not process recovery"

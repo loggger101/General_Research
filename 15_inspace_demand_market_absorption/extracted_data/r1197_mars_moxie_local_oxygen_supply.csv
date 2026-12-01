@@ -1,0 +1,6 @@
+source_id,item,value,unit,location_in_source,notes
+nasa_2023_moxie_completed_oxygen_runs,Cumulative production,122,g O2,"NASA mission results, performance paragraph",Across 16 runs
+nasa_2023_moxie_completed_oxygen_runs,Total runs,16,count,"NASA mission results, performance paragraph",Intermittent experiment
+nasa_2023_moxie_completed_oxygen_runs,Peak reported production rate,12,g O2/h,"NASA mission results, performance paragraph",No sustained scale inferred
+nasa_2023_moxie_completed_oxygen_runs,Reported purity at peak rate,>=98,%,"NASA mission results, performance paragraph",No end-use product qualification inferred
+nasa_2023_moxie_completed_oxygen_runs,Final run production,9.8,g O2,"NASA mission results, performance paragraph","August 7, 2023"

@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+tharisa_2024_metallurgical_chromite_product_grade,Typical metallurgical concentrate chromium oxide,40–42,wt% Cr2O3,"PDF p. 39, Tharisa Minerals",Producer product range
+tharisa_2024_metallurgical_chromite_product_grade,Typical metallurgical concentrate silica ceiling,5,wt% SiO2,"PDF p. 39, Tharisa Minerals",Strictly below this level
+,Equivalent elemental chromium in typical concentrate,27.37–28.74,wt% Cr,40–42 wt% multiplied by 2Cr / (2Cr + 3O),Cr and O atomic masses 51.9961 and 15.999
+usgs_mcs2026_chromium_chapter,2025e US chromite ore price,290,USD/t gross ore,"Printed p. 66, Salient Statistics, Price row and 2025e column",Aggregate ore market comparator
+spacevalue_earth_chromite_contained_value_fixture_2026,Chromite reference chromium yield,0.465,kg/kg phase,Earth fixture chromite yields_json,Model contained fraction; no recovery applied
+spacevalue_earth_chromite_contained_value_fixture_2026,Chromite reference iron yield,0.25,kg/kg phase,Earth fixture chromite yields_json,Model contained fraction; no recovery applied
+spacevalue_earth_chromite_contained_value_fixture_2026,Chromium price,11.0,USD/kg chromium,Earth fixture chromium price_usd_per_kg,Refined elemental proxy
+spacevalue_earth_chromite_contained_value_fixture_2026,Iron price,0.319,USD/kg iron,Earth fixture iron price_usd_per_kg,Refined elemental proxy
+,Chromite gross contained metal value,5.19475,USD/kg phase,0.465 × 11 + 0.25 × 0.319,"Before recovery, payability and processing"

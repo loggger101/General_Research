@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+nasa_glenn_2026_leia_oxygen_topic2_performance,Scalable oxygen production capacity,10000,kg/year,Attachment B2 section 1.1.1,"Required scalability, not output demonstrated"
+nasa_glenn_2026_leia_oxygen_topic2_performance,Encouraged pilot scale,1000,kg/year,Attachment B2 section 1.2.1,Encouraged rather than required
+nasa_glenn_2026_leia_oxygen_topic2_performance,Pilot operating days assumed,200,days/year,Attachment B2 section 1.2.1,24-hour days
+nasa_glenn_2026_leia_oxygen_topic2_performance,Minimum integrated continuous run,48,hours,Attachment B2 section 1.7.1,Ground test
+nasa_glenn_2026_leia_oxygen_topic2_performance,"Notional non-condensable target, strict upper bound",1,%,Attachment B2 section 1.5.2,Output cleanliness target for downstream liquefaction
+nasa_glenn_2026_leia_oxygen_topic2_performance,"Notional condensable target, strict upper bound",0.5,%,Attachment B2 section 1.5.2,Output cleanliness target for downstream liquefaction
+nasa_glenn_2026_leia_oxygen_topic2_performance,Product capture and storage,not required,,Attachment B2 section 1.9.1,Output composition and mass measurement required

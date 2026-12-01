@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+johnson_etal_2025_cryofill_boiloff_test,Test 1 average oxygen boil-off,0.64,kg O2/h,Section 5.1 and Figure 25,Average over test hours 135 to 140
+johnson_etal_2025_cryofill_boiloff_test,Test 1 initial fill,50,%,Table 10,Prototype
+johnson_etal_2025_cryofill_boiloff_test,Test 1 cold wall temperature,250,K,Table 10,Imposed environment
+johnson_etal_2025_cryofill_boiloff_test,Test 1 initial pressure,207,kPa,Table 10,Initial condition

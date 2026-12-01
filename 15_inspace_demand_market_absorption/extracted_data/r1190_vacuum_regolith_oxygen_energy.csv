@@ -1,0 +1,5 @@
+source_id,item,value,unit,location_in_source,notes
+meier_etal_2025_vacuum_regolith_electrolysis,Measured oxygen per energy,0.6,mol O2/kWh,"Poster p. 1, Molten Regolith Electrolysis Testing",Approximate
+meier_etal_2025_vacuum_regolith_electrolysis,Average oxygen production,0.1,kg O2/h,"Poster p. 1, Molten Regolith Electrolysis Testing",Experimental rate
+,Implied experimental energy per oxygen output,52.09,kWh/kg O2,Calculated from poster,Product denominator; no liquefaction assumed
+,Generic Spacevalue plagioclase processing,1,kWh/kg phase,spacevalue/catalog.py IN_SPACE_PROCESSING_KWH_PER_KG,Different process and denominator

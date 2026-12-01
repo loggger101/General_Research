@@ -1,0 +1,6 @@
+source_id,item,value,unit,location_in_source,notes
+cline_davis_resendez_aston_2025_basalt_mmod_fabric,test article substituting for Nextel,basalt glass fiber fabric,product,PDF p. 1 abstract,Fibers produced by melting volcanic rock
+cline_davis_resendez_aston_2025_basalt_mmod_fabric,stuffed Whipple comparative performance,scale-dependent,test result,PDF p. 1 abstract,Conflicting results by geometric scale
+spacevalue_leo_silicates_market_fixture_2026,silicates utility,0.25,fraction,silicates row,LEO
+spacevalue_leo_silicates_market_fixture_2026,silicates direct value,432.7158871397064,USD/kg,silicates row,LEO
+spacevalue_leo_silicates_market_fixture_2026,shared shielding allowance,75000,kg/year,silicates row,Scenario ceiling

@@ -1,0 +1,9 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_mars_orbit_water_market_fixture_2026,Water utility,1,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.mars_orbit.csv line 8,Launch cost avoidance scenario.
+spacevalue_mars_orbit_water_market_fixture_2026,Water direct value,8951.098718545472,USD/kg water,tests/data/prices-2026-10-07/mineral_value_catalog.mars_orbit.csv line 8,Derived in space.
+spacevalue_mars_orbit_water_market_fixture_2026,Propellant allocation,33000,kg water/year,tests/data/prices-2026-10-07/mineral_value_catalog.mars_orbit.csv line 8,Class allowance displayed on water.
+palaszewski_2021_mars_moons_propellant_scenarios,Illustrative Mars Base Camp water batch,100,metric tonnes water,"PDF p. 6, ISRU Options","Architecture guide, no schedule or procurement."
+palaszewski_2021_mars_moons_propellant_scenarios,Illustrative hydrolox from batch,78,metric tonnes blend,"PDF p. 6, ISRU Options",Different product from water feed.
+palaszewski_2021_mars_moons_propellant_scenarios,Local water mass fraction assumption,1e-5 to 1e-1,kg water/kg feed,PDF pp. 6-7,Preliminary model and meteoritic analogue range.
+fraeman_etal_2014_phobos_deimos_metal_oh,Reported feature,2.8,micrometres,"Publisher abstract, CRISM finding","Metal-OH absorption, not an accessible ice grade."
+,Annual allocations equivalent to one water batch,3.0303,years at model allowance,100000/33000,"Comparison at single buyer full allocation, no storage losses."

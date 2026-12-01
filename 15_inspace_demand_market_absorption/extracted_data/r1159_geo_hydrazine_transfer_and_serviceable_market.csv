@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+orbitfab_kamino_geo_hydrazine_mission_2026,Kamino planned hydrazine delivery,50,kg,"Upcoming Missions, Kamino Mission","GEO-adjacent, requires RAFTI-enabled clients; no completed transfer reported"
+orbitfab_kamino_geo_hydrazine_mission_2026,Kamino listed launch window,Q2 2027,,"Upcoming Missions, Kamino Mission","Status In test, observed 2026-11-30"
+spacevalue_geo_fleet_to_propellant_allocation_2026,Modeled active GEO fleet benchmark,613,payloads,"catalog.py, IN_SPACE_ANNUAL_DEMAND_KG, GEO comment","Dated fleet count, not a serviceable cohort"
+spacevalue_geo_fleet_to_propellant_allocation_2026,GEO annual all-class import scenario,44600,kg/year,"catalog.py, IN_SPACE_ANNUAL_DEMAND_KG",Derived from assumed gross stationkeeping use
+spacevalue_geo_fleet_to_propellant_allocation_2026,Propellant share,0.55,fraction,"catalog.py, _DEMAND_SHARE_BY_CLASS",Common class share
+,Implied GEO propellant allocation,24530,kg/year,44600 × 0.55,Not a hydrazine market
+,Single 50 kg lot equivalents at modeled allocation,490.6,lots/year,24530 / 50,Scale comparison only; no observed cadence

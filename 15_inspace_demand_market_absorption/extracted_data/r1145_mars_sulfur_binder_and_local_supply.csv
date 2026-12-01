@@ -1,0 +1,9 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_mars_sulfur_and_troilite_fixture_2026,Mars elemental sulfur utility,0.05,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 14,Model scenario.
+spacevalue_mars_sulfur_and_troilite_fixture_2026,Mars elemental sulfur direct value,9109.368400837062,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 14,Derived in-space value.
+spacevalue_mars_sulfur_and_troilite_fixture_2026,Chemical allocation,1000,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 14,Shared class limit.
+spacevalue_mars_sulfur_and_troilite_fixture_2026,Troilite contained sulfur fraction,0.365,kg S/kg phase,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 33,Before recovery.
+wan_wendner_cusatis_2016_mars_sulfur_concrete,Preferred laboratory mix,50% sulfur and 50% Martian soil simulant,recipe,"Preprint Conclusions, PDF p. 23",No assumption of field acceptance.
+nasa_2024_curiosity_convict_lake_elemental_sulfur,Convict Lake crystalline material,Elemental sulfur,identity,PIA26307 APXS caption,Local occurrence only.
+,Equal-mass blend at binder allowance,2000,kg mix/year,1000 / 0.50,Illustrative 50 wt% binder scenario.
+,Ideal troilite required to supply allowance,2739.73,kg troilite/year,1000 / 0.365,Assumes full recovery to qualifying elemental sulfur.

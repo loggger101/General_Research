@@ -1,0 +1,4 @@
+source_id,item,value,unit,location_in_source,notes
+grotenrath_etal_2021_transient_oxygen_liquefaction,Initial simulated oxygen tank fill,5,vol%,"PDF p. 6, Results",Prototype model initial condition
+grotenrath_etal_2021_transient_oxygen_liquefaction,End of plotted simulation,95,vol%,"PDF p. 6, Results",Approximate modeled fill
+grotenrath_etal_2021_transient_oxygen_liquefaction,Difference in average tank pressure and temperatures,<2,%,"PDF p. 8, Conclusions",Sinusoidal and stepped cases with same average GOX feed; no flow-to-inventory delivery guarantee

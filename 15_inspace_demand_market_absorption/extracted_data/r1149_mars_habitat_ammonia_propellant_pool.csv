@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_mars_surface_ammonia_market_fixture_2026,Ammonia utility and delivered value,0.30; 55689.56,fraction; USD/kg NH3,tests/data/prices-2026-10-07/mineral_value_catalog.mars_surface.csv line 10,Derived in-space.
+spacevalue_mars_surface_water_market_fixture_2026;spacevalue_mars_surface_ammonia_market_fixture_2026,Water and ammonia common annual ceiling,11000,kg/year,Market helper replay: both in-space propellant,"Single shared budget, not a separate allocation for either."
+masangkay_sweterlitsch_frahlman_2026_supplying_nitrogen_moon_mars_ices2026_238,Air save Mars habitat N2 range,119-729,kg N2/mission,printed p. 14 Table 5,"Study scenario, not annual."
+masangkay_sweterlitsch_frahlman_2026_supplying_nitrogen_moon_mars_ices2026_238,No air save Mars habitat N2 range,1092-4620,kg N2/mission,printed p. 14 Table 5,"Study scenario, not annual."
+nist_webbook_ammonia_molecular_weight;ciaaw_abridged_atomic_weight_nitrogen,Ideal ammonia feed conversion,1.21586,kg NH3/kg N2,Molecular weights as R1073,Stoichiometric only.
+,Maximum air-save case equivalent NH3,886.36,kg NH3,729 times 1.21586,Complete conversion.
+,Maximum no-air-save case equivalent NH3,5617.27,kg NH3,4620 times 1.21586,Complete conversion.
+,Water capacity remaining after air-save NH3 case,10113.64,kg in example year,11000 minus NH3,Assume one habitat mission lands in one market year.
+,Water capacity remaining after no-air-save NH3 case,5382.73,kg in example year,11000 minus NH3,Same assumption; no other demand.

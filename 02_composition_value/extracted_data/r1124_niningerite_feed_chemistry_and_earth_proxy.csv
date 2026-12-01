@@ -1,0 +1,22 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_niningerite_earth_yield_fixture_2026,Default contained Fe,0.243,kg/kg niningerite,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 53,Analyst-selected composition.
+spacevalue_niningerite_earth_yield_fixture_2026,Default contained S,0.465,kg/kg niningerite,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 53,Analyst-selected composition.
+spacevalue_niningerite_earth_yield_fixture_2026,Refined iron proxy input,0.319,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 22,Heavy melting scrap.
+spacevalue_niningerite_earth_yield_fixture_2026,Sulfur proxy input,0.1,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 23,Reference elemental sulfur.
+,Default gross contained proxy,0.124017,USD/kg niningerite,0.243 times 0.319 plus 0.465 times 0.1,Before recovery or sale discounts.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 1 Fe,38.28,wt percent,"Table 3, niningerite column 1","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 1 S,42.85,wt percent,"Table 3, niningerite column 1","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 1 Microprobe total,96.83,wt percent,"Table 3, niningerite column 1","Reported, not normalized."
+,Analysis 1 gross contained proxy,0.164963,USD/kg niningerite,Same fixture element prices times raw reported mass fractions,Single specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 2 Fe,38.54,wt percent,"Table 3, niningerite column 2","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 2 S,41.81,wt percent,"Table 3, niningerite column 2","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 2 Microprobe total,95.49,wt percent,"Table 3, niningerite column 2","Reported, not normalized."
+,Analysis 2 gross contained proxy,0.164753,USD/kg niningerite,Same fixture element prices times raw reported mass fractions,Single specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 3 Fe,38.21,wt percent,"Table 3, niningerite column 3","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 3 S,42.52,wt percent,"Table 3, niningerite column 3","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 3 Microprobe total,95.88,wt percent,"Table 3, niningerite column 3","Reported, not normalized."
+,Analysis 3 gross contained proxy,0.16441,USD/kg niningerite,Same fixture element prices times raw reported mass fractions,Single specimen sensitivity.
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 4 Fe,39,wt percent,"Table 3, niningerite column 4","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 4 S,42.87,wt percent,"Table 3, niningerite column 4","Reported, not normalized."
+sikdar_rai_2021_pca91461_niningerite_chemistry,Analysis 4 Microprobe total,97.16,wt percent,"Table 3, niningerite column 4","Reported, not normalized."
+,Analysis 4 gross contained proxy,0.16728,USD/kg niningerite,Same fixture element prices times raw reported mass fractions,Single specimen sensitivity.

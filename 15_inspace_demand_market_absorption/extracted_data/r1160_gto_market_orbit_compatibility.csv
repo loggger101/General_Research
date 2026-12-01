@@ -1,0 +1,14 @@
+source_id,item,value,unit,location_in_source,notes
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-S1 injection apogee,65000,km altitude,How is this LEOP different,Approximate operator value
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-S1 injection perigee,300,km altitude,How is this LEOP different,Approximate
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-S1 injection inclination,21,degrees,How is this LEOP different,Approximate
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-I1 injection apogee,36000,km altitude,How is this LEOP different,Just under this value
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-I1 injection perigee,250,km altitude,How is this LEOP different,Approximate
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-I1 injection inclination,6,degrees,How is this LEOP different,Approximate
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-S1 perigee raising manoeuvres,3,maneuvers,Then what,Followed by apogee-lowering maneuvers
+eumetsat_2025_mtgs1_supersynchronous_transfer,MTG-S1 apogee lowering manoeuvres,2,maneuvers,Then what,Onboard engine
+spacevalue_gto_standard_orbit_market_record_2026,GTO import scenario,81600,kg/year,catalog.py IN_SPACE_ANNUAL_DEMAND_KG,One destination total
+spacevalue_gto_standard_orbit_market_record_2026,GTO standard-orbit perigee burn,2455,m/s,Spacecost reference/delta_v_segments.csv LEO to GTO (perigee burn),200 km parking orbit and apogee radius 42164 km
+spacevalue_gto_standard_orbit_market_record_2026,GTO water utility,0.8,fraction,Spacevalue fixture 1.22.1 GTO water,Matches GEO override
+spacevalue_gto_standard_orbit_market_record_2026,GTO water direct value after processing,3931.707006935748,USD/kg,Spacevalue fixture 1.22.1 GTO water,Scenario valuation
+spacevalue_gto_standard_orbit_market_record_2026,GTO shared propellant allocation,44880,kg/year,Spacevalue fixture 1.22.1 GTO water,One destination market

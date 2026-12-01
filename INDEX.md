@@ -211,7 +211,7 @@ _Backings: AsteroidCatalog material fractions and spacevalue `catalog.py` minera
 | morimoto_1988_nomenclature_pyroxenes | T1 | Morimoto 1988, IMA pyroxene nomenclature (Bull. Minéral. 111) | read, not hosted | pyroxene formula needs two Mg/Fe/Ca cations (rc-242) |
 | spacevalue_full_residual_valuation_record_2026 | T4 | Whole-body residual valuation, pinned record | read, not hosted | zero named fraction suppresses residual floor (rc-263) |
 | kaplan_2026_bennu_water_hydroxyl_ovirs_sample | T1 | Kaplan et al. (2026), Bennu water and hydroxyl spectra (Meteoritics & Planetary Science) | read, not hosted | rc-334: Bennu sample is OH-dominated; hydration spectra do not set bulk water fraction |
-| king_2026_bennu_xrd_interlayer_water | T1 | King et al. (2026), Bennu X-ray diffraction and interlayer water (Meteoritics & Planetary Science 61:1077–1094) | read, not hosted | rc-334: local clay interlayer water and subsurface sampling qualify the B-row water proxy |
+| king_2026_bennu_xrd_interlayer_water | T1 | King et al. (2026), Bennu X-ray diffraction and interlayer water (Meteoritics & Planetary Science 61:1077–1094) | read, not hosted | Bennu clay interlayer water (rc-334) and sample accessory modes (rc-1073) |
 | izawa_flemming_king_peterson_mccausland_2010_tagish_lake_modal_xrd | T1 | Izawa et al., Tagish Lake XRD modal mineralogy (MAPS 45:675-698; DOI 10.1111/j.1945-5100.2010.01043.x) | read, not hosted | Sample-correlated magnetite, sulfide and carbonate modes; tests D/Z/P _ACC_TL provenance, but heterogeneous fragments do not define a single analogue mix |
 | lee_lindgren_2016_murchison_cm_mineralogy_chondrule_alteration | T1 | Lee & Lindgren, Murchison CM chondrule alteration (MAPS 51:1003-1021, 2016) | read, not hosted | Murchison XRD modal comparator for the unsourced AsteroidCatalog `_SIL_CM` 85/10/5 mass split; scope and basis need review |
 | demeo_carry_2015_asteroids_iv_composition_taxonomy | T1 | DeMeo & Carry, asteroid compositional structure (Asteroids IV) | verified live, not hosted | X-complex degeneracy; Sa/Sr/Sv mineralogical diversity vs. assumed bulk fractions (rc-419) |
@@ -380,6 +380,28 @@ _Backings: AsteroidCatalog material fractions and spacevalue `catalog.py` minera
 | spacevalue_meteoritic_phosphide_liberation_and_yield_2026 | T4 | Spacevalue phosphide separation and yield | pinned code and export checked | Product grouping and assay |
 | henderson_1965_iron_meteorite_nodule_microstructure | T2 | Henderson, iron meteorite nodules | read, not hosted | Cohenite and phosphide textures |
 | miler_gosar_2011_javorje_phosphide_microstructure | T1 | Miler and Gosar, Javorje iron | read, not hosted | Phosphide textures and EDS |
+| sikdar_rai_2021_pca91461_niningerite_chemistry | T1 | PCA 91461 niningerite chemistry | live table read | Fe and S grain content |
+| spacevalue_niningerite_earth_yield_fixture_2026 | T4 | Niningerite Earth yield fixture | pinned data read | default fractions and proxy inputs |
+| spacevalue_daubreelite_earth_yield_fixture_2026 | T4 | Daubreelite Earth yield fixture | pinned data read | stoichiometry and chromium input |
+| spacevalue_troilite_earth_yield_fixture_2026 | T4 | Troilite Earth yield fixture | pinned data read | default and trace price inputs |
+| spacevalue_kamacite_earth_yield_fixture_2026 | T4 | Kamacite Earth fixture | pinned data read | nickel yield and price |
+| asteroidcatalog_xe_kamacite_mass_path_2026 | T4 | Xe kamacite mass path | pinned code and data read | bulk-to-phase metal basis |
+| weisberg_etal_1995_e3_perryite_modal_abundance | T2 | E3 measured phase modes | live PDF read | kamacite and perryite volume |
+| britvin_etal_2021_perryite_crystal_density | T1 | Mount Egerton perryite | live PDF read | crystal density |
+| spacevalue_schreibersite_yield_fixture_2026 | T4 | Schreibersite Earth fixture | pinned data read | default grades and density |
+| asteroidcatalog_b_type_accessory_mass_record_2026 | T4 | AsteroidCatalog B-type accessories | pinned code read | CI scenario mass fractions |
+| spacevalue_bennu_modal_density_fixture_2026 | T4 | Spacevalue phase density fixture | pinned data read | Bennu sensitivity inputs |
+| milliken_etal_2026_bennu_spectral_evolution_polana | T1 | Milliken et al., Bennu and Polana spectra | read, not hosted | wavelength-dependent classification |
+| asteroidcatalog_bc_polana_composition_sensitivity_2026 | T4 | AsteroidCatalog B/C composition selection | pinned code read | water proxy sensitivity |
+| rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen | T1 | Rivkin et al., JWST surface hydrogen | paper read | Pallas and Hygiea spectral estimates |
+| asteroidcatalog_large_body_bc_water_proxy_2026 | T4 | AsteroidCatalog B/C water proxies | pinned code read | bulk scenario comparison |
+| rivkin_etal_2011_lutetia_spex_hemispheres | T1 | Rivkin et al., Lutetia spectra | preprint read | albedo and hemispheric variation |
+| coradini_etal_2011_lutetia_virtis_surface | T1 | Coradini et al., Lutetia VIRTIS | abstract read | observed-area composition |
+| asteroidcatalog_lutetia_xc_albedo_metal_route_2026 | T4 | AsteroidCatalog Xc-to-M replay | pinned code read | metal prior |
+| arredondo_etal_2024_iris_massalia_molecular_water | T1 | Arredondo et al., Iris and Massalia | abstract read | molecular surface water |
+| jarmak_etal_2024_psyche_water_hydroxyl | T1 | Jarmak et al., Psyche hydration | abstract read | OH and molecular-water limit |
+| asteroidcatalog_zero_water_scope_record_2026 | T4 | AsteroidCatalog zero water convention | pinned code read | credited bulk water |
+| righter_2026_bennu_ten_aggregate_mineralogy | T1 | Righter et al. Bennu aggregate mineralogy | read, not hosted | Bennu sulfide grain chemistry |
 
 ## Domain 3 — Δv budgets and propulsion performance tables
 
@@ -1563,6 +1585,113 @@ _Backings: spacevalue `catalog.py` `IN_SPACE_UTILITY` (market side), `IN_SPACE_A
 | asteroidcatalog_l_hibonite_accessory_2026 | T4 | L-class hibonite assignment | pinned code read | modeled accessory mass |
 | spacevalue_lunar_carbon_fixture_2026 | T4 | Lunar carbon fixture | pinned data read | bulk carbon value |
 | haggerty_etal_2025_carbothermal_carbon_recycle | T2 | Sierra Space carbothermal test | live PDF read | methane recycle |
+| spacevalue_lunar_copper_fixture_2026 | T4 | Lunar copper fixture | pinned data read | valuation and ceiling |
+| thomas_granger_csank_2023_lunar_microgrid_cable | T2 | NASA lunar microgrid trade | live PDF read | copper cable concept |
+| barth_pike_2022_lunar_fission_power_transmission | T2 | NASA lunar fission transmission trade | live PDF read | aluminum conductor alternative |
+| spacevalue_lunar_phosphate_fixture_2026 | T4 | Lunar phosphate fixture | pinned data read | mass and valuation basis |
+| goins_etal_1996_space_crop_nutrient_solution | T2 | NASA crop nutrient solution | live PDF read | soluble phosphate comparator |
+| spacevalue_lunar_schreibersite_phosphorus_route_2026 | T4 | Lunar schreibersite valuation route | pinned data and code read | contained P and product pricing |
+| spacevalue_phosphate_product_caps_replay_2026 | T4 | Spacevalue phosphate market-key replay | pinned data and code read | Earth coproduct cap basis |
+| insg_2026_october_primary_nickel_market | T2 | INSG October nickel outlook | live PDF read | primary production and usage |
+| lme_primary_nickel_good_delivery_2026 | T3 | LME nickel delivery terms | live exchange read | purity, shape and brand |
+| cobalt_institute_2026_cobalt_market_report_2025 | T2 | Cobalt Institute 2025 market report | live PDF read | refined product mix |
+| lme_cobalt_physical_delivery_grade_2026 | T3 | LME cobalt physical terms | live exchange read | purity and brand |
+| spacevalue_cobalt_earth_ceiling_fixture_2026 | T4 | Spacevalue Earth cobalt fixture | pinned data read | ceiling and price |
+| icsg_2026_april_copper_mine_refined_usage | T2 | ICSG April 2026 copper report | live PDF read | source-specific 2025 world totals |
+| cme_comex_copper_chapter_111_physical_grade | T3 | COMEX copper physical rule | live PDF read | Grade 1 cathode acceptance |
+| spacevalue_earth_copper_market_fixture_2026 | T4 | Spacevalue Earth copper fixture | pinned data read | limit and quote bases |
+| metals_focus_2026_world_silver_supply_demand | T2 | World Silver Survey 2026 | live PDF read | mine, recycling and demand |
+| cme_comex_silver_chapter_112_physical_grade | T3 | COMEX silver physical terms | live PDF read | purity and lot |
+| spacevalue_earth_silver_market_fixture_2026 | T4 | Spacevalue Earth silver fixture | pinned data read | scale and quote |
+| world_gold_council_2026_full_year_2025_flows | T2 | World Gold Council 2025 flows | live table read | supply and buyer segments |
+| cme_comex_gold_chapter_113_physical_grade | T3 | COMEX gold physical terms | live PDF read | grade and approved bar |
+| spacevalue_earth_gold_market_fixture_2026 | T4 | Spacevalue Earth gold fixture | pinned data read | ceiling and quote |
+| imoa_2026_molybdenum_2025_first_use | T2 | IMOA 2025 molybdenum market | live series read | new production and first use |
+| imoa_technical_molybdenum_oxide_product | T3 | IMOA technical molybdenum oxide | live HTML | product grade |
+| spacevalue_molybdenum_earth_product_fixture_2026 | T4 | Spacevalue Earth molybdenum fixture | pinned data read | quote and trace grade |
+| spacevalue_earth_tungsten_apt_fixture_2026 | T4 | Spacevalue Earth tungsten fixture | pinned data read | APT quote and trace W |
+| rhenium_alloys_2026_pellet_product_grades | T4 | Rhenium Alloys pellet grades | live producer read | pellet form and purity |
+| spacevalue_rhenium_earth_product_fixture_2026 | T4 | Spacevalue Earth rhenium fixture | pinned data read | price, limit and trace content |
+| tolcin_2025_usgs_2020_germanium_refinery_scope | T3 | USGS 2020 germanium yearbook | live PDF read | dated non-US refinery scale |
+| umicore_germanium_refinery_feed_grade_2026 | T4 | Umicore germanium refinery | live HTML | feed and recycling terms |
+| spacevalue_earth_germanium_feed_fixture_2026 | T4 | Spacevalue Earth germanium fixture | pinned data read | feed grade and quote |
+| nichia_high_purity_gallium_product_2026 | T4 | Nichia gallium grades | live producer read | high-purity product |
+| spacevalue_earth_gallium_market_fixture_2026 | T4 | Spacevalue Earth gallium fixture | pinned data read | grade and scale inputs |
+| midhani_2025_grade_ii_titanium_sponge_eoi | T2 | MIDHANI titanium sponge EOI | live PDF read | actual buyer terms and lot |
+| spacevalue_earth_titanium_sponge_route_fixture_2026 | T4 | Spacevalue Earth titanium fixture | pinned data read | oxide yields and sponge quote |
+| usgs_mcs2026_titanium_minerals_ilmenite_imports | T3 | USGS titanium concentrates | live PDF read | ilmenite import comparator |
+| tronox_2025_ilmenite_pigment_feed_grades | T4 | Tronox pigment feed grades | live PDF read | sulfate and chloride ranges |
+| nasa_2014_hidh_mars_regolith_shielding | T2 | NASA Mars shielding handbook | live PDF read | local regolith loading |
+| chow_etal_2017_mars_regolith_compaction | T1 | Mars-1a regolith compaction | live PDF read | local construction analog |
+| spacevalue_mars_surface_silicates_fixture_2026 | T4 | Spacevalue Mars silicates fixture | pinned data read | value and ceiling |
+| wan_wendner_cusatis_2016_mars_sulfur_concrete | T1 | Mars simulant sulfur concrete | live PDF read | binder use and mix |
+| nasa_2024_curiosity_convict_lake_elemental_sulfur | T4 | Curiosity elemental sulfur | live observation | local occurrence |
+| spacevalue_mars_sulfur_and_troilite_fixture_2026 | T4 | Mars sulfur and troilite fixture | pinned data read | value and allocation |
+| palaszewski_2021_mars_moons_propellant_scenarios | T2 | NASA Mars moons water scenario | live PDF read | modeled water lot and sensitivity |
+| fraeman_etal_2014_phobos_deimos_metal_oh | T1 | Phobos and Deimos CRISM bands | live abstract | hydration proxy |
+| spacevalue_mars_orbit_water_market_fixture_2026 | T4 | Mars-orbit water fixture | pinned data read | utility and allocation |
+| oleson_etal_2024_compass_mars_propellant_water_options | T2 | NASA Compass Mars water cases | live PDF read | feed stock and local alternatives |
+| spacevalue_mars_surface_water_market_fixture_2026 | T4 | Spacevalue Mars-surface water fixture | pinned data read | utility and market limit |
+| spacevalue_mars_surface_co2_market_fixture_2026 | T4 | Mars CO2 market fixture | pinned data read | value and chemical allowance |
+| spacevalue_mars_surface_ammonia_market_fixture_2026 | T4 | Mars ammonia market fixture | pinned data and code read | shared cap and ammonia uses |
+| iss_national_lab_2023_furphy_water_transfer | T4 | ISS Furphy water demonstration | live project read | transfer and inventory |
+| spacevalue_leo_water_market_fixture_2026 | T4 | Spacevalue LEO water fixture | pinned data read | value and ceiling |
+| esa_2022_iss_metal_printer_316l_specimen | T4 | ESA ISS printer specification | PDF read | 316L specimen |
+| esa_2024_iss_metal_printer_flight_demonstration | T4 | ESA ISS printer flight project | project accounts read | wire and print scale |
+| spacevalue_leo_nickel_iron_market_fixture_2026 | T4 | Spacevalue LEO nickel-iron fixture | pinned data read | utility and ceiling |
+| spacevalue_leo_ammonia_market_fixture_2026 | T4 | Spacevalue LEO ammonia fixture | pinned data read | utility and ceiling |
+| cline_davis_resendez_aston_2025_basalt_mmod_fabric | T2 | Cline et al. basalt shielding tests | PDF read | finished fabric performance |
+| spacevalue_leo_silicates_market_fixture_2026 | T4 | Spacevalue LEO silicates fixture | pinned data read | utility and ceiling |
+| barta_anderson_lange_2015_iss_eclss_co2_mass_flow | T2 | NASA ISS life support mass balance | PDF read | local CO2 feed and venting |
+| spacevalue_leo_co2_market_fixture_2026 | T4 | Spacevalue LEO carbon dioxide fixture | pinned data read | utility and ceiling |
+| george_etal_2024_artemis_i_orion_radiation | T1 | George et al., Artemis I radiation | read, not hosted | shielding geometry and dose |
+| spacevalue_cislunar_silicate_shielding_fixture_2026 | T4 | Spacevalue cislunar shielding fixture | pinned data read | utility and shared ceiling |
+| nasa_glenn_2026_leia_oxygen_topic2_performance | T2 | NASA LEIA oxygen solicitation | attachment read | local supply and output quality |
+| orbitfab_kamino_geo_hydrazine_mission_2026 | T4 | Orbit Fab Kamino mission | operator listing read | planned compatible transfer lot |
+| spacevalue_geo_fleet_to_propellant_allocation_2026 | T4 | Spacevalue GEO fleet allocation | pinned code read | gross basis and propellant share |
+| eumetsat_2025_mtgs1_supersynchronous_transfer | T4 | EUMETSAT MTG-S1 orbit raising | operator account read | transfer orbit diversity |
+| spacevalue_gto_standard_orbit_market_record_2026 | T4 | GTO orbit and market inputs | pinned data read | transfer cost and demand |
+| bluefors_2025_interlune_helium3_offtake | T4 | Bluefors helium-3 agreement | buyer release read | Earth cryogenics volume |
+| nagao_etal_2011_itokawa_noble_gas_grains | T1 | Nagao et al., Itokawa noble gases | abstract read | returned-grain helium |
+| nasa_2026_interlune_resource_development_award | T4 | NASA Interlune award | agency release read | development contract |
+| spacevalue_helium3_catalog_coverage_record_2026 | T4 | Spacevalue product coverage | pinned fixtures read | Earth and lunar scope |
+| gines_palomares_etal_2023_paver_lunar_simulant | T1 | Ginés-Palomares et al., lunar paving | paper read | local simulant paving and cracking |
+| nababan_etal_2025_mgs1_iron_alloy_reduction | T1 | Nababan et al., Mars simulant iron | abstract read | local iron and Fe-Si comparator |
+| spacevalue_mars_surface_structural_metals_fixture_2026 | T4 | Spacevalue Mars structural metals | pinned fixture read | utility and shared ceiling |
+| ziglar_elsperman_2024_mars_transit_habitat_structure | T2 | Ziglar and Elsperman, Mars habitat structure | PDF read | installed material and deployment |
+| spacevalue_mars_orbit_iron_market_fixture_2026 | T4 | Spacevalue Mars-orbit structural metals | pinned fixture read | utility and shared ceiling |
+| nasa_2020_gateway_logistics_services_award | T4 | NASA Gateway logistics award | award read | logistics service scope |
+| nasa_oig_2026_ml26_002_gateway_staging_shift | T2 | NASA OIG Artemis reformulation | memo read | staging shift |
+| spacevalue_cislunar_nrho_import_scenario_2026 | T4 | Spacevalue NRHO import scenario | pinned data read | destination and annual ceiling |
+| tharisa_2024_metallurgical_chromite_product_grade | T4 | Tharisa chromite grades | PDF read | Cr2O3 and silica product scope |
+| spacevalue_earth_chromite_contained_value_fixture_2026 | T4 | Spacevalue Earth chromite fixture | pinned data read | contained Fe and Cr basis |
+| nmg_2026_q3_graphite_offtake_products | T4 | NMG graphite offtake | filing read | distinct concentrate and anode volumes |
+| nmg_2026_sec_graphite_anode_price_spec | T4 | NMG anode pricing benchmark | filing read | purity and specific capacity |
+| spacevalue_earth_carbon_product_fixture_2026 | T4 | Spacevalue Earth carbon fixture | pinned data read | generic price and ceiling |
+| perry_carrasquillo_harris_2006_iss_palladium_bed | T2 | Perry et al., ISS palladium catalyst | PDF read | supported Pd inventory |
+| spacevalue_leo_palladium_market_fixture_2026 | T4 | Spacevalue LEO palladium fixture | pinned data read | Earth-return route |
+| infinity_2026_nasa_lunar_fuel_cell_delivery | T4 | Infinity lunar fuel cell | delivery statement read | prototype stack |
+| usaspending_80nssc25c0453_rfc_development | T4 | NASA 2 kW fuel-cell contract | award record read | development scope |
+| spacevalue_lunar_surface_platinum_fixture_2026 | T4 | Spacevalue lunar platinum fixture | pinned data read | Earth-return route |
+| spacevalue_mars_surface_nickel_catalyst_scope_2026 | T4 | Spacevalue Mars nickel fixture | pinned data read | structural market assignment |
+| colaprete_etal_2010_lcross_cabeus_water_ice | T1 | Colaprete et al., LCROSS ejecta | abstract read | local ice estimate |
+| li_etal_2018_lunar_polar_exposed_water_ice | T1 | Li et al., lunar exposed ice | paper read | optical surface detections |
+| spacevalue_lunar_surface_water_market_fixture_2026 | T4 | Spacevalue lunar water fixture | pinned data read | utility and allowance |
+| spacevalue_lunar_surface_ammonia_market_fixture_2026 | T4 | Spacevalue lunar ammonia fixture | pinned data read | utility and shared allowance |
+| fortescue_2026_iron_bridge_magnetite_sales | T4 | Fortescue FY26 magnetite sales | filing read | dry price and wet shipments |
+| fortescue_2022_iron_bridge_concentrate_grade | T4 | Fortescue Iron Bridge grade | release read | design concentrate grade |
+| spacevalue_earth_magnetite_contained_value_fixture_2026 | T4 | Spacevalue Earth magnetite fixture | pinned data read | contained Fe value |
+| wajima_2026_ilmenite_iron_electrodeposition | T1 | Wajima, ilmenite iron electrodeposition | read, not hosted | lunar wet-route recovery |
+| belvin_etal_2006_lunar_habitat_structures | T1 | Belvin et al., lunar habitat structures | read, not hosted | aluminum structural use |
+| walls_etal_2026_lunar_simulant_aluminum_wire | T1 | Walls et al., lunar aluminum wire experiment | read, not hosted | alumina-to-wire test |
+| schild_etal_2025_highlands_electrolysis_products | T1 | Schild et al., highlands electrolysis products | abstract | mixed metal product |
+| ortega_etal_2025_anorthite_alumina_stage | T1 | Ortega et al., anorthite and aluminum | read, not hosted | leach-stage yield |
+| meier_etal_2025_vacuum_regolith_electrolysis | T1 | Meier et al., vacuum regolith electrolysis | read, not hosted | oxygen and energy |
+| grotenrath_etal_2021_transient_oxygen_liquefaction | T1 | Grotenrath et al., oxygen liquefaction | read, not hosted | transient tank model |
+| johnson_etal_2023_cryofill_oxygen_prototype | T1 | Johnson et al., CryoFILL prototype | read, not hosted | measured oxygen liquefaction |
+| johnson_etal_2025_cryofill_boiloff_test | T1 | Johnson et al., CryoFILL boil-off | read, not hosted | passive oxygen loss |
+| chen_sweterlitsch_2022_lunar_life_support_oxygen | T1 | Chen and Sweterlitsch, lunar life support oxygen | read, not hosted | crew oxygen demand |
+| nasa_2023_moxie_completed_oxygen_runs | T1 | NASA, final MOXIE oxygen output | read, not hosted | local Mars oxygen |
 ## Domain 16 — Reliability, learning curves & hardware service life
 
 _Backings: `operational_costs.csv` launch reliability, spacecraft MTBF, mining success and growth, rig life, trips and salvage rows; `calc.py` `learning_curve_rate`._

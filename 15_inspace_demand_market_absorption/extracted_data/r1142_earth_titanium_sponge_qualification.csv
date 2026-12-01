@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+midhani_2025_grade_ii_titanium_sponge_eoi,Grade II qualification EOI quantity,1500,kg titanium sponge,Cover and Annexure I section 1.1,"Solicited quantity, no award identified."
+midhani_2025_grade_ii_titanium_sponge_eoi,Stated annual requirement,600,metric tonnes sponge/year,Invitation to Tender,"Approximate purchaser estimate, not EOI quantity."
+midhani_2025_grade_ii_titanium_sponge_eoi,Oxygen limit,0.06,wt percent,Annexure I composition table,Maximum for this specification.
+midhani_2025_grade_ii_titanium_sponge_eoi,Required manufacture,Kroll process and vacuum distillation,process specification,Annexure I section 2.1,This buyer requirement only.
+spacevalue_earth_titanium_sponge_route_fixture_2026,Titanium reference and Earth scale,13; 320000000,USD/kg; kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 18,Sponge comparator.
+spacevalue_earth_titanium_sponge_route_fixture_2026,Contained Ti in ilmenite and perovskite,0.316; 0.352,kg Ti/kg mineral,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv lines 46 and 56,"Modeled composition, no oxide sale quote."
+usgs_mcs2026_titanium_chapter,2025 world sponge production estimate,370000,metric tonnes,printed p. 197 world total,"Output, not buyer market."
+,Ilmenite ideal feed for qualification lot,4746.84,kg mineral,1500/0.316,Assumes one kilogram qualified sponge per kg recovered Ti at ideal recovery.
+,Perovskite ideal feed for qualification lot,4261.36,kg mineral,1500/0.352,Assumes ideal recovery and buyer-grade product.

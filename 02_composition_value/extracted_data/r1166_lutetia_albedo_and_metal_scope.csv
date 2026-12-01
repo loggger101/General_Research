@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+rivkin_etal_2011_lutetia_spex_hemispheres,Reported visible-near-IR taxonomic assignment,Xc,,"Preprint p. 3, Introduction and Motivation",Bus–DeMeo assignment cited by authors
+rivkin_etal_2011_lutetia_spex_hemispheres,Reported geometric albedo alternatives,0.13;0.18,fraction,"Preprint p. 4, Introduction and Motivation",Values reported from Lamy et al. for alternate phase functions
+rivkin_etal_2011_lutetia_spex_hemispheres,Southern 3 µm band depth,3–5,percent,Preprint p. 2 abstract,"Approximate band depth, not mineral mass"
+rivkin_etal_2011_lutetia_spex_hemispheres,Northern 3 µm band depth,≤2,percent,Preprint p. 2 abstract,"Approximate band depth, not mineral mass"
+coradini_etal_2011_lutetia_virtis_surface,VIRTIS observed-area non-detection window,0.4–3.5,µm,p. 492 abstract,Silicate and hydrated mineral absorption features not detected in observed area
+asteroidcatalog_lutetia_xc_albedo_metal_route_2026,M routing interval lower bound,0.1,fraction,"taxonomy.py, X_SPLIT_BOUNDS",Inclusive lower bound for X/Xc to M
+asteroidcatalog_lutetia_xc_albedo_metal_route_2026,M routing interval upper bound,0.3,fraction,"taxonomy.py, X_SPLIT_BOUNDS",Exclusive upper bound for X/Xc to M
+asteroidcatalog_lutetia_xc_albedo_metal_route_2026,M modeled metal fraction,0.5,kg/kg bulk,"reference/taxonomy_composition.csv, M row",Class prior
+,Lutetia input replay: either quoted albedo with Xc prior,500,kg/t bulk,Both values fall in the M interval; 0.50 × 1000,"Conditional class output, not a live catalog-row claim or assay"

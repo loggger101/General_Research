@@ -1,0 +1,7 @@
+source_id,item,value,unit,location_in_source,notes
+nmg_2026_q3_graphite_offtake_products,Panasonic Energy planned active anode material output,13000,t/year,"PDF pp. 13 and 15, Bécancour plant and Commercial Strategy",Subject to commercial operation and final product qualification
+nmg_2026_q3_graphite_offtake_products,Canadian supply and marketing agreement aggregate concentrate,30000,t/year,"PDF p. 15, Commercial Strategy","Graphite concentrate, different scope from active anode material"
+nmg_2026_sec_graphite_anode_price_spec,High-energy active anode pricing benchmark carbon threshold,99.97,wt% C,Graphite commercialization pricing discussion,"Benchmark definition, not Panasonic acceptance specification"
+nmg_2026_sec_graphite_anode_price_spec,High-energy active anode pricing benchmark specific capacity,360–370,mAh/g,Graphite commercialization pricing discussion,"Benchmark definition, not Panasonic acceptance specification"
+spacevalue_earth_carbon_product_fixture_2026,Earth generic carbon price,0.2,USD/kg,Earth fixture 1.22.1 carbon row,Amorphous / graphitic carbon
+spacevalue_earth_carbon_product_fixture_2026,Earth generic carbon ceiling,1000000000000,kg/year,Earth fixture 1.22.1 carbon row,Scenario ceiling; no qualified graphite product in this row

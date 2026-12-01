@@ -1,0 +1,6 @@
+source_id,item,value,unit,location_in_source,notes
+belvin_etal_2006_lunar_habitat_structures,Apollo ascent-stage structural subsystem,465,kg,"PDF p. 10, Rigid Habitat Systems","Pressure vessel and supports dominate; subsystem mass, not purchased alloy mass"
+belvin_etal_2006_lunar_habitat_structures,Apollo structural share of dry ascent stage,22.5,%,"PDF p. 10, Rigid Habitat Systems",Excludes protection subsystem
+belvin_etal_2006_lunar_habitat_structures,ESAS baseline pressure-shell sizing alloy,2024-T3,alloy designation,"PDF p. 10, Rigid Habitat Systems",Design study
+belvin_etal_2006_lunar_habitat_structures,ESAS 2195 aluminum-lithium modeled mass reduction,14,%,"PDF p. 10, Rigid Habitat Systems",Versus 2024-T3 sizing baseline
+,Aluminum yield in hibonite,unassigned,model treatment,spacevalue/catalog.py hibonite,Extraction deferred

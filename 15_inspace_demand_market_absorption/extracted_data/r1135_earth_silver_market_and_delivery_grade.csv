@@ -1,0 +1,13 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_earth_silver_market_fixture_2026,Model Earth silver ceiling,26000000,kg Ag/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 10,Mine-output proxy.
+spacevalue_earth_silver_market_fixture_2026,Stored live price and reference fallback,1969.554681; 1675.10,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 10,COMEX SI=F and Umicore indication respectively.
+usgs_mcs2026_silver_chapter,USGS 2025 estimated mine production,26000,metric tonnes Ag,World Mine Production and Reserves,Model basis.
+metals_focus_2026_world_silver_supply_demand,2025 mine production,26331,metric tonnes Ag,PDF p. 67 Appendix 1 2025 column,Separate market survey estimate.
+metals_focus_2026_world_silver_supply_demand,2025 recycling,6145,metric tonnes Ag,PDF p. 67 Appendix 1 2025 column,Component of supply.
+metals_focus_2026_world_silver_supply_demand,2025 total silver supply,33914,metric tonnes Ag,PDF p. 67 Appendix 1 2025 column,Total supply includes other components.
+metals_focus_2026_world_silver_supply_demand,2025 total silver demand,35166,metric tonnes Ag,PDF p. 67 Appendix 1 2025 column,Multiple buyer segments.
+metals_focus_2026_world_silver_supply_demand,2025 industrial demand,20446,metric tonnes Ag,PDF p. 67 Appendix 1 2025 column,No asteroid buyer attribution.
+metals_focus_2026_world_silver_supply_demand,2025 coin and net bar demand,6770,metric tonnes Ag,PDF p. 67 Appendix 1 2025 column,"Investment segment, not exchange delivery volume."
+cme_comex_silver_chapter_112_physical_grade,Minimum fineness,999,parts per thousand,p. 1 Rule 112101,Brand must be approved.
+cme_comex_silver_chapter_112_physical_grade,Nominal physical contract lot,5000,troy oz,p. 1 Rule 112101,10% lot tolerance.
+,Nominal lot mass,155.5175,kg,5000 times COMEX documentation conversion 31.1035 g/oz / 1000,Rounded per rulebook conversion.

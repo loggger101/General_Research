@@ -1,0 +1,14 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_earth_gold_market_fixture_2026,Earth model ceiling,3300,metric tonnes Au/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 4,Mine-output scale proxy.
+spacevalue_earth_gold_market_fixture_2026,GC=F and fallback reference,134239.005866; 130335.90,USD/kg,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 4,Stored COMEX-linked quote and Umicore fallback respectively.
+usgs_mineral_commodity_summaries_2026,USGS 2025 estimated mine output,3300,metric tonnes Au/year,"Gold chapter, World Mine Production and Reserves",Model basis.
+world_gold_council_2026_full_year_2025_flows,2025 mine production,3671.6,metric tonnes Au,Table 1 2025 column,World Gold Council estimate.
+world_gold_council_2026_full_year_2025_flows,2025 recycled gold,1404.3,metric tonnes Au,Table 1 2025 column,Separate source of supply.
+world_gold_council_2026_full_year_2025_flows,2025 net producer hedging,-73.6,metric tonnes Au,Table 1 2025 column,Mine production plus recycling and hedging yields total supply.
+world_gold_council_2026_full_year_2025_flows,2025 total demand including OTC,5002.3,metric tonnes Au,Table 1 2025 column,World Gold Council balance.
+world_gold_council_2026_full_year_2025_flows,2025 jewellery fabrication,1638.0,metric tonnes Au,Table 1 2025 column,Sector throughput.
+world_gold_council_2026_full_year_2025_flows,2025 investment,2175.3,metric tonnes Au,Table 1 2025 column,Includes bar and coin and ETFs.
+world_gold_council_2026_full_year_2025_flows,2025 central banks and other institutions,863.3,metric tonnes Au,Table 1 2025 column,Net sector flow.
+world_gold_council_2026_full_year_2025_flows,2025 technology,322.8,metric tonnes Au,Table 1 2025 column,Fabrication demand.
+cme_comex_gold_chapter_113_physical_grade,Minimum fineness,995,parts per thousand,p. 1 Rule 113101,Approved brand and accepted bars.
+cme_comex_gold_chapter_113_physical_grade,Nominal physical contract lot,100,troy oz,p. 1 Rule 113101,Bar markings include production month and year for bars produced from 2026.

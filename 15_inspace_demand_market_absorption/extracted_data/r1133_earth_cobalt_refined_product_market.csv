@@ -1,0 +1,12 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_cobalt_earth_ceiling_fixture_2026,Earth annual_market_kg,310000000,kg Co/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 15,Mine-output proxy.
+spacevalue_cobalt_earth_ceiling_fixture_2026,Earth cobalt reference,33,USD/kg Co,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 15,LME cash reference.
+usgs_mcs2026_cobalt_chapter,2025 estimated mine production,310000,t Co/year,World Mine Production and Reserves,USGS estimate.
+cobalt_institute_2026_cobalt_market_report_2025,2025 total cobalt demand,276000,t Co/year,printed p. 3 Executive Summary,Across product forms.
+cobalt_institute_2026_cobalt_market_report_2025,2025 total supply and mine output,295000; 270000,t Co/year,printed p. 3 Executive Summary,"Separate report estimates, different source from model mine scale."
+cobalt_institute_2026_cobalt_market_report_2025,"2025 refined output, Figure 7",241000,t Co/year,printed p. 17 Fig. 7,Product mix denominator; executive summary rounded to 240 kt.
+cobalt_institute_2026_cobalt_market_report_2025,2025 metal share,32,percent of refined output,printed p. 17 Fig. 7,Figure shares sum to 100%.
+lme_cobalt_physical_delivery_grade_2026,Physical delivery cobalt purity,99.8,percent,Quality on physical contract page,Approved brand also required.
+lme_cobalt_physical_delivery_grade_2026,Physical lot mass,1,t,Lot size on physical contract page,Contract delivery unit.
+,Approximate 2025 refined metal output,77120,t Co/year,241000 times 0.32,Illustrative product scale from rounded chart.
+,Mine-output ceiling divided by refined metal output,4.02,ratio,310000 / 77120,"Supply-scale comparison, not demand."

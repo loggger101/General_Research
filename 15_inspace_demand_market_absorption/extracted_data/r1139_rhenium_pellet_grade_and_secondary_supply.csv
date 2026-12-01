@@ -1,0 +1,10 @@
+source_id,item,value,unit,location_in_source,notes
+usgs_mcs2026_rhenium_chapter,2025 estimated world primary supply,81000,kg Re/year,"World Mine Production and Reserves, world total",Excludes secondary.
+usgs_mcs2026_rhenium_chapter,2025 estimated global secondary production,20000-25000,kg Re/year,"Events, Trends, and Issues",Excludes closed-loop spent catalyst Re.
+usgs_mcs2026_rhenium_chapter,Superalloy and catalyst use estimates,80; 15,percent of end uses,Domestic Production and Use,"Sector composition, not global purchase volumes."
+rhenium_alloys_2026_pellet_product_grades,Offered pellet grades,99.99; 99.9,percent Re,Rhenium Pellets paragraph,On a metals basis.
+spacevalue_rhenium_earth_product_fixture_2026,Pellet reference and modeled ceiling,1500; 62000,USD/kg; kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 11,Pinned fixture; price and vintage handled in existing candidates.
+spacevalue_rhenium_earth_product_fixture_2026,Trace Re in default FeNi,0.3,mg/kg alloy,tests/data/prices-2026-10-07/mineral_value_catalog.earth_surface.csv line 41,"Contained mass, before processing."
+,Nominal primary plus reported secondary production,101000-106000,kg Re/year,81000 + 20000 to 25000,"2025 estimates, excludes closed-loop catalyst Re and is not incremental demand."
+,Contained Re in one tonne default alloy,0.3,g Re/t alloy,0.3 mg/kg times 1000 kg,Before losses.
+,Gross Re contribution per tonne default alloy,0.45,USD/t alloy,0.0003 kg Re times 1500 USD/kg,Uses fixture quote; no sales or process terms.

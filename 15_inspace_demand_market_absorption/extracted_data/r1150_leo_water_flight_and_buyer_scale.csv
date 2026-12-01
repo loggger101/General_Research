@@ -1,0 +1,9 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_leo_water_market_fixture_2026,LEO water utility,1,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.leo.csv line 8,Launch avoidance scenario.
+spacevalue_leo_water_market_fixture_2026,LEO water direct value,2351.9589435698535,USD/kg water,tests/data/prices-2026-10-07/mineral_value_catalog.leo.csv line 8,Derived in-space.
+spacevalue_leo_water_market_fixture_2026,LEO water propellant allocation,275000,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.leo.csv line 8,Shared propellant class.
+iss_national_lab_2023_furphy_water_transfer,Furphy initial water inventory,3,gallons,"Project account, tanker description","Starting inventory, not reported volume transferred."
+iss_national_lab_2023_furphy_water_transfer,Furphy transfer context,Between two tanks onboard ISS,context,"Project account, experiment result",No independent buyer spacecraft or annual schedule.
+momentus_2023_vigoride5_water_met_first_orbit_raise,Vigoride 5 thruster feed,Distilled water,product,May 8 orbit raise release,On-orbit propulsion demonstration.
+,Approximate initial Furphy water mass,11.36,kg,3 times 3.785411784 L/US gallon and about 1 kg/L,US gallon and unit density assumed.
+,Allocation in demonstration initial-inventory equivalents,24216,initial inventories/year,275000 / (3 * 3.785411784),"Scale comparison, not service cadence or transfer capacity."

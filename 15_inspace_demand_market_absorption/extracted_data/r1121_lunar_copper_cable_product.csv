@@ -1,0 +1,8 @@
+source_id,item,value,unit,location_in_source,notes
+spacevalue_lunar_copper_fixture_2026,Utility,0.7,fraction,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 7,Lunar surface.
+spacevalue_lunar_copper_fixture_2026,Direct value,33543.06328906193,USD/kg Cu,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 7,Fixture derived in-space value.
+spacevalue_lunar_copper_fixture_2026,Structural ceiling,12500,kg/year,tests/data/prices-2026-10-07/mineral_value_catalog.lunar_surface.csv line 7,Class allocation.
+thomas_granger_csank_2023_lunar_microgrid_cable,Baseline conductor and insulation,Copper; ETFE,materials,p. 3 Table 1,Design assumptions.
+thomas_granger_csank_2023_lunar_microgrid_cable,Permitted copper wire gauge,10-14,AWG,p. 3 Table 1,Parallel conductors allowed.
+thomas_granger_csank_2023_lunar_microgrid_cable,Assumed cable segment length,2-5,km,p. 3 Table 1,Based on site selection data.
+barth_pike_2022_lunar_fission_power_transmission,Example conductor and power,Aluminum; 40,material; kW,p. 4 Fig. 3 caption,"3 km, 95% efficient DC case."
