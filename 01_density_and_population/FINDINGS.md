@@ -920,3 +920,14 @@ At AsteroidCatalog branch rc-round-1 commits 90d066f9facd01f0338f7d50f55a14e3ced
 - rc-928, re-checked: the publisher HTML of `mottola_etal_2023_eurybates_orus_shape_models` gives Table 3's convex volume with no uncertainty. This was not checked against the PDF.
 
 Verdict: rc-878, rc-1023 closed as applied; rc-1014, rc-885, rc-895, rc-903, rc-904, rc-928 open. Extracted data: `extracted_data/r1211_body_record_provider_reads.csv`.
+
+## R1212 — AsteroidCatalog binaries sized as systems; a measured period over a known bound (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commit 3ac9f9e847d4be5fc91e12c0b99e393e2e85e225 (0.20.0, data contract 1.18.0), the owner's decisions of 2026-12-03 are applied: a binary's row is the system, and a measured period outranks a known lower limit. A `mass_method` column publishes the ssoCard's mass method. The component volumes come from the papers already registered; no new source.
+
+- rc-895: `mueller_etal_2010_patroclus_menoetius_spitzer` components summed: 617 Patroclus 128.71 km, density 2.27 → 1.27 g/cm³. Second route: `grundy_etal_2018_patroclus_menoetius_mutual_orbit`'s system mass gives 1.26.
+- rc-903: both `bartczak_etal_2014_antiope_sage_model` components: 90 Antiope 101.55 km, density 1.71 → 1.52. Bartczak's own mass over the same volume is their 1.67 ± 0.23.
+- rc-904: `marchis_etal_2012_spitzer_multiple_asteroid_systems`'s two 566 m components: 69230 Hermes 0.7131 km. SsODNet's computed mass is set aside, and the measured 1.81 g/cm³ gives 3.44e11 kg (`mass_measured` False, `density_measured` True).
+- rc-1014, partly applied: 8812 → 8.046 h and 38535 → 55.11 h (SsODNet points; relation `=`); 66167 keeps 1.73 h, `>`. Still open for the Economicspace consumers.
+
+Verdict: rc-895, rc-903, rc-904 closed as applied; rc-1014 open. Extracted data: none new; the component figures are in `extracted_data/r1028_dp107_patroclus_mass_diameter_basis.csv` and `extracted_data/r1032_antiope_hermes_binary_measurement_scope.csv`.
