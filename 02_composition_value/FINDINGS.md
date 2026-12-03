@@ -1126,3 +1126,16 @@ Extracted data in extracted_data/r1104_meteoritic_accessory_liberation_and_phosp
 - AsteroidCatalog `reference/mineral_phases_detailed.csv` at `1fe830e7b537d1ec99659820dc839255751db1e5` lists no phosphate, sulfate, chloride or fluoride B-type phase. The returned observations do not provide a representative modal abundance or a recoverable-product yield.
 
 **Verdict.** Open **rc-1105** for B-type detailed-phase coverage. No modeled mass or valuation change is supported.
+
+## R1204 — Spacevalue citation candidates applied (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e04ce2aba0 (0.9.1, data contract 1.23.1), notes, `ref_price_source` labels, comments and CITATIONS.md change; the re-recorded fixtures move only `ref_price_source` (7 rows), `notes` (16 rows) and the stamp, and every price, yield and value column is identical to 1.23.0.
+
+- Nickel-iron trace metals labelled a nominal scenario beside `chabot_zhang_2022_iiiab_trapped_melt_compositions` Table 1 IIIAB medians and `hidaka_shirai_etal_2019_cape_york_trace_elements` Table 2 Cape York Mo (rc-877).
+- Olivine 3.32 g/cm3 relabelled a representative Mg-rich olivine beside `lee_2003_olivine_endmember_densities` Table 4; the midpoint wording removed (rc-948).
+- Pentlandite's equimolar formula labelled idealised, cobalt not credited, beside `harrison_etal_2025_ryugu_ci_sulfide_mineralogy` Table 2 and `holt_herd_2022_tagish_lake_iron_nickel_sulfides` (rc-989).
+- Schreibersite's Fe2NiP labelled a grade scenario beside `henderson_1965_iron_meteorite_nodule_microstructure` and `miler_gosar_2011_javorje_phosphide_microstructure` Table 1 (rc-1021).
+- Niningerite, daubreelite and troilite labelled nominal or ideal beside `sikdar_rai_2021_pca91461_niningerite_chemistry` Table 3 (rc-1042, rc-1043, rc-1044).
+- Ilmenite, chromite and magnetite labelled ideal formulas beside `righter_2026_bennu_ten_aggregate_mineralogy` Table 3 (rc-1096, rc-1097, rc-1098).
+
+Verdict: rc-877, rc-948, rc-989, rc-1021, rc-1042, rc-1043, rc-1044, rc-1096, rc-1097, rc-1098 closed as applied. Extracted data: none new.

@@ -1036,3 +1036,12 @@ Extracted data in extracted_data/r1114_palladium_market_and_destination_routes.c
 - Spacevalue `spacevalue/catalog.py` at `008f8a82b55c574cb99802485f9a1c07c26ea6f0` sets a 20,000 kg/year Mars-surface ceiling across all imported commodities. The study treats ascent oxygen as local atmospheric production and the single mission’s oxygen mass exceeds that general annual import proxy. It does not establish a buyer for imported asteroid-derived oxygen.
 
 **Verdict.** Added human-mission scale and buyer scope to **rc-1104**. Extracted data in `extracted_data/r1198_mars_ascent_oxygen_scale.csv`.
+
+## R1204 — Spacevalue citation candidates applied (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e04ce2aba0 (0.9.1, data contract 1.23.1), notes, `ref_price_source` labels, comments and CITATIONS.md change; the re-recorded fixtures move only `ref_price_source` (7 rows), `notes` (16 rows) and the stamp, and every price, yield and value column is identical to 1.23.0.
+
+- Merrillite and chlorapatite P yields called ideal contained P beside `lewis_jones_2016_l_chondrite_phosphate_chemistry` Tables 3 and 4 (rc-1041).
+- Lunar-surface comment cites `belvin_etal_2006_lunar_habitat_structures` p. 10 for qualified aluminium alloy and calls asteroid-aluminium conversion deferred (rc-1100).
+
+Verdict: rc-1041, rc-1100 closed as applied. Extracted data: none new.

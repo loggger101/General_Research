@@ -746,3 +746,18 @@ Extracted data in extracted_data/r1100_earth_plagioclase_grade_and_market_scope.
 - The pinned C-class 3% carbonate fraction gives 30 kg in a one-tonne raw cargo. Economicspace's capacity-cap sale helper gives USD 0.60 gross for that carbonate contribution over one year. The 2023 U.S. coarse concrete aggregate prices would give USD 0.42–0.44 for the same quantity. **rc-1024** records the product, price vintage and default-ceiling scope.
 
 Extracted data in extracted_data/r1107_carbonates_earth_market_and_aggregate_unit_values.csv.
+
+## R1204 — Spacevalue citation candidates applied (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e04ce2aba0 (0.9.1, data contract 1.23.1), notes, `ref_price_source` labels, comments and CITATIONS.md change; the re-recorded fixtures move only `ref_price_source` (7 rows), `notes` (16 rows) and the stamp, and every price, yield and value column is identical to 1.23.0.
+
+- Molybdenum's world-production comment cites `usgs_mineral_commodity_summaries_2026` printed p. 131, 260,000 t for 2025e; value kept (rc-869).
+- Gallium note cites `usgs_mineral_commodity_summaries_2025` p. 74 and footnote 1 and records the MCS 2026 HTS 8112.92.1000 series separately (rc-887).
+- Phosphorus $3,000/t labelled a rounded scenario beside `chengxing_2024_annual_yellow_phosphorus_market`, `federal_reserve_g5a_2024_cny_average` and `un_comtrade_wits_us_phosphorus_exports_2024`; `ref_price_date` stays 2025-01-31 (rc-909).
+- CO2 $100/t labelled a scenario beside `spglobal_2025_co2_commodity_market_demand` p. 8 and `st_johns_county_ifb_2918_co2_delivery_2026` (rc-914).
+- Ammonia note cites the Green Markets Gulf Coast FOB series via MCS 2025 Nitrogen, 2024 observation, and MCS 2026's 2025e $450/short ton (rc-921).
+- Merrillite and chlorapatite labelled a phosphate-rock proxy (MCS 2025, U.S. f.o.b. mine, 2024e) with the `ibm_2017_yearbook_phosphate_rock_feed_specifications` chloride limit and `lewis_jones_2016_l_chondrite_phosphate_chemistry` apatite Cl beside it (rc-1001).
+- Hibonite $0.05/kg labelled a bulk-rock sensitivity beside MCS 2026 crushed stone, `schnabel_etal_2011_calcium_hexaluminate_refractory_aggregate` and `zhang_etal_2020_co_chondrite_hibonite_petrology` (rc-1005).
+- CITATIONS.md records `johnson_matthey_base_prices_faq_2026`'s sponge form, four weekday settings and written-consent term; the setting behind the five 2026-11-10 figures and reuse permission are still unrecorded (rc-672 stays open).
+
+Verdict: rc-869, rc-887, rc-909, rc-914, rc-921, rc-1001, rc-1005 closed as applied; rc-672 open. Extracted data: none new.
