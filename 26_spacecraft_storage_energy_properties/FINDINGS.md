@@ -371,3 +371,11 @@ Extracted data in extracted_data/r1095_battery_depth_of_discharge_and_cycle_life
 At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): MLI 1.2 [0.5, 3.0] kg/m2 labelled a scenario with no construction or areal-mass boundary, the KSC 60-layer 2.98 at the band's top; value kept (rc-320); the row keeps its value and its note already names this comparator as not a replacement (rc-416, declined); dust note restated to Apollo 12's leak-rate rise (Gaier p. 6), InSight's friction and resistance (Spohn et al.) and Hayabusa2's 4-497 s images (Kikuchi et al.) (rc-990); dust 0.08 [0.03, 0.20] kg/kg labelled mass scenarios, Blue Ghost and VIPER cited in their own scope, and the note says nothing is priced on the fraction; value kept (rc-991).
 
 Verdict: rc-320, rc-990, rc-991 closed as applied; rc-416 closed as declined, the value kept. Extracted data: none new.
+
+## R1204 — Spacevalue citation candidates applied (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e04ce2aba0 (0.9.1, data contract 1.23.1), notes, `ref_price_source` labels, comments and CITATIONS.md change; the re-recorded fixtures move only `ref_price_source` (7 rows), `notes` (16 rows) and the stamp, and every price, yield and value column is identical to 1.23.0.
+
+- CO2 1.56 and NH3 0.82 kg/L labelled solid densities of unrecorded source and temperature, material volume rather than a tank's, beside `span_wagner_1996_carbon_dioxide_eos` Table 34 and `macatangay_2009_iss_liquid_ammonia_inventory` p. 3. No solid-density source is registered, so rc-975 stays open.
+
+Verdict: rc-975 open. Extracted data: none new.

@@ -168,3 +168,22 @@ Extracted data in extracted_data/r1073_ammonia_and_co2_utility_evidence.csv.
 - spacevalue_mars_atmosphere_utility_and_archived_rows_2026 records the Mars surface ammonia factor at 0.30 with 2.59% atmospheric N2 as competing supply. trainer_etal_2019_gale_atmosphere_sam_mixing_ratios, Table 3, gives N2 0.0259 ± 0.0006 and 10% seasonal variation from the mean. A five-species balance gives 59.85 kg of air per kg of recovered N2 at complete recovery, or about 3,784 m³ at the illustrative 636 Pa and 210 K conditions. inglezakis_2026_mars_multigas_separation_concept, p. 341, models “57% N2 and 43% Ar” by mole before a separate N2/Ar step. masangkay_sweterlitsch_frahlman_2026_supplying_nitrogen_moon_mars_ices2026_238, Table 4, states mission N2 quantities. **rc-980** records the boundary of the local supply competing with imported NH3.
 
 Extracted data in extracted_data/r1074_mars_atmosphere_to_co2_and_nitrogen_products.csv.
+
+## R1204 — Spacevalue citation candidates applied (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e04ce2aba0 (0.9.1, data contract 1.23.1), notes, `ref_price_source` labels, comments and CITATIONS.md change; the re-recorded fixtures move only `ref_price_source` (7 rows), `notes` (16 rows) and the stamp, and every price, yield and value column is identical to 1.23.0.
+
+- GEO ammonia 0.40 called a valuation scenario beside `shaw_pugmire_callens_1969_ats4_ammonia_resistojet` (designed for GEO, flown in a decaying elliptical orbit) (rc-976).
+- CO2 note drops the cabin buffer-gas claim for process feed, citing `nasa_std_3001_v2_rev_f_cabin_atmosphere` V2 6002 and V2 6004 (rc-978).
+- Mars CO2 comment cites `trainer_etal_2019_gale_atmosphere_sam_mixing_ratios` Table 3 at Gale's 846 Pa, keeps `nasa_nssdca_mars_fact_sheet`'s 636 Pa as the mean-radius reference, and cites `reeves_2016_ksc_marco_polo_co2_module_demonstration` (rc-979).
+
+Verdict: rc-976, rc-978, rc-979 closed as applied. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-977: base utility comment cites ammonia as feedstock for dissociated, separated and purified N2 at 1.216 kg NH3 per kg N2 at best, hydrogen left over; utility kept.
+- rc-980: Mars comment cites local N2 at 2.59% of the air, 59.85 kg intake per kg at full capture, mixed with Ar (Inglezakis), and keeps 0.30 a scenario pending a cost comparison.
+
+Verdict: rc-977, rc-980 closed as applied. Extracted data: none new.

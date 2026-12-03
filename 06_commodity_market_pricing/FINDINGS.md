@@ -746,3 +746,48 @@ Extracted data in extracted_data/r1100_earth_plagioclase_grade_and_market_scope.
 - The pinned C-class 3% carbonate fraction gives 30 kg in a one-tonne raw cargo. Economicspace's capacity-cap sale helper gives USD 0.60 gross for that carbonate contribution over one year. The 2023 U.S. coarse concrete aggregate prices would give USD 0.42–0.44 for the same quantity. **rc-1024** records the product, price vintage and default-ceiling scope.
 
 Extracted data in extracted_data/r1107_carbonates_earth_market_and_aggregate_unit_values.csv.
+
+## R1204 — Spacevalue citation candidates applied (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e04ce2aba0 (0.9.1, data contract 1.23.1), notes, `ref_price_source` labels, comments and CITATIONS.md change; the re-recorded fixtures move only `ref_price_source` (7 rows), `notes` (16 rows) and the stamp, and every price, yield and value column is identical to 1.23.0.
+
+- Molybdenum's world-production comment cites `usgs_mineral_commodity_summaries_2026` printed p. 131, 260,000 t for 2025e; value kept (rc-869).
+- Gallium note cites `usgs_mineral_commodity_summaries_2025` p. 74 and footnote 1 and records the MCS 2026 HTS 8112.92.1000 series separately (rc-887).
+- Phosphorus $3,000/t labelled a rounded scenario beside `chengxing_2024_annual_yellow_phosphorus_market`, `federal_reserve_g5a_2024_cny_average` and `un_comtrade_wits_us_phosphorus_exports_2024`; `ref_price_date` stays 2025-01-31 (rc-909).
+- CO2 $100/t labelled a scenario beside `spglobal_2025_co2_commodity_market_demand` p. 8 and `st_johns_county_ifb_2918_co2_delivery_2026` (rc-914).
+- Ammonia note cites the Green Markets Gulf Coast FOB series via MCS 2025 Nitrogen, 2024 observation, and MCS 2026's 2025e $450/short ton (rc-921).
+- Merrillite and chlorapatite labelled a phosphate-rock proxy (MCS 2025, U.S. f.o.b. mine, 2024e) with the `ibm_2017_yearbook_phosphate_rock_feed_specifications` chloride limit and `lewis_jones_2016_l_chondrite_phosphate_chemistry` apatite Cl beside it (rc-1001).
+- Hibonite $0.05/kg labelled a bulk-rock sensitivity beside MCS 2026 crushed stone, `schnabel_etal_2011_calcium_hexaluminate_refractory_aggregate` and `zhang_etal_2020_co_chondrite_hibonite_petrology` (rc-1005).
+- CITATIONS.md records `johnson_matthey_base_prices_faq_2026`'s sponge form, four weekday settings and written-consent term; the setting behind the five 2026-11-10 figures and reuse permission are still unrecorded (rc-672 stays open).
+
+Verdict: rc-869, rc-887, rc-909, rc-914, rc-921, rc-1001, rc-1005 closed as applied; rc-672 open. Extracted data: none new.
+
+## R1205 — Spacevalue yield and market-scale labels; release source commit re-checked (2026-12-03)
+
+At spacevalue main commit f087b29a6a93753d694fa87d7368eaba6d8064bd (0.8.8), `.github/workflows/publish-prices.yml` installs the package editable, fails unless `dist/manifest.json` names `GITHUB_SHA` with `source_dirty` false, and creates the release with `--target GITHUB_SHA`. `spacevalue_installed_prices_release_manifests_2026`: the published prices-2026-12-02b manifest names dc24432765226345fac7a4cf0eafff2865312ff7, clean, the commit its tag targets.
+
+Verdict: rc-873 closed as applied on re-check. Extracted data: none new.
+
+## R1206 — Spacevalue re-pinned to USGS MCS 2026 (2025e) (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit a2f3f3be4cb32e555cf854b9db331a0359b71838 (0.10.0, data contract 1.24.0; the untagged 0.9.1 of R1204-R1205 is folded into this release), reference prices and world-production ceilings move to `usgs_mineral_commodity_summaries_2026`'s 2025e figures. In the re-recorded fixtures, in-space prices move only for chromium, sulfur and titanium, by their terrestrial change.
+
+- Chromium ceiling 4.7e10 -> 5.1e10 kg chromite ore, gross weight (p. 66, rc-541); germanium's 1.4e5 kept as a scenario beside `world_mining_data_2026_germanium`'s 150 t for 2024 (rc-542).
+- Prices, dated 2026-02-06 with a named `ref_price_source`: rhenium $1,500 -> $2,600/kg, `smm_2026_11_20_rhenium_pellets_exworks_china` as comparator (rc-881); germanium $2,500 -> $4,100 (rc-888); chromium $11 -> $13.01, aluminothermic label dropped (rc-891); sulfur $0.10 -> $0.18 (rc-900); molybdenum $44 -> $51 contained Mo (rc-901); titanium $13 -> $12 (rc-920).
+
+Verdict: rc-541, rc-542, rc-881, rc-888, rc-891, rc-900, rc-901, rc-920 closed as applied. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-702: CITATIONS.md records that metals-2026-10-07's source and close_date are inherited labels and the closes reconstructions; the snapshot is not edited (repo rule). Whether to supersede it is the owner's call.
+- rc-824: comment calls water's 1.0e15 kg/yr a sentinel (_UNLIMITED_MARKET_KG), not a market estimate, and says withdrawals are not absorbable sales; value kept.
+- rc-892: comment states the chromium cap counts kg of chromite ore as kg of Cr metal, that chromite is at most 46.5% Cr so the cap is at least twice a metal market, kept as an ore-scale proxy; value kept.
+- rc-902: ammonia ceiling converted to NH3 product mass: 1.6e11 kg N x 17.0305/14.007 = 1.945e11 kg NH3 (MCS 2026 2025e; NIST, CIAAW), labelled a proxy; Earth-surface annual_market_kg moves.
+- rc-929: comment calls carbon's 1.0e12 kg/yr a scenario beside MCS 2026's ~1.8 Mt 2025e natural graphite mine output (1/556); value kept.
+- rc-941: comment calls the pig-iron ceiling a broad substitution scenario for a scrap-priced row beside BIR's ~630 Mt recycled steel use and worldsteel's 93.7 Mt scrap imports; value kept.
+- rc-1015: plagioclase notes give no documented grade, recovery or qualification beside Sibelco PGW13N and calcic eucrite plagioclase, and call the ceiling the unlimited sentinel; values kept.
+- rc-1024: carbonates ref_price_date set to MCS 2026 (2026-02-06), ref_price_source and notes call it an aggregate scenario beside USGS 2023 limestone and dolomite, ceiling the unlimited sentinel; price kept.
+
+Verdict: rc-824, rc-892, rc-902, rc-929, rc-941, rc-1015, rc-1024 closed as applied; rc-702 partly applied and kept open. Extracted data: none new.

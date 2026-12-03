@@ -1126,3 +1126,46 @@ Extracted data in extracted_data/r1104_meteoritic_accessory_liberation_and_phosp
 - AsteroidCatalog `reference/mineral_phases_detailed.csv` at `1fe830e7b537d1ec99659820dc839255751db1e5` lists no phosphate, sulfate, chloride or fluoride B-type phase. The returned observations do not provide a representative modal abundance or a recoverable-product yield.
 
 **Verdict.** Open **rc-1105** for B-type detailed-phase coverage. No modeled mass or valuation change is supported.
+
+## R1204 — Spacevalue citation candidates applied (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e04ce2aba0 (0.9.1, data contract 1.23.1), notes, `ref_price_source` labels, comments and CITATIONS.md change; the re-recorded fixtures move only `ref_price_source` (7 rows), `notes` (16 rows) and the stamp, and every price, yield and value column is identical to 1.23.0.
+
+- Nickel-iron trace metals labelled a nominal scenario beside `chabot_zhang_2022_iiiab_trapped_melt_compositions` Table 1 IIIAB medians and `hidaka_shirai_etal_2019_cape_york_trace_elements` Table 2 Cape York Mo (rc-877).
+- Olivine 3.32 g/cm3 relabelled a representative Mg-rich olivine beside `lee_2003_olivine_endmember_densities` Table 4; the midpoint wording removed (rc-948).
+- Pentlandite's equimolar formula labelled idealised, cobalt not credited, beside `harrison_etal_2025_ryugu_ci_sulfide_mineralogy` Table 2 and `holt_herd_2022_tagish_lake_iron_nickel_sulfides` (rc-989).
+- Schreibersite's Fe2NiP labelled a grade scenario beside `henderson_1965_iron_meteorite_nodule_microstructure` and `miler_gosar_2011_javorje_phosphide_microstructure` Table 1 (rc-1021).
+- Niningerite, daubreelite and troilite labelled nominal or ideal beside `sikdar_rai_2021_pca91461_niningerite_chemistry` Table 3 (rc-1042, rc-1043, rc-1044).
+- Ilmenite, chromite and magnetite labelled ideal formulas beside `righter_2026_bennu_ten_aggregate_mineralogy` Table 3 (rc-1096, rc-1097, rc-1098).
+
+Verdict: rc-877, rc-948, rc-989, rc-1021, rc-1042, rc-1043, rc-1044, rc-1096, rc-1097, rc-1098 closed as applied. Extracted data: none new.
+
+## R1205 — Spacevalue yield and market-scale labels; release source commit re-checked (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit f3019a54343a35930dd750403df1f9a6af686f09 (0.9.1, data contract 1.23.1), notes and comments change; the re-recorded fixtures move only five `notes`, and every price, yield and value column is unchanged.
+
+- Olivine's 0.10 kg Fe/kg called a modelling assumption, not Fo90, beside ideal Fo90's 0.0760 (`prohaska_etal_2022_iupac_olivine_atomic_weights` Table 1) and `nakamura_etal_2014_itokawa_olivine_fayalite` Table 1's Fa28.4 (rc-947).
+- The shared pyroxene and orthopyroxene 0.07 called a scenario beside Itokawa's 4.29 and 11.74 wt% Fe (rc-949).
+- Carbonates' 0.44 called calcite's end-member CO2 beside dolomite's 0.4773 and `mahlke_etal_2026_ryugu_bennu_carbonate_speciation` p. 5 grain counts (rc-950).
+- Pyrrhotite's ideal Fe7S8 called a profile with no nickel beside `harrison_etal_2025_ryugu_ci_sulfide_mineralogy` Table 2, `holt_herd_2022_tagish_lake_iron_nickel_sulfides` and `righter_2026_bennu_ten_aggregate_mineralogy` Table 4 (rc-988).
+
+Verdict: rc-947, rc-949, rc-950, rc-988 closed as applied; values kept. Extracted data: none new.
+
+## R1206 — Spacevalue re-pinned to USGS MCS 2026 (2025e) (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit a2f3f3be4cb32e555cf854b9db331a0359b71838 (0.10.0, data contract 1.24.0; the untagged 0.9.1 of R1204-R1205 is folded into this release), reference prices and world-production ceilings move to `usgs_mineral_commodity_summaries_2026`'s 2025e figures. In the re-recorded fixtures, in-space prices move only for chromium, sulfur and titanium, by their terrestrial change.
+
+- Ceilings: ammonia 1.5e11 -> 1.6e11 kg N (p. 136, rc-528); tungsten 8.1e7 -> 8.5e7 (p. 201, rc-530); titanium sponge 3.2e8 -> 3.7e8 with the Utah footnote (p. 197, rc-531); rhenium 6.2e4 -> 8.1e4, primary (p. 157, rc-532); gallium 7.6e5 -> 9.0e5, primary low-purity (p. 83, rc-533).
+
+Verdict: rc-528, rc-530, rc-531, rc-532, rc-533 closed as applied. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-433: comment keeps the taenite/kamacite ratios as judgement beside Gilmour & Herd Table 4's H, L and LL coefficients; no class-specific basis chosen; values kept.
+- rc-930: comment and notes say AsteroidCatalog's organics is soluble organic matter and carbon the insoluble macromolecular and graphitic carbon, the kerogen-like sale and 1.0e12 limit scenarios, citing the Bennu papers; values kept.
+- rc-994: cargo.py comment says the PGM-enrichment factor scales the override-only PGM minerals above their stoichiometry and is a monetary sensitivity, not an elemental yield, on non-metal phases; code unchanged.
+- rc-1045: comment documents Xe kamacite's 2.60-3.17 wt% Ni (Sikdar & Rai) against the IIIAB 6.5% default, an EH grade belonging in a scenario; default kept.
+
+Verdict: rc-433, rc-930, rc-994, rc-1045 closed as applied. Extracted data: none new.
