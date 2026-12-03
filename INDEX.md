@@ -119,7 +119,7 @@ _Backings: per-spectral-type density and PGM factors in AsteroidCatalog `referen
 | bartczak_etal_2014_antiope_sage_model | T1 | Bartczak et al. 2014, Antiope occultation-scaled model | Table 2 and text read | Component volumes and system mass (rc-903) |
 | marchis_etal_2012_spitzer_multiple_asteroid_systems | T1 | Marchis et al. 2012, Spitzer binary sizes | Hermes section read | System and component thermal diameters (rc-904) |
 | asteroidcatalog_antiope_hermes_measurement_scope_code_2026 | T4 | AsteroidCatalog Antiope and Hermes measurement scope | pinned code and release checked | Spherical density and source flags (rc-903, rc-904) |
-| berthier_etal_2018_camilla_shape_and_satellite_dynamics | T1 | Berthier et al. 2018, Camilla | paper and preprint read | 3-D volume and satellite-based density (rc-911) |
+| berthier_etal_2018_camilla_shape_and_satellite_dynamics | T1 | Pajuelo et al. 2018, Camilla | paper and preprint read | 3-D volume and satellite-based density (rc-911) |
 | marchis_etal_2021_kleopatra_shape_and_density | T1 | Marchis et al. 2021, Kleopatra | ESO manuscript read | Primary shape diameter and density (rc-912) |
 | broz_etal_2021_kleopatra_multipole_orbits | T1 | Brož et al. 2021, Kleopatra orbits | ESO manuscript read | Primary mass from two moon orbits (rc-912) |
 | asteroidcatalog_camilla_kleopatra_taxonomy_evidence_2026 | T4 | AsteroidCatalog Camilla and Kleopatra evidence | pinned code and release checked | Historical density tuples (rc-911, rc-912) |

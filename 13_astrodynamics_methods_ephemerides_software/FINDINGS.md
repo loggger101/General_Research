@@ -1104,3 +1104,13 @@ Extracted data in `extracted_data/r1010_asteroid_property_citation_paths.csv`.
 - asteroidcatalog_release_data_2026_11_13 reports the final Pallas p_V=0.155 with JPL SBDB as albedo provider. jpl_sbdb_pallas_physical_albedo_reference_2026, phys_par albedo, gives 0.155 and cites Vernazza et al., A&A 654, A56 (2021). vernazza_etal_2021_vlt_sphere_main_belt_survey, Table 1, gives the same value in the p_V column and describes how it “computed the geometric albedo of our targets” from diameter and absolute magnitude. asteroidcatalog_jpl_physical_field_citation_code_2026 imports the bulk albedo field and the companion receives only the SsODNet frame. **rc-1003** records the missing citation for the selected JPL value.
 
 Extracted data in extracted_data/r1090_pallas_albedo_provider_and_method.csv.
+
+## R1210 — AsteroidCatalog reference map, X-type albedo intervals and 2000 DP107's volume (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commit 96c97b42bf6d3849f4f11a79c1f82b6556dd51f7 (0.17.0, data contract 1.15.0), `ssodnet_property_refs.csv` gains four appended columns and rotation-period rows. CITATIONS.md documents JPL SBDB's per-field reference lookup.
+
+- rc-871: `rotation_period_h` is mapped to the card spin solution whose period matches the imported one. When none matches, the row reports the card's first solution as differing. The test fails with matching disabled.
+- rc-1002: `method`, `selection` (the DataCloud link), `computed_from` (a Computed albedo's same-card diameter and H references, after `imcce_pallas_ssocard_computed_albedo_2026`) and `catalog_selected` (whether the published row took SsODNet's value). `resolved` is documented as agreement with the SsODNet input, not publication.
+- rc-1003: the `sbdb.api` phys-par lookup and its value check against a snapshot are documented. `vernazza_etal_2021_vlt_sphere_main_belt_survey` Table 1 is cited for Pallas's 0.155 albedo, which `jpl_sbdb_pallas_physical_albedo_reference_2026` and the 2026-12-03 read both name. The build does not run the lookup.
+
+Verdict: rc-871, rc-1002, rc-1003 closed as applied. Extracted data: none new.

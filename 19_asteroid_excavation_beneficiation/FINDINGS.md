@@ -746,3 +746,11 @@ At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac
 - rc-971: cargo.py docstring calls the single recovery scalar a process scenario beside Kulkarni et al. Table 5's 31.93% and 37.02% ilmenite recovery; per-phase recovery left for a scenario; cargo golden replay unchanged.
 
 Verdict: rc-971 closed as applied. Extracted data: none new.
+
+## R1208 — AsteroidCatalog values labelled beside comparators; measured bodies cited (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commit 9d8e553db5e305aa5762ad4f7cf8ab21c0408408 (0.15.1, data contract 1.13.0 unchanged): comments, docstrings, CITATIONS.md and CHANGELOG only. With docstrings set aside, `taxonomy.py` and `mineralogy.py` parse to the same syntax trees as main 2ed3cc6, and the reference CSVs re-export byte-identical.
+
+- rc-973: `mineralogy.py`'s docstring states the 67P vector's basis (number ratios 100 : 4.7 : 0.67 converted by molar mass and normalised over the three species) and labels T's use a retained-species scenario, beside `kwon_hasegawa_fornasier_ishiguro_agarwal_2022_large_t_type_surfaces` and the coma limits of `kelley_etal_2023_238p_jwst_water_vapor` (CO2/H2O < 0.7%) and `hsieh_etal_2025_358p_jwst_volatile_limits` (< 0.2%), called gas ratios, not phase fractions.
+
+Verdict: rc-973 closed as applied. Extracted data: none new.

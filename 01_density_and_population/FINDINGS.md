@@ -873,3 +873,37 @@ Extracted data in extracted_data/r1099_rotation_lower_bounds_in_selected_periods
 - For the diameter, carry_etal_2019_daphne_shape_and_satellite_mass, p. 3 Table 1, reports 187 ± 21.5 km at 3σ. imcce_daphne_ssocard_mass_and_diameter_2026, DataCloud diameter IDs 169720, 169722, and 169724, gives 187 ± 13 km from vernazza_etal_2021_vlt_sphere_main_belt_survey (p. 6 Table 1), 187 ± 7.15 km from Carry et al., and 188 ± 5 km from adam_2017 (p. 13 Table A.2). Applying berthier_2023_ssodnet, p. 5 Eqs. (1) and (2), reproduces the catalog's 187.611 ± 6.365 km weighted diameter. The 6.10 × 10¹⁸ kg mass and weighted diameter give 1.7642345 g/cm³, matching row 41.
 
 Extracted data in extracted_data/r1106_daphne_mass_sigma_and_diameter_provenance.csv.
+
+## R1208 — AsteroidCatalog values labelled beside comparators; measured bodies cited (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commit 9d8e553db5e305aa5762ad4f7cf8ab21c0408408 (0.15.1, data contract 1.13.0 unchanged): comments, docstrings, CITATIONS.md and CHANGELOG only. With docstrings set aside, `taxonomy.py` and `mineralogy.py` parse to the same syntax trees as main 2ed3cc6, and the reference CSVs re-export byte-identical.
+
+- rc-870: README already names `data-2026-12-03` (1,596,882 bodies, contract 1.13.0) as the current release, later than the November release the row proposed; no edit was needed.
+- rc-562: the Cb 1.40 comment gives its rationale, `carry2012` Table 3 p. 26 (1.43 ± 0.74, N = 6, at 50%; 1.25 ± 0.21, N = 3, at 20%), and records `simda2024`'s 1.79 median (N = 13) as an unreconciled 0.39 g/cm3 gap.
+- CITATIONS.md gains "Measured bodies", one entry each with the papers General_Research read: rc-937 (Mathilde), rc-938 (Lutetia), rc-939 (Gaspra), rc-940 (Šteins), rc-960 (Ida), rc-961 (Pallas), rc-962 (Hygiea), rc-963 (Interamnia), rc-964 (Geographos). The entries also state what each provider cites, from `berthier_2023_ssodnet` ssoCards (card datetime 2026-09-14) and `jpl_sbdb_small_body_database` phys-par records, both read 2026-12-03. JPL's Šteins diameter, 5.160 ± 0.167 km, is the NEOWISE fit (ref Mainzer et al. 2011, ApJ 741, 68). The cards combine 4 diameter and 33 mass estimates for Pallas, 3 and 33 for Hygiea, and 2 and 31 for Interamnia. For Geographos and Toutatis the card mass cites Berthier+2023, SsODNet's product of a Yarkovsky density and the diameter.
+- rc-965, partly applied and open: the Toutatis entry traces the 2.725 km mean extent against the 2.44973 km radar equal-volume ellipsoid. The radar volume is not adopted.
+
+Verdict: 11 closed as applied; rc-965 open. Extracted data: `extracted_data/r1208_measured_body_provider_references.csv` (61 rows: card values, errors and bibrefs; JPL values, sigmas and refs).
+
+## R1209 — AsteroidCatalog density evidence dated; Bennu phases named in B notes (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commit ef161c62881183640503797e34b31e4013e1bb43 (0.16.0, data contract 1.14.0): `DENSITY_EVIDENCE` bodies become (name, density, sigma, reference), shipped in `taxonomy.json`. Carry's class averages and every class estimate are unchanged, and a new test holds each body to a reference.
+
+- rc-911: Camilla `carry2012` 2.28 ± 0.29 is marked historical (210.68 km); `berthier_etal_2018_camilla_shape_and_satellite_dynamics` 1.28 ± 0.13 at 3 sigma is added (254 km, 1.12e19 kg).
+- rc-912: Kleopatra 4.27 ± 0.86 is marked historical (127.47 km); `marchis_etal_2021_kleopatra_shape_and_density` 3.38 ± 0.50 is added, with `broz_etal_2021_kleopatra_multipole_orbits`'s 2.97e18 kg primary mass.
+- rc-918: Eugenia 1.34 ± 0.29 is marked historical; `vernazza_etal_2021_vlt_sphere_main_belt_survey` 1.66 ± 0.07 and `adam_2017` 1.69 ± 0.11 are added.
+- rc-919: Elektra 1.84 ± 0.22 is marked historical; `fuksa_etal_2023_elektra_quadruple_orbits_and_shape` 1.536 ± 0.038 and Vernazza et al. 2021's 1.55 ± 0.07 are added.
+- rc-927: Sylvia is marked historical under both X (Carry, 278.14 km) and P (`adam_2017`, 273 km, 1.48e19 kg). `carry_etal_2021_sylvia_shape_and_moon_dynamics` 1.378 ± 0.045 is added under X only, so P's computed average does not count one body twice.
+- Registry correction: JPL SBDB's physical-parameter ref (Icarus 309, 134-161) and the ssoCard's mass bibref (Pajuelo+2018), both read 2026-12-03, name M. Pajuelo as first author. `berthier_etal_2018_camilla_shape_and_satellite_dynamics` therefore has its authors_short and INDEX short name corrected; the id is unchanged. AsteroidCatalog cites the paper as Pajuelo et al. 2018.
+
+Verdict: rc-911, rc-912, rc-918, rc-919, rc-927 closed as applied. Extracted data: none new.
+
+## R1210 — AsteroidCatalog reference map, X-type albedo intervals and 2000 DP107's volume (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commits 96c97b42bf6d3849f4f11a79c1f82b6556dd51f7 (0.17.0, data contract 1.15.0) and 96195b91c42920f00ad6c072c47c49a1ab05abbf (0.18.0, data contract 1.16.0):
+
+- rc-995: new column `comp_class_albedo_range` gives the P/M/E class at albedo ± 1 sigma for an X or Xc split by albedo, written `P-M` or `M-E` where the interval crosses a cut. `comp_class` and `spectral_type` are unchanged. The tests use `mainzer_etal_2011_neowise_spectrophotometric_taxonomic_albedos`'s 11785 (0.101 ± 0.021, `P-M`) and 3367 (0.303 ± 0.059, `M-E`).
+- rc-894: `merge.SHAPE_MODEL_VOLUMES` takes `naidu_etal_2015_2000_dp107_radar_shape` Table 3's primary volume, 0.337 km3 ± 15%. 185851's diameter becomes 0.8634 ± 0.0432 km and its density 1.372 g/cm3 at the unchanged 4.62e11 kg primary mass (was 0.960 km, 0.998). Naidu's own figure is 1.381 ± 0.244, the second route the table requires. Only that row moves.
+- rc-928, partly applied and open: the ssoCard names `mottola_etal_2023_eurybates_orus_shape_models` for the 69.3 km surface-equivalent diameter. Its convex volume (1.67e5 km3) would give 0.898 for 0.860 g/cm3, but it is not adopted: the volume's uncertainty was not read, and the table takes no entry without one.
+
+Verdict: rc-995, rc-894 closed as applied; rc-928 open. Extracted data: none new.
