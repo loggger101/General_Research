@@ -365,3 +365,9 @@ Extracted data in extracted_data/r1072_ammonia_and_co2_cargo_state_and_containme
 - In the pinned kernel, a 50% discharge sensitivity at the archived 5.111 h night and 0.58 h baseline increases incremental storage from 43.57 to 69.71 kg per kW of continuous load. **rc-1009** records the missing pack-life and end-of-life energy basis.
 
 Extracted data in extracted_data/r1095_battery_depth_of_discharge_and_cycle_life.csv.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): MLI 1.2 [0.5, 3.0] kg/m2 labelled a scenario with no construction or areal-mass boundary, the KSC 60-layer 2.98 at the band's top; value kept (rc-320); the row keeps its value and its note already names this comparator as not a replacement (rc-416, declined); dust note restated to Apollo 12's leak-rate rise (Gaier p. 6), InSight's friction and resistance (Spohn et al.) and Hayabusa2's 4-497 s images (Kikuchi et al.) (rc-990); dust 0.08 [0.03, 0.20] kg/kg labelled mass scenarios, Blue Ghost and VIPER cited in their own scope, and the note says nothing is priced on the fraction; value kept (rc-991).
+
+Verdict: rc-320, rc-990, rc-991 closed as applied; rc-416 closed as declined, the value kept. Extracted data: none new.

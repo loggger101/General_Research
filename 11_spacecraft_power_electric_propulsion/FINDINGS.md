@@ -382,3 +382,9 @@ Extracted data in extracted_data/r1058_rtg_rating_and_eclipse_crossover.csv.
 - jameson_silva_etal_2017_spt140_psyche_life_test, printed p. 8, reports a completed single SPT-140 life test with “10,371 hours,” 500 kg xenon and 8.79 MN s. maxwell_etal_2025_psyche_hall_thruster_verification, propulsion subsystem and Fig. 4, says Psyche carries four SPT-140s and “only runs one thruster at a time.” **rc-1004** records the missing firing-time, throughput and impulse qualification for the electric sizing model.
 
 Extracted data in extracted_data/r1091_ep_firing_time_throughput_and_qualification.csv.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): power-system specific mass 60 [30, 150] W/kg labelled a scenario with array-only comparators (JPL D-101316, Hoffman et al., Lucy); value kept (rc-536); solar_array_mass_factor docstring calls r^2 the geometric factor and cites Juno's 486 W at orbit insertion (Bolton & Jun) and press-kit 60 m2 / 14 kW / 500 W separately, with the 554 and 517 W geometric scalings (rc-943); RTG 5.0 We/kg labelled a rounded legacy beginning-of-mission scenario (JPL D-99657 290 We / 57 kg), with Next Gen RTG Mod 1's 4.4 We/kg BOL as a comparator; value kept (rc-945); both RTG notes call 3.46 AU the no-eclipse mass equality of the installed ratings and say eligibility is not selection (rc-946).
+
+Verdict: rc-536, rc-943, rc-945, rc-946 closed as applied. Extracted data: none new.

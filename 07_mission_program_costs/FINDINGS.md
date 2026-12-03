@@ -165,3 +165,9 @@ current-population incidence and ranking effects were not measured.
 - **nasa_oig_2018_ig-18-016_commercial_resupply_services_audit**: the current Spacecost note cites NASA OIG IG-18-016 only as a whole cargo-delivery bound; it does not price recovery operations alone.
 - **economicspace_sample_recovery_cost_consumer_current_2026**: Economicspace’s frozen Stage 3 row 51 retains $15M [$5M,$30M], and `worked_calculation.py` selects it for Earth-return missions. These files document pipeline use, not an independent cost basis.
 - Verdict: require a recovery-specific build-up or clearly retain the point and range as scenario assumptions with sensitivity. Do not infer a recovery price from whole-mission operations or cargo-delivery totals. This reviews the amount and range left untouched by applied **rc-092**; applied **rc-182** added bounded references but did not establish them. **rc-718**. Extracted: `extracted_data/r844_sample_recovery_cost_basis.csv`.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): autonomous mining NRE $200M [$50M, $500M] labelled a scenario with no build-up; value kept (rc-535).
+
+Verdict: rc-535 closed as applied. Extracted data: none new.

@@ -206,3 +206,9 @@ Verdict: the unsupported standard claim is removed; the model default is unchang
 - The top-level, 0.4.0 and 0.5.0 frozen Stage 3 Launch insurance rows store 10% [5%, 15%] and attribute the increase to “post-Intelsat 33e loss.” **intelsat_2024_annual_report_33e_loss** dates the total loss to “October 2024” (printed p. 4). **gallagher_plane_talking_space_market_updates** describes a 2023 “rating re-set” after reports of losses including Viasat-3 and Inmarsat 6-F2 (Q4 2023, published 3 January 2024). Its 4 April 2024 Q1 issue describes the prior increases and gives no matched rate bracket. The installed Spacecost note carries the corrected chronology from rc-031 and the frozen worksheet can show it alongside the older note. The Stage 3 provenance ledger has no entry for this conflict. **rc-917** records the chronology and source scope in the provenance and verification note while preserving frozen inputs.
 
 Extracted data in extracted_data/r1042_launch_insurance_manifest_and_citation.csv.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): launch insurance 10% [5, 15] labelled a market scenario dated to Q1 2024; Gallagher kept as a comparator; value kept (rc-294).
+
+Verdict: rc-294 closed as applied. Extracted data: none new.

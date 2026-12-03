@@ -466,3 +466,9 @@ Verdict: rc-134 closed as applied. Extracted data: none new.
 - spacecost_economicspace_berthing_carrier_cost_scope_2026, Spacecost v0.19.0 and the installed and frozen Stage 3 berthing rows, gives USD 60,000 per dry delivery-vehicle kg [30,000, 150,000]. Economicspace’s dry-mass expression and cost prologue use the whole carrier, including payload-scaled structure. At a fixed 15% fraction and 500 kg base, the model prices a 650 kg carrier for 1 t of cargo at USD 39M and a 2,000 kg carrier for 10 t at USD 120M before learning. **rc-1016** covers the carrier’s recurring-price basis and the heritage scope.
 
 Extracted data in extracted_data/r1101_berthing_adapter_hardware_scope.csv.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): berthing adapter $60,000/kg labelled a recurring-hardware scenario on whole carrier dry mass, with the CBM active/passive split, Cygnus PCM and IG-16-025's ~$61,600/kg development quotient scoped; value kept (rc-1016).
+
+Verdict: rc-1016 closed as applied. Extracted data: none new.

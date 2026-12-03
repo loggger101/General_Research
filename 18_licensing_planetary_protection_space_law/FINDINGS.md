@@ -133,3 +133,9 @@ Verdict: require a documented cost build-up matched to the licensing work and pr
 - In a synthetic US non-NASA case with a 40,000 kg launch stack and 2,000 kg return payload, the fee-on calculator adds USD 23,148.54 for Earth surface and USD 22,046.23 for cislunar. The respective replay values stay at USD 2.5 million and USD 1.2 million. With the fee off, both paths agree. **rc-934** records the replay and citation gap.
 
 Extracted data in extracted_data/r1052_faa_fee_worksheet_replay.csv.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): FAA Part 450 $2.5M [$1M, $5M] labelled a scenario; the 2,903 paperwork hours identified as a burden estimate, not a cost; value kept (rc-538).
+
+Verdict: rc-538 closed as applied. Extracted data: none new.
