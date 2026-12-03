@@ -1,0 +1,18 @@
+source_id,item,value,unit,location_in_source,notes
+dwyer_cianciolo_etal_2020_edlas_phase3_mass_tps,EDLAS FR=2.25 total vehicle structure mass,12168,kg,"NASA NTRS 20200002905 Table 5 p. 10, FR=2.25","Read by word coordinates from the hosted PDF; R1075 FINDINGS gave it, its CSV did not."
+dwyer_cianciolo_etal_2020_edlas_phase3_mass_tps,EDLAS FR=1.78 total vehicle structure mass,8796,kg,"NASA NTRS 20200002905 Table 5 p. 10, FR=1.78","Read by word coordinates from the hosted PDF; R1075 FINDINGS gave it, its CSV did not."
+,EDLAS FR=2.25 TPS share of discarded entry mass,0.0890527509926262,fraction,"3454 / (58786 - 20,000)",Entry mass less the 20 t useful payload counted as discarded.
+,EDLAS FR=2.25 structure share of discarded entry mass,0.3137214458825349,fraction,"12168 / (58786 - 20,000)",
+,EDLAS FR=2.25 remaining share of discarded entry mass,0.5972258031248389,fraction,"1 - (TPS + structure) / (entry - 20,000)","Propellant, engines, subsystems; Table 5 does not split it."
+,EDLAS FR=1.78 TPS share of discarded entry mass,0.10409624749355485,fraction,"3634 / (54910 - 20,000)",Entry mass less the 20 t useful payload counted as discarded.
+,EDLAS FR=1.78 structure share of discarded entry mass,0.2519621884846749,fraction,"8796 / (54910 - 20,000)",
+,EDLAS FR=1.78 remaining share of discarded entry mass,0.6439415640217703,fraction,"1 - (TPS + structure) / (entry - 20,000)","Propellant, engines, subsystems; Table 5 does not split it."
+,Two-case mean TPS share,0.09657449924309053,fraction,mean of the two cases,Rounds to spacecost's 0.10.
+,Two-case mean structure share,0.2828418171836049,fraction,mean of the two cases,Rounds to spacecost's 0.28.
+,Spacecost MARS_EDL_TPS_SHARE,0.1,fraction,spacecost delivery.py at 9780c86,0.23.0
+,Spacecost MARS_EDL_STRUCTURE_SHARE,0.28,fraction,spacecost delivery.py at 9780c86,0.23.0
+,Spacecost ENTRY_SYSTEM_USD_PER_KG,49976.00000000001,USD/kg discarded,spacecost delivery.py at 9780c86,"0.10 x 50,000 + 0.28 x 150,000 + 0.62 x 4,800; was 50,000 (TPS row alone)"
+,Spacecost Mars surface mass ratio,8.472398911692897,kg in LEO/kg landed,spacecost delivery.py at 9780c86,TMI then the 0.30 entry fraction; 10.605546972696178 with the dropped terminal burn
+,Spacecost Mars surface hardware component,119085.32188030834,USD/kg landed,spacecost delivery.py at 9780c86,default helper
+,Spacecost Mars surface delivered cost,140732.30109968368,USD/kg landed,spacecost delivery.py at 9780c86,default helper; 186306.82945968155 through DELIVERY_CHAINS_BEFORE_V0230 and ENTRY_SYSTEM_USD_PER_KG_BEFORE_V0230
+,Mars surface delivered cost change,-0.24462081444985673,fraction,computed: 0.23.0 default over the reproduced 0.22.0 value,

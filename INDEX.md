@@ -1187,7 +1187,7 @@ _Backings: spacecost `delivery.py` constants: `MARS_LANDED_MASS_FRACTION`, `LAND
 | spacecost_mars_landed_fraction_basis_current_2026 | T4 | Spacecost `MARS_LANDED_MASS_FRACTION = 0.30` and its MSL / Perseverance basis | verified live, not hosted | Code comment gives 28.5% / 30.5% and cites Edquist et al. 2022; source trail for rc-770 |
 | spacecost_mars_delivery_stage_loss_pricing_2026 | T4 | Spacecost Mars delivery stage and cost paths | verified live, not hosted | Mars mass and hardware cost (rc-981, rc-982) |
 | sell_etal_2013_msl_as_flown_powered_descent | T2 | Sell et al., MSL powered flight | verified live, not hosted | Flight phase boundaries (rc-981) |
-| dwyer_cianciolo_etal_2020_edlas_phase3_mass_tps | T2 | Dwyer Cianciolo et al., Mars EDLAS Phase 3 | verified live, not hosted | 20 t payload and TPS design masses (rc-981, rc-982) |
+| dwyer_cianciolo_etal_2020_edlas_phase3_mass_tps | T2 | Dwyer Cianciolo et al., Mars EDLAS Phase 3 | full text hosted | delivery.py MARS_EDL_TPS_SHARE / MARS_EDL_STRUCTURE_SHARE: Table 5 TPS and structure shares (rc-981, rc-982) |
 
 ## Domain 10 — Launch vehicle & engine hardware / propellant performance
 

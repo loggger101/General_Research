@@ -93,3 +93,12 @@ Verdict: rc-834 closed as applied. Extracted data: none new.
 - spacecost_mars_delivery_stage_loss_pricing_2026 records “USD per kg of TPS mass” for the $50,000/kg Earth-return TPS rate. The Mars chain applies it to 2.9208 kg of modeled EDL discard per kg landed, yielding $146,041/kg landed or 78.4% of total delivery cost. dwyer_cianciolo_etal_2020_edlas_phase3_mass_tps, p. 10 Table 5, separately lists “Total TPS Mass” of 3,454 and 3,634 kg and vehicle structure masses of 12,168 and 8,796 kg for its two cases. **rc-982** records the mass denominator and hardware-cost citation.
 
 Extracted data in extracted_data/r1075_mars_edl_stage_and_tps_cost_boundaries.csv.
+
+## R1203 — Mars entry boundary and discard pricing applied in Spacecost (2026-12-02)
+
+At Spacecost branch mars-edl-boundary commit 9780c86d3e3eba2c7beb868d14a68e63f87846e5 (0.23.0, data contract 1.31.1):
+
+- dwyer_cianciolo_etal_2020_edlas_phase3_mass_tps, now hosted, Table 5 p. 10 (“Shorten Mid L/D Vehicle Closure Results”), gives “Total Vehicle Structure Mass” of 12,168 and 8,796 kg and “Total TPS Mass” of 3,454 and 3,634 kg at entry masses of 58,786 and 54,910 kg, for FR=2.25 and FR=1.78. Against entry mass less the 20 t payload, TPS is 8.91% and 10.41% and structure 31.37% and 25.20%; the rest, 59.72% and 64.39%, is not split by the table. Spacecost's `MARS_EDL_TPS_SHARE` 0.10 and `MARS_EDL_STRUCTURE_SHARE` 0.28 are the two-case means rounded. `ENTRY_SYSTEM_USD_PER_KG` prices them at the TPS ($50,000) and return-capsule ($150,000) rows and the rest at the expendable-upper-stage row ($4,800): $49,976 per kg discarded, against $50,000 before. **rc-982** applied.
+- spacecost_mars_delivery_stage_loss_pricing_2026: the `mars_surface` chain is now TMI then the 0.30 entry-to-rover fraction, which edquist_2022_mars2020_aerothermal_entry_masses Table 3 with the two rover masses puts at 28.5% and 30.5%; the 800 m/s terminal burn is dropped. LEO mass per kg landed 10.606 → 8.472; delivered cost $186,307 → $140,732/kg (−24.46%). The 0.22.0 value reproduces through `DELIVERY_CHAINS_BEFORE_V0230` and `ENTRY_SYSTEM_USD_PER_KG_BEFORE_V0230`. **rc-981** applied.
+
+Verdict: rc-981, rc-982 closed as applied. Extracted data in extracted_data/r1203_mars_edl_discard_shares_applied.csv.
