@@ -87,3 +87,9 @@ At economicspace main `e1fee40f41c6778b5e4f8de91acf28ef4c17e6c7`, `campaign/veri
 ## R825 — Live delivery-chain stage inputs (2026-11-17)
 
 The current worksheet flags I18=465 s and I21=465 s for `TUG_ISP_S`, I19=0.20 for `LANDER_DRY_MASS_FRAC`, and I22=0.10 for `TUG_DRY_MASS_FRAC`. Spacecost's current comments scope 465 s to an RL10B-2 analogue, 0.20 to Apollo LM-4, and 0.10 to a modified-DCSS ICPS analogue; none is a universal generic-stage measurement. The worksheet source path points to `DELIVERY_CHAINS` but does not carry these citations and limits. **rc-582** remains open for I18/I19/I21/I22; the separate 4,050 m/s I20 component trail is tracked by **rc-697**. Extracted: `extracted_data/r825_live_sheet_delivery_chain_inputs_i18_i22.csv`.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): methalox keeps 380 s; DLR's modelled 365.9 s at O/F 3.6 is added to the note as a model comparator (rc-329, declined).
+
+Verdict: rc-329 closed as declined, the value kept. Extracted data: none new.

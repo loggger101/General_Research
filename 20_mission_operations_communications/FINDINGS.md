@@ -189,3 +189,9 @@ Verdict: rc-298, rc-740 closed as applied. Extracted data: none new.
 - jpl_dsn_services_catalog_820_100, printed p. 6-3, §6.3.3, calls the fee “for full cost accounting purposes” in its NASA-sponsored mission description. Sections 6.3.1–6.3.4 specify service weights and allow a half weight for qualifying MSPA downlink-only service. **rc-913** records the aperture-hour denominator, the nominal pass scope and the accounting basis of the CPI-adjusted rate.
 
 Extracted data in `extracted_data/r1039_dsn_aperture_hour_and_pass_cost.csv`.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): DSN note calls $2,095 a full-weight single-34 m aperture-hour planning rate and gives MOCS Rev. 4's setup and teardown (~$4,190 per nominal contact) and Rev. H's weighting and accounting (rc-913).
+
+Verdict: rc-913 closed as applied. Extracted data: none new.

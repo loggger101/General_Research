@@ -565,3 +565,9 @@ Verdict: rc-027 closed as applied. Extracted data: none new.
 - spacecost_isru_plant_throughput_basis_code_2026 shows Spacecost and the installed Stage 3 row at 7.28 [7.28, 13.3]. The calculator and worksheet divide the propellant required per year by the selected rate to size the flown plant. An example with 10,000 kg hydrolox over one year gives 1,373.6 kg at 7.28. **rc-893** asks for the required-mixture and hardware boundaries in the citation and for the two designs to be described as comparators.
 
 Extracted data in extracted_data/r1027_isru_plant_throughput_basis.csv.
+
+## R1202 — Spacecost candidates applied and declined (2026-12-02)
+
+At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): mining rig life 15 [5, 30] yr labelled a scenario beside the NASA comparators; value kept (rc-347); depot note adds GAO's count, 16 HLS concept launches of which 14 tankers, so 16 is not a tanker count; value kept (rc-355); ISRU plant note scopes 7.28 to the required MR 6 mixture over ridge hardware mass (~9.2 on modelled output), states the omitted hardware, and calls 13.3 a different-boundary methane/oxygen comparator; values kept (rc-893).
+
+Verdict: rc-347, rc-355, rc-893 closed as applied. Extracted data: none new.
