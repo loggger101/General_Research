@@ -1,0 +1,21 @@
+source_id,item,value,unit,location_in_source,notes
+berthier_2023_ssodnet,2018_DT ssoCard taxonomy class,M,,ssocard.php?q=2018_DT parameters.physical.taxonomy,scheme Mahlke; waverange VISNIR; bibref Mahlke+2022; read 2026-12-03
+berthier_2023_ssodnet,2025_WR7 ssoCard spin period,0.002,h,ssocard.php?q=2025_WR7 parameters.physical.spins,"error {'min': -0.0, 'max': 0}; technique LC; bibref Alarcon+2026; read 2026-12-03"
+berthier_2023_ssodnet,2025_KS1 ssoCard spin period,0.002,h,ssocard.php?q=2025_KS1 parameters.physical.spins,"error {'min': -0.0, 'max': 0}; technique LC; bibref Alarcon+2026; read 2026-12-03"
+berthier_2023_ssodnet,2025_MP1 ssoCard spin period,0.004,h,ssocard.php?q=2025_MP1 parameters.physical.spins,"error {'min': -0.0, 'max': 0}; technique LC; bibref Alarcon+2026; read 2026-12-03"
+berthier_2023_ssodnet,Hermes ssoCard taxonomy class,S,,ssocard.php?q=Hermes parameters.physical.taxonomy,scheme Mahlke; waverange VISNIR; bibref Mahlke+2022; read 2026-12-03
+berthier_2023_ssodnet,Hermes ssoCard spin period,13.88533,h,ssocard.php?q=Hermes parameters.physical.spins,"error {'min': -0.004630698, 'max': 0.004630698}; technique LC; bibref Pravec+2003b;Pravec+2006;Warner+2021d; read 2026-12-03"
+berthier_2023_ssodnet,Hermes ssoCard mass,485229457322.4555,kg,ssocard.php?q=Hermes parameters.physical.mass,error None; method Computed; bibref Berthier+2023; read 2026-12-03
+berthier_2023_ssodnet,Hermes ssoCard density,1810.0,kg/m3,ssocard.php?q=Hermes parameters.physical.density,error None; method Bin-PheMu; bibref Descamps2008; read 2026-12-03
+berthier_2023_ssodnet,Daphne ssoCard taxonomy class,Ch,,ssocard.php?q=Daphne parameters.physical.taxonomy,scheme Mahlke; waverange VISNIR; bibref Mahlke+2022; read 2026-12-03
+berthier_2023_ssodnet,Daphne ssoCard spin period,5.987987,h,ssocard.php?q=Daphne parameters.physical.spins,"error {'min': -2.128603e-06, 'max': 2.128603e-06}; technique ADAM; bibref Carry+2019;Hanuš+2017b;Vernazza+2021; read 2026-12-03"
+berthier_2023_ssodnet,Daphne ssoCard mass,6.1e+18,kg,ssocard.php?q=Daphne parameters.physical.mass,"error {'min': -8.9e+17, 'max': 8.9e+17}; method Bin-Genoid; bibref Carry+2019; read 2026-12-03"
+berthier_2023_ssodnet,Daphne ssoCard density,1764.235,kg/m3,ssocard.php?q=Daphne parameters.physical.density,"error {'min': -436.968, 'max': 436.968}; method Computed; bibref Berthier+2023; read 2026-12-03"
+berthier_2023_ssodnet,Kravtsov ssoCard taxonomy class,B,,ssocard.php?q=Kravtsov parameters.physical.taxonomy,scheme Bus-DeMeo; waverange VIS; bibref Sergeyev+2022; read 2026-12-03
+berthier_2023_ssodnet,Kravtsov ssoCard spin period,8.046,h,ssocard.php?q=Kravtsov parameters.physical.spins,"error {'min': -0.2951, 'max': 0.2951}; technique LC; bibref Sergeyev+2025; read 2026-12-03"
+berthier_2023_ssodnet,1999_UO42 ssoCard taxonomy class,X,,ssocard.php?q=1999_UO42 parameters.physical.taxonomy,scheme Bus-DeMeo; waverange VIS; bibref Erasmus+2019;Erasmus+2018;Sergeyev+2022; read 2026-12-03
+berthier_2023_ssodnet,1999_UO42 ssoCard spin period,55.11,h,ssocard.php?q=1999_UO42 parameters.physical.spins,"error {'min': -0.01, 'max': 0.01}; technique LCI; bibref Ďurech&Hanuš2023; read 2026-12-03"
+jpl_sbdb_small_body_database,JPL 8812 rot_per,1.9,h,sbdb.api phys-par rot_per,"ref LCDB (Rev. 2023-October); Warner et al., 2009; note [lower-limit; Incomplete or inconclusive result.]  REFERENCE; read 2026-12-03"
+jpl_sbdb_small_body_database,JPL 38535 rot_per,1.02,h,sbdb.api phys-par rot_per,"ref LCDB (Rev. 2023-October); Warner et al., 2009; note [lower-limit; Incomplete or inconclusive result.]  REFERENCE; read 2026-12-03"
+jpl_sbdb_small_body_database,JPL 66167 rot_per,1.73,h,sbdb.api phys-par rot_per,"ref LCDB (Rev. 2023-October); Warner et al., 2009; note [lower-limit; Incomplete or inconclusive result.]  REFERENCE; read 2026-12-03"
+jpl_sbdb_small_body_database,JPL 69230 rot_per,13.894,h,sbdb.api phys-par rot_per,"ref LCDB (Rev. 2023-October); Warner et al., 2009; note REFERENCE LIST:[Behrend, R. (2003) Observatoire de Geneve we; read 2026-12-03"

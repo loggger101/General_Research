@@ -1169,3 +1169,23 @@ At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac
 - rc-1045: comment documents Xe kamacite's 2.60-3.17 wt% Ni (Sikdar & Rai) against the IIIAB 6.5% default, an EH grade belonging in a scenario; default kept.
 
 Verdict: rc-433, rc-930, rc-994, rc-1045 closed as applied. Extracted data: none new.
+
+## R1208 — AsteroidCatalog values labelled beside comparators; measured bodies cited (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commit 9d8e553db5e305aa5762ad4f7cf8ab21c0408408 (0.15.1, data contract 1.13.0 unchanged): comments, docstrings, CITATIONS.md and CHANGELOG only. With docstrings set aside, `taxonomy.py` and `mineralogy.py` parse to the same syntax trees as main 2ed3cc6, and the reference CSVs re-export byte-identical.
+
+- Labelled scenarios beside the comparators already recorded, values kept: rc-334 (B ice), rc-346 (X-complex silicate fractions), rc-348, rc-351, rc-352 (R, A, O splits), rc-350 (K carbon), rc-353 (T carbon), rc-380 (CM sulfide split), rc-384 (D/Z/P/T carbon split), rc-419 (Sa/Sr/Sv), rc-594 (M/Xk/Xe silicate shares).
+- New scenario labels with their sources cited upstream: rc-420 (`wilbur_etal_2022_aubrite_sulfide_modes` Table 2), rc-537 (`lodders_1996_oldhamite_enstatite_achondrites` Table 1, p. 128), rc-987 (`gilmour_herd_beck_2019_tagish_lake_modal_spectral_variation` Tables 1 and 4; `vernazza_etal_2013_tagish_lake_analogue_paucity`), rc-1019 (`vernazza_etal_2016_ch_cgh_cm_spectral_survey`; `sanderson_etal_2026_cm_cgh_meteorite_asteroid_matches` Tables 1–2).
+- Surface comparators cited beside the class priors, values kept: rc-1078 (`rivkin_etal_2025_jwst_pallas_hygiea_surface_hydrogen` Table 3), rc-1084 (`arredondo_etal_2024_iris_massalia_molecular_water`; `jarmak_etal_2024_psyche_water_hydroxyl`).
+- Partly applied, still open: rc-1008, rc-1046, rc-1047, rc-1073, rc-1075, rc-1083, rc-1094. Each comparator is named in a comment and CITATIONS.md; the sensitivity, option or consumer step each asks for is not built.
+
+Verdict: 17 closed as applied; 7 re-checked and open. Extracted data: none new.
+
+## R1209 — AsteroidCatalog density evidence dated; Bennu phases named in B notes (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commit ef161c62881183640503797e34b31e4013e1bb43 (0.16.0, data contract 1.14.0), B's `notes` (every B row's `comp_notes`) name what Bennu's returned samples hold and the model does not.
+
+- rc-1095: `righter_2026_bennu_ten_aggregate_mineralogy`'s niningerite is named as unmodelled with no modal abundance, and the detailed pyrrhotite and pentlandite are called a mass allocation, not a Bennu mode.
+- rc-1105: `mccoy_etal_2025_bennu_evaporite_brine`'s Mg-Na phosphate, Na carbonates, Na sulfate, halite, sylvite and Na fluoride are named as unmodelled, with no mass and no Na, P, S, Cl or F yield.
+
+Verdict: rc-1095, rc-1105 closed as applied. Extracted data: none new.
