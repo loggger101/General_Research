@@ -1,4 +1,5 @@
 # Research log
+- **Round 1203** (2026-12-02): Closed rc-981 and rc-982 as applied in spacecost 0.23.0: the Mars surface chain drops its terminal burn and prices discarded entry mass on EDLAS Phase 3 Table 5's TPS and structure shares, $186,307 → $140,732/kg. Hosted the EDLAS Phase 3 paper.
 - **Round 1202** (2026-12-02): Closed 75 spacecost candidates on spacecost branch rc-round-17: 58 applied, including thirteen value moves in 0.21.0 and three propulsion rows in 0.22.0, and 17 declined with the value kept beside its comparator.
 - **Round 1201** (2026-12-02): Closed 22 spacecost candidates as applied on spacecost branch rc-round-17: twenty citation and fleet-note fixes (0.19.1, 0.19.2) and two field corrections, Eclipse kerolox and Vulcan VC6 first flight 2026 (0.20.0).
 - **Round 1200** (2026-12-01): Added returned Bennu evaporite and phosphate evidence and opened rc-1105 for B-type detailed-phase coverage without assigning an unsupported bulk mass or product value.
