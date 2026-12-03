@@ -907,3 +907,16 @@ At AsteroidCatalog branch rc-round-1 commits 96c97b42bf6d3849f4f11a79c1f82b6556d
 - rc-928, partly applied and open: the ssoCard names `mottola_etal_2023_eurybates_orus_shape_models` for the 69.3 km surface-equivalent diameter. Its convex volume (1.67e5 km3) would give 0.898 for 0.860 g/cm3, but it is not adopted: the volume's uncertainty was not read, and the table takes no entry without one.
 
 Verdict: rc-995, rc-894 closed as applied; rc-928 open. Extracted data: none new.
+
+## R1211 — AsteroidCatalog body records: 2018 DT's class, Daphne's 3-sigma bar, three period bounds (2026-12-03)
+
+At AsteroidCatalog branch rc-round-1 commits 90d066f9facd01f0338f7d50f55a14e3ced66989 (0.19.0, data contract 1.17.0) and 0c3f4aa302a95f7d8b89498d50e6e5e4c29ce878 (CITATIONS.md only), `merge.py` gains three cited body-record tables. Each record is applied only while its source still supplies the value it was written against; otherwise the build warns.
+
+- rc-878: 2018 DT reads Q from `devogele_etal_2019_manos_visible_spectroscopy` Table 6 over SsODNet's M, which the ssoCard cites to Mahlke+2022 with no measured albedo behind it. The class and everything read off it move; `spectral_type_reference` names both classes.
+- rc-1023: Daphne's 8.9e17 kg bar stays as given, beside `estimated_mass_sigma_level` 3 from `carry_etal_2019_daphne_shape_and_satellite_mass` Table 3. No other input in the audit is at another confidence level.
+- rc-1014, partly applied: 8812, 38535 and 66167 carry `rotation_period_relation` `>`. JPL SBDB's per-object `rot_per` notes for all three read "lower-limit"; the bulk query has no qualifier field. SsODNet's independent points are 8812 at 8.046 ± 0.295 h (Sergeyev+2025) and 38535 at 55.11 ± 0.01 h (Ďurech & Hanuš 2023). The merge leaves them unselected.
+- rc-885, partly applied: the ssoCards give 2025 WR7, KS1 and MP1 as 0.002, 0.002 and 0.004 h with zero error, citing `alarcon_etal_2026_ttt_fast_nea_rotation`, so the rounding happens at SsODNet. CITATIONS.md qualifies the precision.
+- rc-895, rc-903, rc-904, re-checked: CITATIONS.md records each binary's ssoCard references. Hermes's mass is SsODNet's product of the `Bin-PheMu` density (Descamps2008) and the 0.80 km sphere (method Computed). The scope changes are not made.
+- rc-928, re-checked: the publisher HTML of `mottola_etal_2023_eurybates_orus_shape_models` gives Table 3's convex volume with no uncertainty. This was not checked against the PDF.
+
+Verdict: rc-878, rc-1023 closed as applied; rc-1014, rc-885, rc-895, rc-903, rc-904, rc-928 open. Extracted data: `extracted_data/r1211_body_record_provider_reads.csv`.
