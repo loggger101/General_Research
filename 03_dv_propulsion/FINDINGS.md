@@ -1061,3 +1061,9 @@ Extracted data in extracted_data/r1065_mr509_mr510_arcjet_and_power_conversion.c
 - spacecost_economicspace_mpd_attribution_and_tankage_2026 records both Spacecost and Economicspace Stage 3 row 41 at 0.534 kg/L and 0.025 kg/L tank scaling under storable_liquid. polzin_et_al_2026_nep_technology_maturation_plan, pp. 247–248, says lithium would be “stored as a solid during launch” and melted for low-pressure liquid storage in flight. luscher_mellish_1977_liquid_lithium_density, p. 148 Table LI, gives 513.1 kg/m³ with the note “Values at the freezing point.” At fixed 0.025 kg/L, Economicspace's tank fraction goes from 4.682% to 4.872% if sized on that liquid density. **rc-969** records the phase and temperature basis.
 
 Extracted data in extracted_data/r1069_lithium_mpd_attribution_mass_and_storage.csv.
+
+## R1201 — Spacecost electrospray and lithium MPD attributions applied (2026-12-02)
+
+At Spacecost branch rc-round-17 commit 34a659d9ef5c08d9c34e3d448bfeff8196e6720b (0.19.1, data contract 1.28.1), the electrospray note scopes EMI-BF4 to Accion TILE-3 (`nasa_2021_smallsat_soa_tile3_st7_ratings` Table 4-8) and cites ST7-DRS as class heritage on EMI-Im with one field-emission cathode neutraliser per cluster (`anderson_etal_2018_st7_pathfinder_experimental_results` Sec. II.A) (rc-957). CITATIONS.md section 2 and the lithium MPD note credit the 150 and 200 kW points to the MAI thrusters (`polk_et_al_2024_lithium_mpd_thruster_iepc_2024` p. 6) and add `tikhonov_etal_1997_riame_lithium_mpd_test` for testing to 130 kW (rc-967). Values unchanged.
+
+Verdict: rc-957, rc-967 closed as applied. Extracted data: none new.

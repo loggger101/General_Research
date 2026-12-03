@@ -1,4 +1,5 @@
 # Research log
+- **Round 1201** (2026-12-02): Closed 22 spacecost candidates as applied on spacecost branch rc-round-17: twenty citation and fleet-note fixes (0.19.1, 0.19.2) and two field corrections, Eclipse kerolox and Vulcan VC6 first flight 2026 (0.20.0).
 - **Round 1200** (2026-12-01): Added returned Bennu evaporite and phosphate evidence and opened rc-1105 for B-type detailed-phase coverage without assigning an unsupported bulk mass or product value.
 - **Round 1199** (2026-12-01): Added returned CI-like Ryugu sulfide assemblage evidence to rc-1094; it corroborates pyrrhotite dominance but leaves the modeled pentlandite mass split unmeasured.
 - **Round 1198** (2026-12-01): Added the human-Mars ascent oxygen mass and atmospheric production cadence to rc-1104, distinguishing local oxidizer from Spacevalue’s all-commodity Mars-surface import ceiling.
