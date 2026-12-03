@@ -1139,3 +1139,14 @@ At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e
 - Ilmenite, chromite and magnetite labelled ideal formulas beside `righter_2026_bennu_ten_aggregate_mineralogy` Table 3 (rc-1096, rc-1097, rc-1098).
 
 Verdict: rc-877, rc-948, rc-989, rc-1021, rc-1042, rc-1043, rc-1044, rc-1096, rc-1097, rc-1098 closed as applied. Extracted data: none new.
+
+## R1205 — Spacevalue yield and market-scale labels; release source commit re-checked (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit f3019a54343a35930dd750403df1f9a6af686f09 (0.9.1, data contract 1.23.1), notes and comments change; the re-recorded fixtures move only five `notes`, and every price, yield and value column is unchanged.
+
+- Olivine's 0.10 kg Fe/kg called a modelling assumption, not Fo90, beside ideal Fo90's 0.0760 (`prohaska_etal_2022_iupac_olivine_atomic_weights` Table 1) and `nakamura_etal_2014_itokawa_olivine_fayalite` Table 1's Fa28.4 (rc-947).
+- The shared pyroxene and orthopyroxene 0.07 called a scenario beside Itokawa's 4.29 and 11.74 wt% Fe (rc-949).
+- Carbonates' 0.44 called calcite's end-member CO2 beside dolomite's 0.4773 and `mahlke_etal_2026_ryugu_bennu_carbonate_speciation` p. 5 grain counts (rc-950).
+- Pyrrhotite's ideal Fe7S8 called a profile with no nickel beside `harrison_etal_2025_ryugu_ci_sulfide_mineralogy` Table 2, `holt_herd_2022_tagish_lake_iron_nickel_sulfides` and `righter_2026_bennu_ten_aggregate_mineralogy` Table 4 (rc-988).
+
+Verdict: rc-947, rc-949, rc-950, rc-988 closed as applied; values kept. Extracted data: none new.

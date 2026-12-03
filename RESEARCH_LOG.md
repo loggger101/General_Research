@@ -1,4 +1,5 @@
 # Research log
+- **Round 1205** (2026-12-03): Closed 11 more spacevalue candidates applied on branch rc-citations-batch-1 (olivine, pyroxene, carbonate and pyrrhotite yields and seven mine-output market ceilings labelled, values kept) and rc-873 on re-check: price releases since 0.8.8 name their source commit.
 - **Round 1204** (2026-12-03): Closed 22 spacevalue citation candidates applied on branch rc-citations-batch-1 (0.9.1, data contract 1.23.1): scenario, proxy and ideal-formula rows labelled beside cited comparators, no number moved; rc-672 and rc-975 partly applied and still open.
 - **Round 1203** (2026-12-02): Closed rc-981 and rc-982 as applied in spacecost 0.23.0: the Mars surface chain drops its terminal burn and prices discarded entry mass on EDLAS Phase 3 Table 5's TPS and structure shares, $186,307 → $140,732/kg. Hosted the EDLAS Phase 3 paper.
 - **Round 1202** (2026-12-02): Closed 75 spacecost candidates on spacecost branch rc-round-17: 58 applied, including thirteen value moves in 0.21.0 and three propulsion rows in 0.22.0, and 17 declined with the value kept beside its comparator.

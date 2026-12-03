@@ -1045,3 +1045,11 @@ At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e
 - Lunar-surface comment cites `belvin_etal_2006_lunar_habitat_structures` p. 10 for qualified aluminium alloy and calls asteroid-aluminium conversion deferred (rc-1100).
 
 Verdict: rc-1041, rc-1100 closed as applied. Extracted data: none new.
+
+## R1205 — Spacevalue yield and market-scale labels; release source commit re-checked (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit f3019a54343a35930dd750403df1f9a6af686f09 (0.9.1, data contract 1.23.1), notes and comments change; the re-recorded fixtures move only five `notes`, and every price, yield and value column is unchanged.
+
+- The platinum, palladium, gold, silver, cobalt, copper and nickel world-production ceilings are called mine-output scale proxies with no offtake modelled, beside the 2025 flows of `wpic_metals_focus_2026q3_platinum_supply_demand`, `jm_pgm_market_report_2026`, `world_gold_council_2026_full_year_2025_flows`, `metals_focus_2026_world_silver_supply_demand`, `cobalt_institute_2026_cobalt_market_report_2025`, `icsg_2026_april_copper_mine_refined_usage` and `insg_2026_october_primary_nickel_market`, with LPPM, COMEX and LME delivery terms as physical-settlement conditions only (rc-1030, rc-1032, rc-1050 to rc-1054).
+
+Verdict: rc-1030, rc-1032, rc-1050, rc-1051, rc-1052, rc-1053, rc-1054 closed as applied; values kept. Extracted data: none new.

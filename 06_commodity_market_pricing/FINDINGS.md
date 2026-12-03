@@ -761,3 +761,9 @@ At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e
 - CITATIONS.md records `johnson_matthey_base_prices_faq_2026`'s sponge form, four weekday settings and written-consent term; the setting behind the five 2026-11-10 figures and reuse permission are still unrecorded (rc-672 stays open).
 
 Verdict: rc-869, rc-887, rc-909, rc-914, rc-921, rc-1001, rc-1005 closed as applied; rc-672 open. Extracted data: none new.
+
+## R1205 — Spacevalue yield and market-scale labels; release source commit re-checked (2026-12-03)
+
+At spacevalue main commit f087b29a6a93753d694fa87d7368eaba6d8064bd (0.8.8), `.github/workflows/publish-prices.yml` installs the package editable, fails unless `dist/manifest.json` names `GITHUB_SHA` with `source_dirty` false, and creates the release with `--target GITHUB_SHA`. `spacevalue_installed_prices_release_manifests_2026`: the published prices-2026-12-02b manifest names dc24432765226345fac7a4cf0eafff2865312ff7, clean, the commit its tag targets.
+
+Verdict: rc-873 closed as applied on re-check. Extracted data: none new.
