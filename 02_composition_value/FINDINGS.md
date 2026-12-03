@@ -1150,3 +1150,11 @@ At spacevalue branch rc-citations-batch-1 commit f3019a54343a35930dd750403df1f9a
 - Pyrrhotite's ideal Fe7S8 called a profile with no nickel beside `harrison_etal_2025_ryugu_ci_sulfide_mineralogy` Table 2, `holt_herd_2022_tagish_lake_iron_nickel_sulfides` and `righter_2026_bennu_ten_aggregate_mineralogy` Table 4 (rc-988).
 
 Verdict: rc-947, rc-949, rc-950, rc-988 closed as applied; values kept. Extracted data: none new.
+
+## R1206 — Spacevalue re-pinned to USGS MCS 2026 (2025e) (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit a2f3f3be4cb32e555cf854b9db331a0359b71838 (0.10.0, data contract 1.24.0; the untagged 0.9.1 of R1204-R1205 is folded into this release), reference prices and world-production ceilings move to `usgs_mineral_commodity_summaries_2026`'s 2025e figures. In the re-recorded fixtures, in-space prices move only for chromium, sulfur and titanium, by their terrestrial change.
+
+- Ceilings: ammonia 1.5e11 -> 1.6e11 kg N (p. 136, rc-528); tungsten 8.1e7 -> 8.5e7 (p. 201, rc-530); titanium sponge 3.2e8 -> 3.7e8 with the Utah footnote (p. 197, rc-531); rhenium 6.2e4 -> 8.1e4, primary (p. 157, rc-532); gallium 7.6e5 -> 9.0e5, primary low-purity (p. 83, rc-533).
+
+Verdict: rc-528, rc-530, rc-531, rc-532, rc-533 closed as applied. Extracted data: none new.

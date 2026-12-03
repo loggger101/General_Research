@@ -767,3 +767,12 @@ Verdict: rc-869, rc-887, rc-909, rc-914, rc-921, rc-1001, rc-1005 closed as appl
 At spacevalue main commit f087b29a6a93753d694fa87d7368eaba6d8064bd (0.8.8), `.github/workflows/publish-prices.yml` installs the package editable, fails unless `dist/manifest.json` names `GITHUB_SHA` with `source_dirty` false, and creates the release with `--target GITHUB_SHA`. `spacevalue_installed_prices_release_manifests_2026`: the published prices-2026-12-02b manifest names dc24432765226345fac7a4cf0eafff2865312ff7, clean, the commit its tag targets.
 
 Verdict: rc-873 closed as applied on re-check. Extracted data: none new.
+
+## R1206 — Spacevalue re-pinned to USGS MCS 2026 (2025e) (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commit a2f3f3be4cb32e555cf854b9db331a0359b71838 (0.10.0, data contract 1.24.0; the untagged 0.9.1 of R1204-R1205 is folded into this release), reference prices and world-production ceilings move to `usgs_mineral_commodity_summaries_2026`'s 2025e figures. In the re-recorded fixtures, in-space prices move only for chromium, sulfur and titanium, by their terrestrial change.
+
+- Chromium ceiling 4.7e10 -> 5.1e10 kg chromite ore, gross weight (p. 66, rc-541); germanium's 1.4e5 kept as a scenario beside `world_mining_data_2026_germanium`'s 150 t for 2024 (rc-542).
+- Prices, dated 2026-02-06 with a named `ref_price_source`: rhenium $1,500 -> $2,600/kg, `smm_2026_11_20_rhenium_pellets_exworks_china` as comparator (rc-881); germanium $2,500 -> $4,100 (rc-888); chromium $11 -> $13.01, aluminothermic label dropped (rc-891); sulfur $0.10 -> $0.18 (rc-900); molybdenum $44 -> $51 contained Mo (rc-901); titanium $13 -> $12 (rc-920).
+
+Verdict: rc-541, rc-542, rc-881, rc-888, rc-891, rc-900, rc-901, rc-920 closed as applied. Extracted data: none new.
