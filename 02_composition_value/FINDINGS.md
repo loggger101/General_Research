@@ -1158,3 +1158,14 @@ At spacevalue branch rc-citations-batch-1 commit a2f3f3be4cb32e555cf854b9db331a0
 - Ceilings: ammonia 1.5e11 -> 1.6e11 kg N (p. 136, rc-528); tungsten 8.1e7 -> 8.5e7 (p. 201, rc-530); titanium sponge 3.2e8 -> 3.7e8 with the Utah footnote (p. 197, rc-531); rhenium 6.2e4 -> 8.1e4, primary (p. 157, rc-532); gallium 7.6e5 -> 9.0e5, primary low-purity (p. 83, rc-533).
 
 Verdict: rc-528, rc-530, rc-531, rc-532, rc-533 closed as applied. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-433: comment keeps the taenite/kamacite ratios as judgement beside Gilmour & Herd Table 4's H, L and LL coefficients; no class-specific basis chosen; values kept.
+- rc-930: comment and notes say AsteroidCatalog's organics is soluble organic matter and carbon the insoluble macromolecular and graphitic carbon, the kerogen-like sale and 1.0e12 limit scenarios, citing the Bennu papers; values kept.
+- rc-994: cargo.py comment says the PGM-enrichment factor scales the override-only PGM minerals above their stoichiometry and is a monetary sensitivity, not an elemental yield, on non-metal phases; code unchanged.
+- rc-1045: comment documents Xe kamacite's 2.60-3.17 wt% Ni (Sikdar & Rai) against the IIIAB 6.5% default, an EH grade belonging in a scenario; default kept.
+
+Verdict: rc-433, rc-930, rc-994, rc-1045 closed as applied. Extracted data: none new.

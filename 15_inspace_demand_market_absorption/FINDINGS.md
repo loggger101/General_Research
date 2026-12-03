@@ -1053,3 +1053,63 @@ At spacevalue branch rc-citations-batch-1 commit f3019a54343a35930dd750403df1f9a
 - The platinum, palladium, gold, silver, cobalt, copper and nickel world-production ceilings are called mine-output scale proxies with no offtake modelled, beside the 2025 flows of `wpic_metals_focus_2026q3_platinum_supply_demand`, `jm_pgm_market_report_2026`, `world_gold_council_2026_full_year_2025_flows`, `metals_focus_2026_world_silver_supply_demand`, `cobalt_institute_2026_cobalt_market_report_2025`, `icsg_2026_april_copper_mine_refined_usage` and `insg_2026_october_primary_nickel_market`, with LPPM, COMEX and LME delivery terms as physical-settlement conditions only (rc-1030, rc-1032, rc-1050 to rc-1054).
 
 Verdict: rc-1030, rc-1032, rc-1050, rc-1051, rc-1052, rc-1053, rc-1054 closed as applied; values kept. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-381: LEO comment says no source is recorded for the 500 t/yr or the ~1,000 t per departure; Howard's 1,404 t/yr stays a one-architecture comparator; value kept.
+- rc-1010: comment states GTO's 81.6 t is apogee propellant used as an all-class budget, that INSAT, 115 West B and Thuraya-4 burn no water or ammonia, and that the pool is a sensitivity.
+- rc-1027: comment gives the sulfur-concrete scale (Katzer & Kobaka) and says the customer's product is unspecified; the per-customer product and feed-mass cap are not modelled.
+- rc-1028: comment cites Orbit Fab's xenon and hydrazine offers, RAFTI's water compatibility and MEV, and reports the 1,000 kg offer's 245.3 kg sale at 1% compatibility as a sensitivity; values kept.
+- rc-1029: comment cites Heat Shield Rock's 7 wt% Ni and 50-60 kg as a find, not an ore, and MOXIE's cathode as a use; utility kept as a scenario.
+- rc-1031: comment documents ilmenite valued as Fe and Ti only, the hydrogen-reduction oxygen route a separate unmodelled product (Gibson et al., Jones).
+- rc-1033: comment documents the assumed delivered form: raw Fe-Ni alloy feedstock substituting launched structural metal, no orbital forming or acceptance step, beside HALO and LunA-10; values kept.
+- rc-1034: comment converts 55 t of water to 42.8 t hydrolox plus 12.2 t surplus O2 and cites Paz's feedwater difference; the accepted product and purity boundary are not chosen.
+- rc-1035: comment gives 7.5 t as 10 or 5 m2 at RP-1257's 75 or 150 g/cm2 against local regolith; scenario kept.
+- rc-1036: comment documents that bulk silicates and ilmenite carry no oxygen credit, with LR-1, LEIA and CryoFILL as the local-oxygen comparators, and that one feed is never both rock and oxygen.
+- rc-1037: comment keeps hibonite as bulk rock, local aluminium a supply scenario with MELT-CR's goal.
+- rc-1038: comment cites carbothermal carbon recycle (Haggerty et al.): recurring demand is make-up loss, 250 t circulating at 1%; scenario kept.
+- rc-1039: comment cites copper and aluminium lunar cable studies; no conductor buyer; scenario kept.
+- rc-1040: comment cites soluble KH2PO4 crop nutrient and ~505 kg P in 2.5 t merrillite before losses; allocation kept.
+- rc-1048: comment labels schreibersite's P value a contained-P proxy beside Gull et al.'s 71% orthophosphate, 23% phosphite.
+- rc-1055: comment labels cap and price in contained Mo and gives the technical-oxide form (12.28 g per tonne at full recovery); recovery before crediting trace Mo is not modelled.
+- rc-1056: comment gives APT at 88.5% WO3, ~1.42 g per tonne of alloy at full recovery, and the Elmet DLA offtake as ores, concentrates and sodium tungstate by delivery order.
+- rc-1057: comment names 99.9% and 99.99% pellets or APR (Rhenium Alloys) and USGS's 20-25 t secondary Re apart from the 81 t primary.
+- rc-1058: comment gives Umicore's 0.5 wt% intake (125x enrichment) and the 2020 Yearbook's 140 t refinery scope; feed, tolling and refined steps are not separated in the model.
+- rc-1059: comment keeps the 900 t low-purity proxy and records ~320 t high-purity output (MCS 2025) and 6N/7N product grades separately.
+- rc-1060: titanium comment documents that ilmenite and perovskite Ti is credited at the sponge price with no oxide-to-sponge chain, beside MIDHANI's 1,500 kg Grade II lot; the chain is not modelled.
+- rc-1062: comment gives 3 t as 15 m2 at HIDH's 20 g/cm2 and Chow et al.'s compacted Mars-1a; scenario kept.
+- rc-1063: comment cites Wan et al.'s 50/50 sulfur concrete and Curiosity's Convict Lake sulfur; scenario kept.
+- rc-1064: comment gives 33 t as a third of Palaszewski's 100 t batch and Phobos/Deimos metal-OH as no reserve.
+- rc-1065: comment cites Compass's 150 t water stock and Earth/ice/soil trade; 11 t/yr ~12% of its 90 t/yr equivalent, not a schedule.
+- rc-1066: comment calls imported CO2 a contingent supplement: 1 t feeds Compass's 4.6 kg/h CH4 for 79 h.
+- rc-1067: comment gives Mars N2 need as up to 5,617 kg NH3 and notes water and ammonia share one key; buyer end use is not specified before charging.
+- rc-1068: comment cites Furphy and Vigoride-5 as use and interface and lists what a water buyer case needs; scenario kept.
+- rc-1069: comment cites ESA's 316L ISS printer specimens; feed conversion and acceptance unmodelled.
+- rc-1070: comment cites ISS external coolant, 272 kg a loop; fills would be their own orders.
+- rc-1071: comment cites the basalt-fabric MMOD tests; no feed, yield or orders; scenario kept.
+- rc-1072: comment cites ISS's captive crew-CO2 Sabatier feed with venting; no external intake.
+- rc-1074: comment cites Orion's measured 2.14x dose ratio as vehicle shielding, not a depot purchase; scenarios kept.
+- rc-1076: comment calls GEO's 44.6 t gross scale and its propellant slice not externally serviceable demand, citing Kamino's planned 50 kg.
+- rc-1077: comment notes real GTO injections differ (EUMETSAT MTG-S1, MTG-I1) and a depot's reach needs its own orbit and cost; standard orbit kept as scenario.
+- rc-1079: comment documents helium-3 as excluded everywhere beside the Bluefors-Interlune agreement and Itokawa's solar helium.
+- rc-1080: comment cites PAVER as the local paving comparator.
+- rc-1081: comment cites MGS-1 carbothermic reduction; no plant shown to undercut imports; scenarios kept.
+- rc-1082: comment cites the Al-Li transit habitat assembled at Gateway; no Mars-orbit structure purchase.
+- rc-1085: comment calls the NRHO depot hypothetical beside the 2020 Gateway logistics award and OIG ML-26-002.
+- rc-1086: chromite comment cites Tharisa's 40-42% Cr2O3 product and USGS $290/t ore as a separate unmodelled concentrate route.
+- rc-1087: comment cites NMG's anode and concentrate arrangements as qualified graphite products apart from generic carbon.
+- rc-1088: comment cites ISS's ~5 g Pd catalyst bed; palladium utility stays 0.00.
+- rc-1089: comment cites the 2 kW regenerative fuel-cell prototype as development, not an in-situ Pt order.
+- rc-1090: comment cites Franco et al.'s 27.89 g Ni-catalyst charge as a use, not a market.
+- rc-1091: comment cites LCROSS and Li et al. as site observations, not plant output; scenario kept.
+- rc-1092: comment cites NASA's two-crew 14-day 17.1 kg N2 gas and no ammonia.
+- rc-1093: magnetite comment cites Iron Bridge's 67% Fe product and $120/dry t as a separate unmodelled concentrate route.
+- rc-1099: comment cites Wajima's wet route as an optional process case with no deposit yield.
+- rc-1101: comment cites the stock-alumina wire and Ortega's 44% leach yield as a separate local supply scenario.
+- rc-1102: comment cites highland electrolysis's mixed alloys and ~52 kWh/kg O2 as a separate local supply scenario.
+- rc-1103: comment cites Chen & Sweterlitsch's 0.82 kg O2 a person-day and 8.2 kg contingency; a life-support oxygen end use is not modelled.
+- rc-1104: comment cites MOXIE's 122 g and the ~31 t locally made ascent oxygen; no Mars oxygen row.
+
+Verdict: rc-381, rc-1010, rc-1028, rc-1029, rc-1031, rc-1033, rc-1035, rc-1036, rc-1037, rc-1038, rc-1039, rc-1040, rc-1048, rc-1056, rc-1057, rc-1059, rc-1062, rc-1063, rc-1064, rc-1065, rc-1066, rc-1068, rc-1069, rc-1070, rc-1071, rc-1072, rc-1074, rc-1076, rc-1077, rc-1079, rc-1080, rc-1081, rc-1082, rc-1085, rc-1086, rc-1087, rc-1088, rc-1089, rc-1090, rc-1091, rc-1092, rc-1093, rc-1099, rc-1101, rc-1102, rc-1104 closed as applied; rc-1027, rc-1034, rc-1055, rc-1058, rc-1060, rc-1067, rc-1103 partly applied and kept open. Extracted data: none new.

@@ -178,3 +178,12 @@ At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e
 - Mars CO2 comment cites `trainer_etal_2019_gale_atmosphere_sam_mixing_ratios` Table 3 at Gale's 846 Pa, keeps `nasa_nssdca_mars_fact_sheet`'s 636 Pa as the mean-radius reference, and cites `reeves_2016_ksc_marco_polo_co2_module_demonstration` (rc-979).
 
 Verdict: rc-976, rc-978, rc-979 closed as applied. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-977: base utility comment cites ammonia as feedstock for dissociated, separated and purified N2 at 1.216 kg NH3 per kg N2 at best, hydrogen left over; utility kept.
+- rc-980: Mars comment cites local N2 at 2.59% of the air, 59.85 kg intake per kg at full capture, mixed with Ar (Inglezakis), and keeps 0.30 a scenario pending a cost comparison.
+
+Verdict: rc-977, rc-980 closed as applied. Extracted data: none new.

@@ -776,3 +776,18 @@ At spacevalue branch rc-citations-batch-1 commit a2f3f3be4cb32e555cf854b9db331a0
 - Prices, dated 2026-02-06 with a named `ref_price_source`: rhenium $1,500 -> $2,600/kg, `smm_2026_11_20_rhenium_pellets_exworks_china` as comparator (rc-881); germanium $2,500 -> $4,100 (rc-888); chromium $11 -> $13.01, aluminothermic label dropped (rc-891); sulfur $0.10 -> $0.18 (rc-900); molybdenum $44 -> $51 contained Mo (rc-901); titanium $13 -> $12 (rc-920).
 
 Verdict: rc-541, rc-542, rc-881, rc-888, rc-891, rc-900, rc-901, rc-920 closed as applied. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-702: CITATIONS.md records that metals-2026-10-07's source and close_date are inherited labels and the closes reconstructions; the snapshot is not edited (repo rule). Whether to supersede it is the owner's call.
+- rc-824: comment calls water's 1.0e15 kg/yr a sentinel (_UNLIMITED_MARKET_KG), not a market estimate, and says withdrawals are not absorbable sales; value kept.
+- rc-892: comment states the chromium cap counts kg of chromite ore as kg of Cr metal, that chromite is at most 46.5% Cr so the cap is at least twice a metal market, kept as an ore-scale proxy; value kept.
+- rc-902: ammonia ceiling converted to NH3 product mass: 1.6e11 kg N x 17.0305/14.007 = 1.945e11 kg NH3 (MCS 2026 2025e; NIST, CIAAW), labelled a proxy; Earth-surface annual_market_kg moves.
+- rc-929: comment calls carbon's 1.0e12 kg/yr a scenario beside MCS 2026's ~1.8 Mt 2025e natural graphite mine output (1/556); value kept.
+- rc-941: comment calls the pig-iron ceiling a broad substitution scenario for a scrap-priced row beside BIR's ~630 Mt recycled steel use and worldsteel's 93.7 Mt scrap imports; value kept.
+- rc-1015: plagioclase notes give no documented grade, recovery or qualification beside Sibelco PGW13N and calcic eucrite plagioclase, and call the ceiling the unlimited sentinel; values kept.
+- rc-1024: carbonates ref_price_date set to MCS 2026 (2026-02-06), ref_price_source and notes call it an aggregate scenario beside USGS 2023 limestone and dolomite, ceiling the unlimited sentinel; price kept.
+
+Verdict: rc-824, rc-892, rc-902, rc-929, rc-941, rc-1015, rc-1024 closed as applied; rc-702 partly applied and kept open. Extracted data: none new.

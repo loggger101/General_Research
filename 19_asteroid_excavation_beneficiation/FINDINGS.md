@@ -738,3 +738,11 @@ Extracted data in extracted_data/r1071_water_state_and_t_type_volatile_partition
 At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): beneficiation 500 [100, 2,000] labelled a scenario, with Kulkarni et al.'s ~1,884 Wh/kg testbed and Arumugam et al.'s 14.3 / 126.2 Wh/kg as comparators; value kept (rc-291); processing-plant throughput 100 [20, 500] labelled a scenario; the unsourced 1,000x smelter claim is no longer offered as evidence; value kept (rc-383); bound-water arithmetic corrected to 8.76 MJ/kg = 2,433 Wh/kg, the c_p, 250 kJ/kg term and 1-3 kWh/kg band labelled a scenario, Weber & Greer and Calla et al. as comparators; value kept (rc-588); regolith-handling band labelled a scenario, its ends whole-cycle comparators, Giel's 0.675 Wh/kg handling-only figure given; values kept (rc-868).
 
 Verdict: rc-291, rc-383, rc-588, rc-868 closed as applied. Extracted data: none new.
+
+## R1207 — Spacevalue method candidates labelled beside their comparators (2026-12-03)
+
+At spacevalue branch rc-citations-batch-1 commits c9ac62c44ca8f92d3e7a41d045f1ac0e64121a3b and 042414aaae4ae42a795439a9346ff78eb48c2200 (0.10.0, data contract 1.25.0): the ammonia Earth ceiling is converted to NH3 mass; every other change is a comment, note or label that keeps the value as a scenario beside the cited comparator. Re-recorded fixtures move ammonia's Earth `annual_market_kg`, carbonates' date and source, and four notes; no price moves. `cargo.py` changes are comments and a docstring, and its golden replay is unchanged.
+
+- rc-971: cargo.py docstring calls the single recovery scalar a process scenario beside Kulkarni et al. Table 5's 31.93% and 37.02% ilmenite recovery; per-phase recovery left for a scenario; cargo golden replay unchanged.
+
+Verdict: rc-971 closed as applied. Extracted data: none new.
