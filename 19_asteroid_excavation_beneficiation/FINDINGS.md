@@ -231,78 +231,27 @@ effects were not measured. `extracted_data/r315_programme_cumulative_resource_bu
 
 ## R334 - Nominal-purity cutoff excludes better market-capped missions (2026-11-02)
 
-Source `economicspace_concentration_market_search_bound_record_2026`:
-economicspace@54e30b0ae82be71c987f08feb95630502b7f54f0, `modules/calc.py`,
-`MODEL.md`; spacevalue@873b91c1ce51fd2f5fe9ead63ce171d755e73011,
-`spacevalue/cargo.py` and its 2026-10-07 cislunar price fixture;
-spacecost@860bef9902aa67fec705875cd52fdb8e6def159f, original launch,
-propellant and operational CSVs. The bound says "Above this the knapsack
-has nothing better to load" (calc.py L7673), using only the fraction of the
-highest nominal-price phase, recovery and the configured maximum (L7679-7683).
-`evaluate_combo` limits every coarse/refined ratio to that result (L7772-7814).
-MODEL.md L511 likewise says "there is nothing better to add". Market caps
-instead free space for lower nominal-price phases (cargo.py L1228-1230),
-whose full-price kilograms can outrank the dearer phase's discounted surplus.
+Source `economicspace_concentration_market_search_bound_record_2026` (economicspace@54e30b0, spacevalue@873b91c, spacecost@860bef9). The concentration bound says "Above this the knapsack has nothing better to load" (calc.py L7673; MODEL.md L511 "there is nothing better to add"), computed from the highest nominal-price phase, recovery and the configured maximum (L7679-7683), and `evaluate_combo` caps every ratio at it (L7772-7814). Market caps instead free space for cheaper phases (cargo.py L1228-1230), whose full-price kilograms can beat the dearer phase's discounted surplus.
 
-Twelve fixed-hold comparisons isolate this without mission costs, timing or
-engineering feedback. A 1,000 kg hold, phases 90% silicates at 100 USD/kg and
-10% carbon at 90 USD/kg, recovery 0.9, fixed full-price allowances of 10 and
-1,000 kg, and half-price surplus give:
+Fixed 1,000 kg hold, 90% silicates at 100 USD/kg and 10% carbon at 90 USD/kg, recovery 0.9, full-price allowances 10 and 1,000 kg, half-price surplus:
 
 | feed:hold ratio | reason | carbon loaded kg | total value USD |
 |---|---|---|---|
 | 1.234567901235 | nominal-purity search ceiling | 111.111111 | 54,944.444444 |
 | 10 | admissible extra feed | 900 | 86,500 |
 
-The same mechanism appears at 80%/20% composition and surplus fractions
-0, 0.25, 0.5 and 0.75. Independent tier arithmetic matches all eight
-improvements. Four uncapped/full-price controls return 100,000 USD at both
-ratios. Thus the nominal highest-price phase's physical purity point is
-not a bound on market-adjusted cargo value.
+All eight capped variants (80%/20%, surplus 0 to 0.75) improve; four uncapped controls return 100,000 USD at both ratios.
 
-Seventeen complete original `evaluate_combo` pairs retain the actual Falcon
-9 reusable row, kerolox and all 46 ops rows. The synthetic body is 1e9 kg,
-2 g/cm3, 1.2 AU and 8 h rotation; caller delta-v is 1,000 m/s each leg.
-Recovery 0.9, maximum ratio 50 and all physical/cost coefficients remain
-unchanged. Programmes have one mission; ISRU, aero, boil-off, refinery,
-WACC, reliability and learning are off. Only additional original solver
-calls above the normal bound are considered, retaining the original winner:
+Full `evaluate_combo` (Falcon 9 reusable kerolox, all 46 ops rows, 1e9 kg synthetic body at 1.2 AU, maximum ratio 50), adding solver calls above the bound:
 
 | inputs | normal chosen ratio | added ratio | normal cost/revenue | with added point |
 |---|---|---|---|---|
 | synthetic 90%/10%, 100/90 USD/kg, binding rich-phase market, half-price surplus | 1 (raw) | 10 | 2,354.421336 | 1,553.806592 |
 | snapshot carbon 90% / silicates 10%, original prices and markets | 1.234567901235 | 2.659147948472 | 49.354569 | 48.804609 |
 
-The snapshot retains carbon's 2,682.567488 USD/kg and 5,000 kg/yr, and
-silicates' 1,603.050708 USD/kg and 15,000 kg/yr. Its body/composition remain
-synthetic. This witness includes the original mission-duration/market-window
-feedback; it is not the fixed-window scalar comparison above. Six synthetic
-market-setting pairs and six snapshot pairs improve. Increasing the normal
-search from 7 to 25 or 101 steps cannot help: recorded requested ratios all
-remain at or below the same nominal bound. Five ample-market, unbounded,
-single-mission, full-price-surplus and beneficiation-off controls retain
-the complete original result.
+(snapshot: carbon 2,682.567488 USD/kg and 5,000 kg/yr; silicates 1,603.050708 USD/kg and 15,000 kg/yr). More search steps (25 or 101) cannot help, as every requested ratio stays under the bound. In full `evaluate_asteroid`, adding ratios 10/20/50 moves the binding-cap fixture from raw cargo to ratio 20: cost/revenue 85,550.144082 → 54,621.779334, payload 391.142165 → 370.773648 kg, gross value 21,330.408099 → 33,411.374586 USD, cost 1,824,819,486.230986 vs 1,824,988,729.869837 USD; durations equal (4.174623535088 yr, mining 0.25 yr). Controls and repeats are exact.
 
-Six complete `evaluate_asteroid` pairs include its original orbital,
-architecture and power search with the one source vehicle/propellant.
-Adding original ratio-10/20/50 solves changes the binding-cap fixture from
-raw cargo to ratio 20: cost/revenue falls from 85,550.144082 to 54,621.779334.
-Payload changes from 391.142165 to 370.773648 kg; gross value rises from
-21,330.408099 to 33,411.374586 USD, with cost 1,824,819,486.230986 versus
-1,824,988,729.869837 USD. Both mission durations are 4.174623535088 yr,
-and both mining durations 0.25 yr. The 101-step consumer gives the same
-miss; four complete consumer controls preserve the original result.
-Every normal search/consumer repeats with an identical full-result type/
-float.hex signature. The diagnostic adds candidates; it changes no original
-numerical helper or physical/price field and claims no global optimum.
-
-Verdict: the nominal-purity ratio is an unsafe search cutoff under binding
-market caps. `rc-265`: use a valid market-aware bound or cover the configured
-range while retaining existing candidates. This concerns which ratios are
-offered to the original evaluator, separately from `rc-252`'s cargo ledger
-and `rc-261`'s shared class budgets. No actual-population incidence, ranking
-effect or correction to adopted rates is claimed.
-`extracted_data/r334_concentration_market_search_bound.csv`.
+Verdict: the nominal-purity ratio is an unsafe cutoff under binding market caps. `rc-265`: use a market-aware bound or cover the configured range; separate from `rc-252` and `rc-261`. No incidence or ranking claim. `extracted_data/r334_concentration_market_search_bound.csv`.
 
 ## R344 - Flown refining routes and raw excavation power (2026-11-03)
 

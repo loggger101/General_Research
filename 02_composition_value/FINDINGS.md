@@ -241,31 +241,9 @@ the current source and regenerated price metadata, preserving archived provenanc
 
 ## R332 - Wholly residual bodies miss the bulk-silicate valuation floor (2026-11-02)
 
-Source `spacevalue_full_residual_valuation_record_2026`:
-spacevalue@873b91c1ce51fd2f5fe9ead63ce171d755e73011, `spacevalue/cargo.py`
-and the committed Earth/cislunar price fixtures;
-AsteroidCatalog@66fb47aaeb17aa7e11c023773a39765c1aa793fb, original
-merge/derive/validate/enrich and supporting numerical modules;
-economicspace@54e30b0ae82be71c987f08feb95630502b7f54f0, `modules/calc.py`;
-spacecost@860bef9902aa67fec705875cd52fdb8e6def159f, original reference CSVs.
+Source `spacevalue_full_residual_valuation_record_2026` (spacevalue@873b91c, AsteroidCatalog@66fb47a, economicspace@54e30b0, spacecost@860bef9). Unknown has four None fractions, "so the residual is the whole body" (taxonomy.py L10-13, L561-570; phase cells missing, mineralogy.py L337-346, L566-571). Cargo's residual is valued "at silicate floor so it doesn't vanish" (cargo.py L798), but only when `0.0 < frac_sum < 1.0`; the phase table repeats the strict bound (L921-929) and `asteroid_best_phase_usd_per_kg` returns zero (L1467-1468). Economicspace then returns None at `bulk_value <= 0` (calc.py L8121-8123).
 
-The catalogue contract explicitly says Unknown has four None fractions,
-"so the residual is the whole body" (taxonomy.py L10-13; Unknown row
-L561-570). Unknown phase cells are missing (mineralogy.py L337-346,
-L566-571). Cargo's bulk residual comment says "value at silicate floor so it
-doesn't vanish" (cargo.py L798), but the next line requires
-`0.0 < frac_sum < 1.0`. The phase-table residual repeats the same strict
-lower bound (L921-929). A zero total therefore gets neither the value nor a
-loadable residual phase. `asteroid_best_phase_usd_per_kg` also returns zero
-through its bulk floor (L1467-1468). Economicspace returns None at `bulk_value <= 0`
-before checking mass or candidate feasibility (calc.py L8121-8123).
-
-Twenty-four original valuation cases compare both destinations. All-zero,
-all-None, all-NaN and absent coarse fractions, empty coarse/detailed phase
-objects and a zero-fraction phase each produce bulk value 0, best value 0
-and an empty phase table. The existing fixture quotes are 0.05 USD/kg on
-Earth and 1,603.050708496265 USD/kg cislunar. Even a silicate fraction of
-1e-12 restores the entire rock value under the existing remainder rule:
+Twenty-four valuation cases: zero, None, NaN or absent fractions and empty phase objects all give zero bulk and best value and an empty phase table, while 1e-12 silicate restores the whole rock value (fixture quotes 0.05 USD/kg Earth, 1,603.050708496265 USD/kg cislunar):
 
 | representation | original Earth USD/kg | original cislunar USD/kg |
 |---|---|---|
@@ -273,48 +251,16 @@ Earth and 1,603.050708496265 USD/kg cislunar. Even a silicate fraction of
 | 1e-12 silicate, remainder residual | 0.05 | 1,603.050708496265 |
 | explicitly 100% silicate | 0.05 | 1,603.050708496265 |
 
-An in-memory diagnostic changes only the two lower comparisons to include
-zero. Fourteen empty/zero cases then receive the declared whole-body
-residual floor and one residual phase of fraction 1. Ten nonempty controls
-retain their original bulk, best and phase values: epsilon, half/full
-silicate, half metal and an explicit silicate phase at each destination.
-Original replays agree, and phase-weighted values reproduce the diagnostic
-bulk values. No price or material fraction is recalibrated.
-
-Four complete original catalogue chains use a synthetic 2.7 km body at
-a=1.2 AU, e=0.1, inclination 1 degree, H=15 and rotation 8 h. U is an
-unrecognised synthetic source label; S is the recognised comparison. Each
-is run with and without a supplied 1e13 kg mass. All four rows survive
-validation and have no reported physical-row problems. U with measured mass
-retains 1e13 kg and density 0.9703090571 g/cm3, takes comp_class Unknown,
-and has missing fractions/phase cells. Its original cargo value is zero.
-
-Eight complete consumer pairs run those original in-memory catalogue rows
-through `evaluate_asteroid`, with actual Falcon 9 reusable, kerolox, all 46
-operational rows, raw cargo, a single mission and no ISRU or aerocapture.
-The finite-mass U body is originally rejected at the zero-value gate. After
-the two guard changes it returns accepted, unprofitable mission results:
+Making the two lower bounds inclusive gives fourteen empty cases the whole-body floor; ten nonempty controls are unchanged. A synthetic 2.7 km body (a=1.2 AU, e=0.1, i=1 degree, H=15) with an unrecognised class U and 1e13 kg mass (0.9703090571 g/cm3) passes validation as Unknown and is rejected at the zero-value gate; with the fix it gives accepted, unprofitable missions (Falcon 9 reusable kerolox, raw cargo):
 
 | destination | returned cargo kg | gross value USD | total cost USD |
 |---|---|---|---|
 | Earth surface | 391.142165 | 19.557108 | 1,746,081,377.494511 |
 | cislunar | 3,261.850862 | 5,228,912.335548 | 1,683,342,646.289729 |
 
-An original-code control explicitly supplying one full silicate phase gives
-identical mission fields, including finite float.hex values and NaN
-positions; only the two expected phase-provenance flags differ. The
-diagnostic retains the unknown classification and invents no density or
-mass. U without a measured mass still rejects after the mass-context check.
-The four S consumer fixtures retain exactly matching results. Thus two
-consumer dispositions change and six controls retain their outcomes.
+These match a control supplying one full silicate phase. U without measured mass still rejects; S controls are exact.
 
-Verdict: the residual floor disappears at exactly zero named fraction,
-contrary to the stated whole-body residual contract. `rc-263`: include the
-wholly residual case consistently in bulk, phase and best valuation while
-preserving missing-mass exclusions and malformed-input reporting. This
-checks the model's declared rock-floor assumption, not the true composition
-of an unknown asteroid. Population incidence and ranking effects were not
-measured. `extracted_data/r332_full_residual_valuation.csv`.
+Verdict: the residual floor vanishes at exactly zero named fraction, against the whole-body contract. `rc-263`: value the wholly residual case consistently, keeping missing-mass exclusions. Not a claim about unknown asteroids' true composition; incidence not measured. `extracted_data/r332_full_residual_valuation.csv`.
 
 ## R424 — Bennu B-type bound-water fraction review (2026-11-09)
 
@@ -346,41 +292,31 @@ King et al. (2015) used PSD-XRD on bulk samples of Alais, Orgueil and Ivuna. The
 
 ## R479 — A Murchison comparator for the unsourced CM silicate split (2026-11-09)
 
-Lee and Lindgren (2016), Table 4 (printed p. 1007), reproduce XRD modal results attributed to Howard et al. (2011) for Murchison: 72.5 vol% phyllosilicates and 23.4 vol% olivine plus orthopyroxene, with sulfide 1.8%, calcite 1.2%, and magnetite 1.1%. The article identifies Murchison as among the least-altered CMs and reports its phyllosilicate class as type 1.5. Normalizing only its reported phyllosilicate and anhydrous-silicate modes gives 75.6 vol% phyllosilicates; this comparison is calculated here and remains a volume share.
+Lee and Lindgren (2016), Table 4 (printed p. 1007), give Howard et al. (2011)'s XRD modes for Murchison, among the least-altered CMs (type 1.5): 72.5 vol% phyllosilicates, 23.4 vol% olivine plus orthopyroxene, sulfide 1.8%, calcite 1.2%, magnetite 1.1%. Normalized to those two silicate groups, phyllosilicates are 75.6 vol% (computed here; still a volume share). AsteroidCatalog `_SIL_CM` applies 0.85/0.10/0.05 phyllosilicates/olivine/pyroxene as mass shares to Cg/Ch/G. One sample's volume modes do not replace a mass split for all CM subclasses; `rc-345` asks for the source and basis mapping, values unchanged. All rights reserved, not hosted. Extracted: `extracted_data/r479_murchison_cm_modal_mineralogy.csv`.
 
-AsteroidCatalog `_SIL_CM` sets phyllosilicates/olivine/pyroxene to 0.85/0.10/0.05 as conditional mass shares and applies that fixed mix to Cg/Ch/G. The Murchison result is a sample-specific volume comparator, not a mass-based replacement or a measurement of all CM subclasses. `rc-345` asks for the missing source and the analogue/basis mapping to be documented; values remain unchanged pending evidence on that basis. The publisher footer states all rights reserved, so the paper is not hosted. Extracted: `extracted_data/r479_murchison_cm_modal_mineralogy.csv`.
+R480 — DeMeo and Carry (2015), pp. 16–18, call X-complex spectra “compositionally degenerate” (albedos from a few percent to 50%) and separate spectral class from composition. AsteroidCatalog's bulk `silicate_fraction` 0.44, 0.47, 0.65 and 0.45 for X, Xc, Xe and Xk has no support there; `rc-346` records the gap. Not hosted (no licence found). Extracted: `extracted_data/r480_x_complex_taxonomic_degeneracy.csv`.
 
+R482 — Abell and Gaffey (LPSC XXXI, NTRS record) give 349 Dembowska a surface OPX:olivine ratio of 45:55 (±~20%). AsteroidCatalog's unsourced R-type split is 0.60 olivine, 0.30 orthopyroxene (33.3:66.7 of the two), 0.05 each pyroxene and plagioclase. One surface spectrum does not fix bulk mass fractions; `rc-348` asks for the surface-to-bulk and modal-to-mass mapping. No download on NTRS. Extracted: `extracted_data/r482_dembowska_surface_opx_olivine_ratio.csv`.
 
-R480 — DeMeo and Carry (2015), pp. 16–18, describe X-complex spectra as “compositionally degenerate” because they span the darkest to brightest asteroid surfaces, with albedos from a few percent to 50%. They distinguish spectral classification from compositional inference and note that surface spectra are affected by grain size, temperature, geometry and space weathering. AsteroidCatalog assigns bulk `silicate_fraction` 0.44, 0.47, 0.65 and 0.45 to X, Xc, Xe and Xk. The source does not supply these bulk fractions; albedo and spectral grouping alone do not validate them. `rc-346` records this support/mapping gap without proposing replacement values. The cited PDF is hosted by MIT; no redistribution licence was identified, so no copy is hosted. Extracted: `extracted_data/r480_x_complex_taxonomic_degeneracy.csv`.
+R484 — Smith et al. (2004), p. 2028, give CV chondrite carbon 0.3 to 1.8 wt%, mean 0.77 wt% (citing Kerridge 1985 and Pearson 2003), and NWA 1152 at 1.1 wt%. AsteroidCatalog's K-type (CV/CO analogue) `carbon_fraction=0.08` (8 wt%) is unsourced; `rc-350` records the gap without a replacement. Extracted: `extracted_data/r484_cv_carbon_comparator.csv`.
 
-R482 — Abell and Gaffey’s NASA NTRS record for their LPSC XXXI paper reports that 349 Dembowska has a surface OPX:olivine ratio of 45:55, with variation of approximately 20%. AsteroidCatalog’s unsourced R-type conditional silicate split assigns 0.60 olivine and 0.30 orthopyroxene, or 33.3:66.7 when normalized to those two phases; it also assigns 0.05 each to pyroxene and plagioclase. The reported Dembowska surface ratio differs from the model’s two-phase ratio, but it is one asteroid’s surface spectrum and does not determine bulk mass fractions or the whole R-type mix. `rc-348` records the comparison and asks for the surface-to-bulk and modal-to-mass mapping; no replacement is inferred. The NTRS record says the work is public use permitted but has no available download. Extracted: `extracted_data/r482_dembowska_surface_opx_olivine_ratio.csv`.
+R485 — Scott et al. (2015), Asteroids IV p. 578: magnesian A-types are ~70–90% olivine, ferroan ones near-monomineralic. AsteroidCatalog's unsourced A-type split is 95% olivine, 5% orthopyroxene, above the magnesian range; spectral abundance is not bulk mass, so `rc-351` asks for a subtype- and basis-specific mapping. Extracted: `extracted_data/r485_a_type_olivine_abundance.csv`.
 
+R486 — Cloutis et al. (2006), p. 1159, infer 3628 Božněmcová (the O-class archetype, p. 1148) at about 55–75 wt% clinopyroxene, 20–33 wt% plagioclase and 0–20 wt% olivine from its 0.35–1.65 µm spectrum. AsteroidCatalog's unsourced O split is 50% olivine, 50% orthopyroxene, with no plagioclase or clinopyroxene. One surface is not the class; `rc-352` records the mapping gap. Extracted: `extracted_data/r486_boznemcova_o_type_surface_mineralogy.csv`.
 
-R484 — Smith et al. (2004) report that CV chondrite carbon abundance ranges from 0.3 to 1.8 wt%, mean 0.77 wt% (printed p. 2028, citing Kerridge 1985 and Pearson 2003); their CV-affinity meteorite NWA 1152 was measured at 1.1 wt% bulk carbon on p. 2028. AsteroidCatalog labels K-type as a CV/CO chondrite analogue but sets bulk `carbon_fraction=0.08` (8 wt%) without a source. The comparison raises a substantial analogue/value gap, but a single CV-affinity meteorite and a literature range do not establish the composition of K-type asteroids or the CO end of the analogue. `rc-350` records the challenge without inferring a replacement. The paper cites the earlier sources for the group range; those references were not independently assessed in this round. Extracted: `extracted_data/r484_cv_carbon_comparator.csv`.
-
-
-R485 — Scott et al. (2015), Asteroids IV, p. 578, state that magnesian A-types tend to be olivine-rich at approximately 70–90% abundance, while ferroan A-types have spectra consistent with a monomineralic interpretation. AsteroidCatalog’s unsourced A-type conditional silicate split is 95% olivine and 5% orthopyroxene. The literature distinguishes A-type subgroups; the 95% assumption may fit some ferroan cases but exceeds the stated magnesian range and does not represent the group’s reported diversity. The chapter discusses spectral abundance, not bulk mass fraction, so it does not provide a direct replacement. `rc-351` records the need for a subtype- and basis-specific mapping. Extracted: `extracted_data/r485_a_type_olivine_abundance.csv`.
-
-
-R486 — Cloutis et al. (2006) infer from 3628 Božněmcová’s 0.35–1.65 µm reflectance spectrum that the surface contains about 55–75 wt% clinopyroxene, 20–33 wt% plagioclase, and 0–20 wt% olivine (printed p. 1159). The paper identifies 3628 Božněmcová as the archetype assigned to the O class (p. 1148). AsteroidCatalog assigns the O class an unsourced conditional silicate split of 50% olivine and 50% orthopyroxene, with no plagioclase or clinopyroxene specified. The spectral interpretation directly challenges that phase mapping, but this is one asteroid’s surface composition, not proof of the whole O class or bulk interior. `rc-352` records the missing archetype-to-phase and surface-to-bulk mapping; no replacement is inferred. The paper notes limited spectral coverage and observational quality. Extracted: `extracted_data/r486_boznemcova_o_type_surface_mineralogy.csv`.
-
-
-R487 — Kwon et al. (2022), p. A173 (printed p. 11), state that Tagish Lake “has been suggested as one of the best meteorites for D-, T-, and P-type red asteroids because their slopes are similar,” but their comparison finds Tagish Lake much darker and its VNIR/LNIR slopes unlike the large T-type spectrum. Their CI spectra best match the large T-type spectra across the compared VNIR–LNIR shape and OH-band properties (pp. A173, 11–12). The paper studied large T-type surface spectra and says T type is relatively ill-constrained as an independent group (p. A173, p. 1); these observations do not measure bulk carbon abundance. AsteroidCatalog assigns T carbon_fraction 0.04 and its note attributes that value to the D-type Tagish Lake 4.1 wt% reading while stating T has no meteorite analogue of its own. `rc-353` records the analogue-to-class and surface-spectrum-to-bulk-carbon mapping gap; no replacement value is inferred. The article states CC BY 4.0 (p. A173, p. 1). Extracted: `extracted_data/r487_large_t_type_surface_analogue.csv`.
-
+R487 — Kwon et al. (2022), p. A173 (printed p. 11), note Tagish Lake “has been suggested as one of the best meteorites for D-, T-, and P-type red asteroids,” but find it much darker than large T-types, whose spectra CI chondrites match best (pp. 11–12); T is ill-constrained as a group (p. 1). AsteroidCatalog's T carbon_fraction 0.04 borrows the D-type Tagish Lake 4.1 wt%. `rc-353` records the analogue and surface-to-bulk gap. CC BY 4.0. Extracted: `extracted_data/r487_large_t_type_surface_analogue.csv`.
 
 R501 — C-type returned-sample water comparator (2026-11-09)
 
-AsteroidCatalog at `9d971b5` assigns `reference/taxonomy_composition.csv` C `ice_fraction` = 0.15 and maps the C-class ice phase to water in `asteroid_catalog/mineralogy.py` `PHASE_SHARES`. Yokoyama et al. report for the returned C-type asteroid Ryugu sample “The total H2O is 6.84 wt.%” and distinguish 0.30 wt.% interlayer H2O from 6.54 wt.% structural-OH H2O (Science 379(6634), p. 8). Ryugu is a sample-level CI-like comparator, not a class mean; the result is mostly chemically bound water rather than free ice. It therefore does not directly replace or falsify the 15% class estimate, but exposes a boundary and representativeness gap in treating that estimate as an ice fraction. `rc-367` records the comparator and asks that the class-level proxy and water state be made explicit; no replacement value is inferred. Extracted: `extracted_data/r501_yokoyama_ryugu_c_type_water_content.csv`.
-
+AsteroidCatalog at `9d971b5` sets C `ice_fraction` = 0.15 in `reference/taxonomy_composition.csv` and maps it to water in `asteroid_catalog/mineralogy.py` `PHASE_SHARES`. Yokoyama et al. (Science 379(6634), p. 8): Ryugu's “total H2O is 6.84 wt.%”, 0.30 wt.% interlayer and 6.54 wt.% structural-OH, mostly bound water rather than ice. A sample comparator, not a class mean; `rc-367` asks that the proxy and water state be made explicit. Extracted: `extracted_data/r501_yokoyama_ryugu_c_type_water_content.csv`.
 
 R502 — Iron-meteorite PGM distribution comparator (2026-11-09)
 
-AsteroidCatalog `asteroid_catalog/taxonomy.py` sets `_PGM_BASELINE_PPM = 37.0`; the preceding comment calls it approximately 37 ppm total PGM+Au and a “mean iron meteorite” figure, while the code says this baseline has no source. Cannon, Gialich & Acain compile measured iron-meteorite PGM data and statistically resample ten samples per group 100 times (section 2.2, p. 4). Their Table 2 reports a 40.78 ppm median total PGM grade and 14.70–107.86 ppm 10th–90th percentiles (p. 4); these totals exclude Au, and the discussion says the iron-meteorite values represent 100% metal upper values and cannot locate a particular asteroid within the distribution (p. 6). This is a measured PGM-only comparator, not an Au-inclusive mean or a taxonomy-specific estimate. `rc-368` records the attribution and boundary gap; retain 37.0 ppm pending a compatible PGM+Au baseline and do not derive class factors from this distribution alone. Extracted: `extracted_data/r502_cannon_iron_meteorite_pgm_percentiles.csv`.
-
+AsteroidCatalog `asteroid_catalog/taxonomy.py` sets `_PGM_BASELINE_PPM = 37.0` ("mean iron meteorite", ~37 ppm PGM+Au) and says it has no source. Cannon, Gialich & Acain resample ten samples per group 100 times (section 2.2, p. 4); Table 2 gives a 40.78 ppm median total PGM, 14.70–107.86 ppm 10th–90th percentiles, excluding Au, as 100% metal upper values that cannot place a given asteroid (p. 6). `rc-368` records the attribution and boundary gap; keep 37.0 ppm pending a PGM+Au baseline. Extracted: `extracted_data/r502_cannon_iron_meteorite_pgm_percentiles.csv`.
 
 R503 — Taxonomic PGM factors lack a published calibration (2026-11-09)
 
-AsteroidCatalog `asteroid_catalog/taxonomy.py` assigns fixed PGM factors of 2.0 to M/Xk/X/Xc, 1.5 to Xe/E, 0.5 to A/R/O, and 0.2 to V; its comment says none of the table’s own numbers has a source. Cannon, Gialich & Acain report broad iron-meteorite PGM-grade percentiles (Table 2, p. 4) and state that there is “no known way to remotely identify where an asteroid falls along the wide distributions” (p. 6). Their analysis supplies distributional context but no mapping from asteroid spectral classes to these factors. `rc-369` records the calibration gap; retain the factors only as explicit model scenarios pending a class-matched published basis. Extracted: `extracted_data/r503_cannon_pgm_remote_inference_limit.csv`.
+`asteroid_catalog/taxonomy.py` sets PGM factors 2.0 (M/Xk/X/Xc), 1.5 (Xe/E), 0.5 (A/R/O) and 0.2 (V) and says none has a source. Cannon, Gialich & Acain (Table 2, p. 4; p. 6) find “no known way to remotely identify where an asteroid falls along the wide distributions,” so they give no class mapping. `rc-369`: keep the factors as explicit scenarios. Extracted: `extracted_data/r503_cannon_pgm_remote_inference_limit.csv`.
 
 ## R514 — CM sulfide split compared with ALH 83100 XRD modes (2026-11-10)
 
