@@ -513,3 +513,24 @@ At spacecost branch rc-round-17 commit 08894bebfcf682c4f0968bea821e751c4dec309b 
 At spacecost branch rc-round-17 commit a570bbf203ff89db1538de2a71aaf4c3859f3986 (0.22.0, data contract 1.31.0): the row keeps its value and its note already names this comparator as not a replacement (rc-310, declined); RP-1 keeps the commercial $2.50/kg; DLA FY2026's $10.62/gal (~$3.46/kg) is added to the component comment as a DoD comparator (rc-312, declined); the row keeps its value and its note already names this comparator as not a replacement (rc-314, declined); the row keeps its value and its note already names this comparator as not a replacement (rc-327, declined); build_manifest.json gains fuel_quotes: reference, live, or a snapshot with its name and checked sha256 (quotes.snapshot_sha256), with tests (rc-874).
 
 Verdict: rc-292, rc-311, rc-319, rc-326, rc-874 closed as applied; rc-310, rc-312, rc-314, rc-327 closed as declined, the value kept. Extracted data: none new.
+
+## R1213 — Five replace-flags no longer cited upstream; 79 open candidates re-checked (2026-12-08)
+
+Read at economicspace e48fdd8815b82e3c678deed0bac261d8dcfda5f5, spacecost cb9e3403af637b7fbcc8a4d1d7c648ab92b119c4, spacevalue 076738f438d568f00d25349a1782c3c1d851740d and AsteroidCatalog 4b59223ad636c3c9a8a34efb188be8b54405721e. No source added or rejected; registry unchanged at 2061.
+
+Sources to replace (flagged R240): a search of each upstream tree finds no citation of five flagged sources. Each one's replacement was applied upstream, so the owner may now reject it (README "Flagging a source to replace"):
+
+- `aqua_calc_lox_bulk_price` (domain 14): the LOX component cites `dla_energy_aerospace_standard_prices_fy2025` (rc-185, applied; $0.327/kg since rc-311). Upstream names aqua-calc only in a CHANGELOG entry about the replacement.
+- `efc_gases_xenon_krypton_space_propulsion` (domain 14): no "EFC" left in spacecost; the xenon price cites `inl_rpt_23_75203_krypton_xenon_recovery_cost_benefit` (rc-186, applied).
+- `mobius_2024_fueling_starships_methane` (domain 14): no "Mobius" left in spacecost; the methane price cites `worldbank_cmo_pink_sheet` (rc-187, applied).
+- `valueinvesting_io_2026_boeing_howmet_wacc` (domain 17): no "ValueInvesting" or "Howmet" left in spacecost; operational_costs.csv "Cost of capital (WACC)" cites `damodaran_cost_of_capital_by_industry` (rc-188, applied).
+- `reuters_2026_gold_analyst_consensus` (domain 6): spacevalue has no "Reuters" and no $4,732; its CITATIONS.md gives gold as Umicore's 10am indicative price of 2026-11-10 (data contract 1.20.0).
+
+The other ten flags are still cited: Wikipedia and Astronautix (the UDMH comment in spacecost/propellants.py), SatBase (Falcon 9's $74M), SatNews and SpaceNews (CITATIONS.md and the Atlas V note), The Week (CITATIONS.md), Haltermann and Space Insider (the RP-1 and hydrazine comments), SETS Space (argon and krypton) and Musk 2018 (operational_costs.csv).
+
+Open candidates: all 79 re-checked; none applied or withdrawn upstream.
+
+- economicspace (48): three commits since the newest check (master 1.88.0 and 1.89.0, a docs pointer). They repin spacecost v0.23.0, spacevalue v0.9.0, `prices-2026-12-02b` and catalog `data-2026-12-03`, add the Gaia labels, stamp calc 1.49.0 and replace the measured runtime table. No open id appears in any diff since its row's checked commit. The rows' recorded states hold: `model_rated_array_cost` and `size_ep_on_flown_load` off; `model_cargo_volume` and `model_launch_liquid_volume` on, as R657 recorded (rc-285, rc-288 partly applied); `mining_rate_kg_per_day_per_kg_rig` 0.10; `learning_curve_rate` 0.85, opt-in; `max_dv_outbound_m_s` 20,000; search steps 7 and 8; `max_fleet_ships` 64; FEEP $250/kg with no price source in campaign/stage3/PROVENANCE.md.
+- spacecost (3), spacevalue (16), AsteroidCatalog (12): no commits since the R1203, R1207 and R1212 re-checks. Upstream still marks the open ones open or unmodelled. rc-333: Bennu 244.5 m. rc-822: Angara A5 fairing 4.35 x 17.705 m. rc-827: ALICE processing energy NaN.
+
+Verdict: no status changes; `checked_against` and `checked_date` updated on all 79 open rows. Extracted data: none new.

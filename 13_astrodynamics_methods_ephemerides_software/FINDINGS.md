@@ -506,74 +506,18 @@ rate or catalogue ranking effect is claimed.
 
 ## R335 - Delta-v sum discards a better or uniquely feasible apsis (2026-11-02)
 
-Source `economicspace_apsis_dv_sum_preselection_record_2026`:
-economicspace@54e30b0ae82be71c987f08feb95630502b7f54f0, `modules/calc.py`,
-`README.md` and `MODEL.md`; spacecost@860bef9902aa67fec705875cd52fdb8e6def159f,
-original launch/propellant/ops CSVs; spacevalue@873b91c1ce51fd2f5fe9ead63ce171d755e73011,
-original cargo dependency and its 2026-10-07 Mars-orbit price fixture.
-README.md L1030-1034 describes "the best mission found for it" across axes
-including rendezvous apsis. `asteroid_transfer_options_km_s` supplies both
-apsides (calc.py L2928-2942), but `asteroid_dv_options` keeps one per return
-mode by smallest `dv_out + dv_ret` (L3321-3343), before any launcher,
-propellant or mass/cost solve. It calls this the "best apsis already resolved
-for each return mode" (L3302-3305). `evaluate_asteroid` only prices the offered
-legs through its original objective (L8285-8350).
+Source `economicspace_apsis_dv_sum_preselection_record_2026` (economicspace@54e30b0, spacecost@860bef9, spacevalue@873b91c). README.md L1030-1034 promises the best mission across axes including rendezvous apsis, but `asteroid_dv_options` (calc.py L3321-3343) keeps one apsis per return mode by smallest `dv_out + dv_ret`, before any launcher, propellant or mass/cost solve; `evaluate_asteroid` prices only the offered legs.
 
-Sixteen complete consumer pairs retain the original numerical functions and
-append the missing apsis to the original options. There are 31 corresponding
-direct original `evaluate_combo` solves. The main synthetic body is 1e9 kg,
-2 g/cm3, all silicates, a=1.1 AU, e=0.2, i=0 degrees and 8 h rotation.
-Actual Falcon 9 reusable, kerolox and all 46 ops rows are unchanged. Cargo
-is raw at a caller price of 100 USD/kg, N=1, Mars-orbit delivery and
-propulsive return. ISRU, boil-off, refinery, WACC, reliability and learning
-are off. The original analytic geometry gives:
+Main synthetic case (1e9 kg, 2 g/cm3 silicates, a=1.1 AU, e=0.2, i=0, Falcon 9 reusable kerolox, raw cargo at 100 USD/kg, Mars-orbit, propulsive return):
 
 | apsis | outbound m/s | return m/s | sum m/s | returned cargo kg | cost/revenue |
 |---|---|---|---|---|---|
 | perihelion, offered normally | 5,299.415825 | 2,311.393458 | 7,610.809283 | 109.987665 | 156,253.546915 |
 | aphelion, discarded normally | 4,285.049316 | 3,949.887248 | 8,234.936565 | 243.995310 | 70,716.469558 |
 
-Both options satisfy the 17,400 kg launch capacity. An independent rocket/
-material balance at the same 100 kg returned cargo needs 17,325.415613 kg
-at perihelion versus 15,717.482836 kg at aphelion, despite the latter's
-larger delta-v sum. Cargo is mined at the target; the outbound manifest
-carries rig, return vehicle, tanks and return propellant. The two burns
-therefore act on different masses, and their unweighted sum is not the
-mission objective. Independent solved-payload and outbound/return propellant
-calculations match the original numerical outputs.
+The burns act on different masses (cargo is mined at the target), so the unweighted sum is not the objective: at 100 kg returned, perihelion needs 17,325.415613 kg launched against 15,717.482836 kg at aphelion. At i=2 degrees perihelion still has the smaller sum (8,255.527636 vs 8,388.784903 m/s) but needs 18,048.165689 kg with zero cargo, over the 17,400 kg capacity, so the search returns None while aphelion returns 190.311790 kg; a=1.15 AU, e=0.25, i=1 likewise gains a 133.482947 kg delivery. Nine of sixteen pairs improve; at the committed 2,082.429580 USD/kg silicates price cost/revenue falls from 7,503.425249 to 3,395.863669. Seven controls are unchanged (aerocapture, cislunar, circular orbit, fixed Δv, fallback, Falcon Heavy expendable, hydrolox), so neither apsis is globally preferred.
 
-At the nearby i=2 degrees, the normally chosen perihelion still has a smaller
-sum, 8,255.527636 versus 8,388.784903 m/s. Its zero-cargo stack already needs
-18,048.165689 kg, so the original full search returns None. The discarded
-aphelion option returns 190.311790 kg within the same 17,400 kg capacity.
-A second synthetic orbit, a=1.15 AU, e=0.25, i=1 degree, likewise changes
-from no mission to an accepted 133.482947 kg aphelion delivery.
-
-Nine pairs improve, including those two restored feasible results. Nearby
-orbital cases and a tank-disabled case retain the effect. A fixture keeping
-the committed Mars-orbit silicates price, 2,082.429580 USD/kg, improves
-cost/revenue from 7,503.425249 to 3,395.863669 at the same physical loads.
-Turning the existing combo prefilter off reproduces the main normal and
-augmented results exactly, locating this miss in the earlier apsis choice.
-Every changed-case delta-v lies strictly inside the original floors and cap;
-no clipping, geometry correction or price/rate change produces the difference.
-
-Seven controls retain the complete original result: aerocapture available,
-cislunar delivery, circular orbit, fixed reference delta-v, missing-element
-fallback, Falcon Heavy expendable and hydrolox. The last two retain
-perihelion as the best mission under their original source mass/cost rules;
-there is no globally preferred apsis. Every original and augmented consumer
-repeats with identical full-result type/float.hex signatures, and every
-augmented winner has the same objective as the best direct original solve.
-
-Verdict: unweighted delta-v-sum preselection can discard a better or the only
-feasible mission before the physical/economic search. `rc-266`: carry both
-apsides into the original mission search and select on its objective, retaining
-existing options and fallback behaviour. This comparison holds the analytic
-trajectory approximation unchanged; MODEL.md L1286-1294's separate accuracy
-limitations are not corrected here. Actual-population incidence, catalogue
-rankings and true trajectory-optimal missions were not measured.
-`extracted_data/r335_apsis_dv_sum_preselection.csv`.
+Verdict: Δv-sum preselection can discard a better or the only feasible mission. `rc-266`: carry both apsides into the mission search and select on its objective. Population incidence and true trajectory optima not measured. `extracted_data/r335_apsis_dv_sum_preselection.csv`.
 
 ## R337 - Designation case can change the body or lose its measurement (2026-11-02)
 
@@ -646,145 +590,25 @@ rotation value or downstream ranking effect was measured.
 
 ## R338 - Orbital epochs and source-record coherence (2026-11-02)
 
-`imcce_ssodnet_orbital_metadata_api` lists
-`orbital_elements.ref_epoch` as float64 in days, described as
-"Reference epoch of osculation" (ssoBFT documentation, Metadata description,
-Dynamical properties). Its ssoCard documentation selects orbital elements
-from a resource such as ASTORB or MPCORB rather than averaging them.
-The live Ceres ssoCard supplies ref_epoch=2461300.5,
-ref_epoch_timescale=TT, ref_plane=Ecliptic and ref_center=Heliocenter.
-`jpl_sbdb_small_body_database` documents its epoch as "epoch of osculation
-(TDB) in Julian day form" (SBDB API, Orbit Data Section, epoch row); its
-live Ceres response has epoch=2461200.5. These displayed day numbers differ
-by 100; the records also declare different time scales. That difference is
-not a propagated-orbit residual or a TT/TDB conversion.
+`imcce_ssodnet_orbital_metadata_api` defines `orbital_elements.ref_epoch` (float64 days, "Reference epoch of osculation") and selects elements from one resource such as ASTORB or MPCORB; the live Ceres ssoCard gives ref_epoch=2461300.5, ref_epoch_timescale=TT, ref_plane=Ecliptic, ref_center=Heliocenter. `jpl_sbdb_small_body_database` gives the "epoch of osculation (TDB) in Julian day form"; live Ceres epoch=2461200.5. The 100-day difference is distinct source metadata, not a residual or a TT/TDB conversion.
 
-`asteroidcatalog_orbital_epoch_pairing_record_2026` pins AsteroidCatalog
-at `66fb47aaeb17aa7e11c023773a39765c1aa793fb`. In `asteroid_catalog/ssodnet.py`
-L82-105, `_SSODNET_WANTED` requests the orbital elements including mean
-anomaly but omits `orbital_elements.ref_epoch`; L308-329 reads only those
-projected columns. The rename/numeric lists likewise have no epoch entry
-(L127-160). The JPL adapter already describes its anomaly as "mean anomaly
-AT EPOCH" and fetches a per-row epoch (`jpl.py` L61-74).
+`asteroidcatalog_orbital_epoch_pairing_record_2026` pins AsteroidCatalog at `66fb47a`. Epoch: `_SSODNET_WANTED` (`asteroid_catalog/ssodnet.py` L82-105) requests the elements including mean anomaly but not `orbital_elements.ref_epoch`, and L308-329 and the rename lists (L127-160) carry no epoch, while the JPL adapter fetches a per-row epoch for its "mean anomaly AT EPOCH" (`jpl.py` L61-74). Four of seven adapter pairs lose known epochs (Ceres replay, two distinct epochs, an unnumbered body, a capped table); three controls have none to lose.
 
-Seven original adapter pairs use a controlled schema/column-projection
-reader and replace only parquet/cache I/O. Four lose known epochs: a replay
-of Ceres orbital metadata, two rows with distinct epochs, an unnumbered
-body and a numerically capped/sorted table. Three absent-epoch, null-epoch
-and absent-required-key controls have no known epoch to recover. A mapping
-diagnostic retains the raw source epoch number and changes no pre-existing
-adapter output cell; it does not establish a TT-to-TDB conversion. Actual
-parquet decoding and current bulk-table incidence were not measured.
+Coherence: `merge_sources` fills each non-measured column separately (`merge.py` L565-575), so three of seven merge pairs publish orbital records matching neither provider (mean-anomaly, epoch and node gaps). In a synthetic circular 1-AU orbit (365.25 days), the supplement's M=10 degrees at JD2451545.0 is published beside the backbone's JD2451645.0, where the orbit requires M=108.562628336756 degrees: a 98.562628336756-degree phase error, a 1.515843254995-AU chord (synthetic, not measured for any released row). Eleven full builds (44 invocations) repeat exactly; three lose a source epoch and two fill an anomaly across epochs; a complete-bundle diagnostic removes the mismatch with every other cell equal.
 
-The second seam is independent: `merge_sources` fills every non-measured
-column separately (`merge.py` L565-575). Seven direct original merge pairs
-produce three complete orbital records that match neither provider bundle:
-a mean-anomaly gap, an epoch gap and a node gap. Four complete-backbone,
-compatible-same-epoch and unavailable-data controls retain coherent or
-explicitly incomplete records.
-
-In the synthetic mean-anomaly fixture, both providers describe one circular
-1-AU orbit with period 365.25 days, expressly using the same assumed time
-scale and frame. The supplement gives M=10 degrees at JD2451545.0. The
-backbone has JD2451645.0 and no M; the original merge publishes M=10 beside
-that later epoch. The independent periodic relation requires
-M=108.562628336756 degrees there: a 98.562628336756-degree phase difference,
-equivalent to a 1.515843254995-AU chord in this idealized orbit. These are
-synthetic errors, not measured errors for Ceres or any released row.
-
-Eleven complete original build cases run fetch, merge, diameter derivation,
-validation, enrichment, final dedup and CSV export. Three retain a source-only
-or supplement-only body while losing its known source epoch; two fill a
-backbone anomaly gap across different epochs, in opposite time directions.
-The other six are controls. All original outputs repeat exactly; all
-physical-row checks pass and exported orbit cells match memory. Forty-four
-final build invocations include the repeat and two diagnostics per case.
-Adding only the epoch projection leaves both original hybrid outputs
-exactly unchanged. A separate diagnostic selecting a complete provider
-bundle removes the mismatch; every non-orbital output cell remains equal,
-and all six controls preserve the entire projection/coherent result.
-Eleven raw local files match their pinned GitHub blobs; all four upstream
-main comparisons are identical to the commits read.
-
-Verdict: `rc-269`, retain the source orbital epoch and its time convention;
-`rc-270`, preserve a coherent orbital-element/epoch record across source
-gaps. Neither diagnostic is a production patch. The live complete Ceres
-responses establish distinct source metadata, not a currently missing
-provider field, released-catalog corruption, launch-window error or ranking
-effect. `extracted_data/r338_orbital_epoch_and_bundle_pairing.csv`.
+Verdict: `rc-269`, keep the source orbital epoch and time convention; `rc-270`, keep a coherent element/epoch record across source gaps. No released-catalog corruption, launch-window or ranking effect established. `extracted_data/r338_orbital_epoch_and_bundle_pairing.csv`.
 
 ## R339 - Final-size eligibility and missing spectral classes (2026-11-02)
 
-`asteroidcatalog_quality_gate_consistency_record_2026` pins AsteroidCatalog at
-`66fb47aaeb17aa7e11c023773a39765c1aa793fb`. Its configuration says the global
-`min_diameter_km` gate "drops anything below this size" (`config.py`
-L151-155), default 0.001 km. The build derives diameters, validates rows,
-then enriches (`build.py` L96-108). Enrichment can replace an H-derived size
-with the diameter implied by measured mass and class density, labelled
-`derived_mass` (`enrich.py` L322-335); no subsequent size gate runs.
+`asteroidcatalog_quality_gate_consistency_record_2026` pins AsteroidCatalog at `66fb47a`.
 
-Thirteen original build cases give two false positives, two false negatives
-and nine exact final-catalog controls. For a synthetic S-type body, keep
-the adopted density 2.7 g/cm3 and measured albedo 0.04; choose H for an
-initial 10-km diameter and mass for a 4-km diameter at that density.
-A 5-km global floor accepts the H estimate and the unchanged enrichment
-then exports 4.000000000000001 km. The original validator rejects that
-final row when reapplied. With the default one-metre floor, the same
-sequence accepts an initial 2.5 m and exports 0.8 m.
+Size gate: `min_diameter_km` "drops anything below this size" (`config.py` L151-155, default 0.001 km), but it runs before enrichment, which can replace an H-derived size with a `derived_mass` diameter (`enrich.py` L322-335); no later gate runs. Of thirteen build cases, two are false positives and two false negatives. A synthetic S-type (2.7 g/cm3, albedo 0.04, H for 10 km, mass for 4 km) passes a 5-km floor and exports 4.000000000000001 km; at the default one-metre floor, 2.5 m becomes 0.8 m. With albedo 0.2 the reverse holds: 4 km and 0.8 m are rejected though enrichment would give 10 km and 2.5 m. Nine controls are exact. `min_derived_diameter_km` is untouched.
 
-The reverse cases use albedo 0.2: initial sizes 4 km and 0.8 m are rejected
-before mass reconciliation. The original enrichment would instead yield
-10 km and 2.5 m, above their 5-km and one-metre floors. A membership
-diagnostic predicts final size with the unchanged enrichment and applies
-the original validator at the actual floor, returning the unchanged
-eligible source rows for the build's normal enrichment. Only those four
-accepted sets change. Independent H/albedo and mass-volume arithmetic
-reproduces both sizes. Controls cover final sizes on the same side of the
-cut, a final boundary, measured diameters, absent mass/H, rejected
-impossible-albedo mass and a zero global floor. No interpretation of the
-separate `min_derived_diameter_km` setting is changed.
+Class markers: strict mode rejects a body with no Bus or Tholen class (`config.py` L157-159), and `_BLANK_CLASSES` lists `""`, `"-"`, `"nan"`, `"NaN"`, `"None"`, `"none"`, `"NA"` and `"<NA>"` as missing (`taxonomy.py` L922-926), but the strict gate's `_blank` tests only null/empty/whitespace (`validate.py` L19-25, L109-136) and the Tholen fallback case-folds every nonempty string (`enrich.py` L82-92, L125-129). Eighteen strict builds give ten missing-class acceptances (seven Bus markers, two Tholen, one mixed catalog); eight controls are exact. In permissive mode, five Tholen markers block inference: a one-km body (H=18, albedo=0.2) is published as spectral_type_source=tholen, comp_class=Unknown with no mass, where masking the marker gives S, 2.7 g/cm3 and 1.413716694115407e12 kg.
 
-The spectral contract says that strict mode rejects a body with no Bus or
-Tholen classification (`config.py` L157-159). `_BLANK_CLASSES` expressly
-defines `""`, `"-"`, `"nan"`, `"NaN"`, `"None"`, `"none"`, `"NA"` and
-`"<NA>"` as missing (`taxonomy.py` L922-926). The Bus normalization and
-diameter-derivation fallback use that vocabulary. In contrast, the strict
-gate's `_blank` tests null/empty/whitespace only (`validate.py` L19-25,
-L109-136), and Tholen fallback sends every nonempty string through stripping
-and case folding without masking those markers (`enrich.py` L82-92,
-L125-129).
+117 invocations (39 cases × original, repeat, diagnostic) repeat exactly; 84 catalogs pass readback, 33 all-rejected builds write no CSV (`build.py` L103-105).
 
-Eighteen strict-mode build cases expose ten missing-class acceptances:
-the seven nonempty Bus markers, two Tholen markers and a two-row catalog
-with one valid anchor and one placeholder-only row. The predicate diagnostic
-rejects only the missing-class rows and restores original source cells for
-all retained rows. Eight controls preserve the entire final catalog,
-including valid Bus, valid Tholen, a valid Tholen after a missing Bus marker,
-whitespace/actual nulls, a real complex label and strict mode disabled.
-
-Eight additional builds use default permissive spectral mode. Five Tholen
-markers block normal inference; three valid/missing/Bus-precedence controls
-are unchanged. For a synthetic one-km body with H=18, albedo=0.2 and no
-measured mass, a Tholen hyphen is published as spectral_type_source=tholen
-and comp_class=Unknown, with no density or mass. Masking only the recognized
-missing-type predicate lets the original albedo fallback choose S,
-density=2.7 g/cm3 and derived mass=1.413716694115407e12 kg. The raw Tholen
-cell remains a hyphen. This is the existing inferred composition/mass path,
-not a new measured mass or a change to the taxonomy table.
-
-Thirty-nine cases run the original build, an exact original repeat and the
-stated in-memory diagnostic: 117 invocations. Eighty-four newly produced
-catalogs pass selected diameter/class/mass/density/provenance readback;
-33 all-rejected builds create no new CSV, as `build.py` L103-105 specifies.
-All original outputs repeat exactly and physical checks pass. Ten raw
-local files match pinned GitHub blobs; all four upstream main comparisons
-are identical to the commits read.
-
-Verdict: `rc-271`, apply global size eligibility to reconciled final size in
-both directions; `rc-272`, interpret missing class markers consistently in
-strict filtering and Tholen fallback. The source frames are synthetic and
-do not establish provider frequency, released-catalog errors or ranking
-effects. `extracted_data/r339_catalog_quality_gate_order_and_class_markers.csv`.
+Verdict: `rc-271`, apply size eligibility to the final reconciled size; `rc-272`, treat missing-class markers consistently. Synthetic frames only; no provider frequency or ranking effect measured. `extracted_data/r339_catalog_quality_gate_order_and_class_markers.csv`.
 
 ## R340 - Composite-summary consumer dependency (2026-11-03)
 

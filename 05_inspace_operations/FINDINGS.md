@@ -314,34 +314,9 @@ to fail; current-catalog incidence and ranking effects were not measured.
 
 ## R323 - Cryogenic fuel retains the pre-volume mining duration (2026-11-02)
 
-Source `economicspace_settled_boiloff_hold_record_2026`:
-economicspace@54e30b0ae82be71c987f08feb95630502b7f54f0, `modules/calc.py`
-and `MODEL.md`; original spacecost@860bef9902aa67fec705875cd52fdb8e6def159f
-reference rows and spacevalue@873b91c1ce51fd2f5fe9ead63ce171d755e73011
-cargo functions. MODEL.md L932-933 says return propellant sits in the tank
-"from launch until the departure burn". The model's factor is
-`exp(boiloff_pct_per_day / 100 * hold_yr * 365.25)`, with hold equal to
-outbound time plus the estimated asteroid stay (calc.py L6293-6298).
+Source `economicspace_settled_boiloff_hold_record_2026` (economicspace@54e30b0, spacecost@860bef9, spacevalue@873b91c). MODEL.md L932-933 says return propellant sits in the tank "from launch until the departure burn"; the factor is `exp(boiloff_pct_per_day / 100 * hold_yr * 365.25)` with hold = outbound time plus estimated stay (calc.py L6293-6298). The sizing loop runs before the cargo volume cap (L6542-6580), which can cut feed and mining duration (L6597-6604, L6700), but settlement keeps the loop's return ratio and tank factor (L6611-6612, L6648-6653), so fuel stays sized for a longer dig.
 
-The sizing loop precedes the cargo volume cap at L6542-6580. That cap can
-reduce final feed and mining duration (L6597-6604, L6700), but settlement
-retains the loop's return ratio and tank factor (L6611-6612, L6648-6653).
-It rebuilds power, hardware and launch masses without recalculating the
-cryogenic storage factor or effective return delta-v. Thus final fuel can
-still be sized for a dig the returned mission no longer performs.
-
-Fourteen baseline full-evaluator cases and ten early-volume diagnostics use
-unchanged numerical functions and actual Falcon 9 reusable, propellant and
-all 46 operational-cost rows. The principal synthetic body is 1e9 kg,
-density 0.2 g/cm3, 10% iron and 90% silicates, priced at 100 and 1 USD/kg.
-Recovery is 0.9, concentration ratio 10, and delta-v is 1,000 m/s per leg.
-N=1 and an unbounded market remove programme/resource and capped-mix issues.
-Propulsion is chemical without ISRU or aerocapture. The isolation cases turn
-off refinery, launch windows, cargo-water liberation and containment; the
-cryogenic model remains enabled at its default. The actual 157 m3 fairing,
-25% usable-volume rule and body density bound cargo to 7,850 kg. Its
-78,500 kg feed takes 1.074606 years to mine; including the 0.5-year outbound
-leg gives a final storage duration of 1.574606 years.
+Principal case: 1e9 kg body, 0.2 g/cm3, 10% iron / 90% silicates (100 and 1 USD/kg), recovery 0.9, ratio 10, 1,000 m/s per leg, Falcon 9 reusable, N=1. The 157 m3 fairing (25% usable) bounds cargo to 7,850 kg; its 78,500 kg feed takes 1.074606 years, so final storage is 1.574606 years with the 0.5-year outbound leg.
 
 | original propellant | booked storage yr | booked factor | final-clock factor | extra launch kg in paired comparison |
 |---|---|---|---|---|
@@ -349,40 +324,9 @@ leg gives a final storage duration of 1.574606 years.
 | methalox | 2.953816 | 1.138220 | 1.071452 | 274.157 |
 | kerolox | 2.647310 | 1.156085 | 1.090099 | 314.274 |
 
-The diagnostics give the existing evaluator its already-required volume
-ceiling through `payload_cap_kg`, so the loop can see it before sizing fuel.
-All three pairs retain exactly the same cargo, feed, mining/mission clocks,
-processing power, power-system mass, composition and revenue. Hydrolox then
-loads 3,323.585 kg return fuel instead of 4,061.384 kg, with launch mass
-9,594.597 kg instead of 10,634.636 kg. Total cost falls by 5.974M USD while
-gross value stays 707,285 USD. Methalox and kerolox cost differences are
-1.465M and 1.664M USD. These are comparisons at the same returned cargo,
-not a new global vehicle or concentration optimisation.
+Passing the volume ceiling in as `payload_cap_kg` keeps cargo, feed, clocks, power and revenue identical: hydrolox return fuel 4,061.384 → 3,323.585 kg, launch 10,634.636 → 9,594.597 kg, cost −5.974M USD at gross value 707,285 USD (methalox −1.465M, kerolox −1.664M). Raw ore at 100 m/s per leg keeps a 1.549683-year exposure for a 0.75-year final clock; a 0.5 g/cm3 case differs by 0.361M USD; with launch windows, hydrolox books 4.225339 storage years against a final 3.664259 (794.597 kg launch). Boil-off-off, zero-rate and tighter-cap controls are unchanged; all 24 cases converge.
 
-The effect also occurs on raw ore: a 100 m/s-per-leg case drops to the
-0.25-year mining floor after volume clipping but retains a 1.549683-year
-fuel-storage exposure instead of 0.75 years. A denser 0.5 g/cm3 concentrated
-case shows a 0.361M USD difference. With launch windows enabled, the principal
-hydrolox result retains 4.225339 storage years instead of its final 3.664259;
-the same-cargo early-limit comparison reduces launch mass by 794.597 kg.
-Enabling both cargo-water models preserves the complete principal output
-because this composition contains no water.
-
-Boil-off-disabled and zero-rate MMH/NTO controls retain every physical and
-cost output; only `volume_fits` changes, as it describes demand before the
-cap. An already tighter 1,000 kg cap preserves the complete output, including
-that flag. Nonbinding dense cases retain small ordinary finite-loop residuals
-from the existing 1% state-convergence test; this candidate concerns the
-larger subsequent volume change, not a claim of exact loop convergence.
-All 24 cases converge before the 12-pass limit and fit separate body,
-throughput and launch limits. Independent clock inversion and tank-closed
-fuel calculations reproduce the reported books and seven affected pairs.
-
-Verdict: the reported final mission clock and the cryogenic sizing exposure
-describe different digs. `rc-253`: settle cryogenic fuel against final cargo
-and mining duration. The adopted evaporation rates are unchanged; these are
-synthetic-body witnesses with no measured population incidence or ranking
-effect. `extracted_data/r323_settled_boiloff_hold.csv`.
+Verdict: the final mission clock and the cryogenic sizing describe different digs. `rc-253`: settle cryogenic fuel against final cargo and mining duration; rates unchanged, synthetic witnesses only. `extracted_data/r323_settled_boiloff_hold.csv`.
 
 ## R348 - Capture propellant remains stored during the return coast (2026-11-03)
 
