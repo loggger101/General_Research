@@ -1,6 +1,26 @@
 repo,old_sha,main_sha,tree,subject,checked_against_in
+AsteroidCatalog,059b5c7d7c70f73fc66b74ddae7dfe3dd73ab87a,a73244e,474e2ee029fe,Merge pull request #44 from loggger101/ssodnet-property-refs,rc-768
+AsteroidCatalog,0d50c85bb7de8a21b2ce4d5cce4ebe87e35f3277,d031407,8cd268124661,Merge pull request #37 from loggger101/gr-citations-4,rc-841;rc-847;rc-848
+AsteroidCatalog,18fc306b335e785f59612ade12dcc7b3254ba214,45e7109,230ffa94fe10,Merge pull request #35 from loggger101/rc-round-5,rc-546;rc-555;rc-563;rc-564;rc-565;rc-567;rc-569;rc-615;rc-641;rc-648;rc-649;rc-650
+AsteroidCatalog,3ac9f9e847d4be5fc91e12c0b99e393e2e85e225,c5f7728,77802750439a,0.20.0: binary rows describe the system; a measured period outranks a known bound; mass_method column (data contract 1.18.0),rc-895;rc-903;rc-904
+AsteroidCatalog,6915077,49580b5,d2074f05e258,Tagish Lake carbon for the primitive types; Vesta and Bennu shape volumes (data contract 1.10.0) (#22),rc-013;rc-075;rc-076;rc-174
 AsteroidCatalog,6a2cfbc,82a2905,fd0056ab1411,Docs: data-2026-09-29c is the current release (data contract 1.8.1) (#18),rc-001;rc-002;rc-007;rc-045;rc-046;rc-077
+AsteroidCatalog,800a4ca377823edc3ea205b9069b29db147f2b63,f642962,2760dcca8c40,Merge pull request #32 from loggger101/rc-round-2,rc-343;rc-344;rc-345;rc-367;rc-368;rc-369;rc-418
 AsteroidCatalog,852bf69,789d4b2,5623b194fc01,Docs: data-2026-09-26b is the current release (data contract 1.5.0) (#10),rc-003;rc-004;rc-005;rc-006;rc-008;rc-009;rc-010;rc-011
+AsteroidCatalog,8bdd8dbdd326d8c6150106fa5bc96f51d2fe2698,e46e26c,309fba77ff5d,Merge pull request #40 from loggger101/gr-citations-5,rc-862
+AsteroidCatalog,8ffd710f2f2e826ec716287be29c0380da15ba51,f33b69c,26fb64ac917a,Merge pull request #38 from loggger101/gr-method-1,rc-481;rc-566;rc-568;rc-570;rc-571;rc-572;rc-580;rc-581;rc-685
+AsteroidCatalog,90d066f9facd01f0338f7d50f55a14e3ced66989,6623013,940131b5e708,"0.19.0: cited body records for 2018 DT's class, Daphne's 3-sigma mass bar and three lower-limit periods (data contract 1.17.0)",rc-878;rc-1023
+AsteroidCatalog,96195b91c42920f00ad6c072c47c49a1ab05abbf,5d60efd,3efa117ec3c8,0.18.0: 2000 DP107 takes its primary's radar volume (data contract 1.16.0),rc-894
+AsteroidCatalog,96c97b42bf6d3849f4f11a79c1f82b6556dd51f7,0c145a8,be69b2cb5a4e,"0.17.0: comp_class_albedo_range for X-types; SsODNet refs map spins, method, inputs and catalog selection (data contract 1.15.0)",rc-871;rc-995;rc-1002;rc-1003
+AsteroidCatalog,99781b6,f579f30,e64df7fed809,Merge pull request #31 from loggger101/rc-round-1,rc-229;rc-237;rc-256;rc-257;rc-258;rc-259;rc-260;rc-268;rc-269;rc-270;rc-271;rc-272;rc-283
+AsteroidCatalog,9d8e553db5e305aa5762ad4f7cf8ab21c0408408,dc15a1d,03dba9d6e867,"0.15.1: label composition numbers as scenarios beside their comparators; cite measured bodies' papers (data contract unchanged, 1.13.0)",rc-334;rc-346;rc-348;rc-350;rc-351;rc-352;rc-353;rc-380;rc-384;rc-419;rc-420;rc-537;rc-562;rc-594;rc-870;rc-937;rc-938;rc-939;rc-940;rc-960;rc-961;rc-962;rc-963;rc-964;rc-973;rc-987;rc-1019;rc-1078;rc-1084
+AsteroidCatalog,9d971b5,ffa2d5d,89351ce86498,Apply five General_Research revision candidates (data contract 1.9.0) (#20),rc-085;rc-140;rc-173
+AsteroidCatalog,a2c527c09eb39618d7fd26b2b180f730ea906b8b,efcfe4f,37a8f147b1fd,Merge pull request #33 from loggger101/rc-round-3,rc-172;rc-444;rc-445;rc-446;rc-448;rc-449;rc-460;rc-461;rc-462;rc-464;rc-466;rc-467;rc-468;rc-469;rc-470;rc-471;rc-480;rc-496
+AsteroidCatalog,a626c81aff22d0e2342cfa48bf08db2d77506c1f,bff6ee8,cf73efc9cc3e,Merge pull request #34 from loggger101/rc-round-4,rc-609;rc-610;rc-665;rc-666;rc-681;rc-695;rc-779;rc-780;rc-781;rc-797;rc-798;rc-799;rc-804
+AsteroidCatalog,d41fec8cfd04b244815dbc43b64a6fa6ca1e39a8,5745942,fb0941e3ccdb,Merge pull request #36 from loggger101/gr-citations-3,rc-809
+AsteroidCatalog,d75487241acb328f2db8b147638dc9ec54144604,cd6569b,e990eced5d21,Merge pull request #39 from loggger101/gr-method-2,rc-605;rc-606;rc-607;rc-608;rc-814;rc-817;rc-818;rc-819;rc-820
+AsteroidCatalog,ef161c62881183640503797e34b31e4013e1bb43,c68ec3f,b9ea8fb1d2e2,0.16.0: density-evidence bodies name their reference; newer solutions beside Carry 2012; B notes name Bennu's unmodelled phases (data contract 1.14.0),rc-911;rc-912;rc-918;rc-919;rc-927;rc-1095;rc-1105
+AsteroidCatalog,f360a3c02daabee87a7dd225a6cb76966e792ecf,f1b36ab,5eb57097b90e,Merge pull request #43 from loggger101/mp3c-acknowledgement,rc-699;rc-772;rc-778;rc-866
 economicspace,0239af6,4781ef4,1a9901f1bf8a,Repin spacecost to v0.5.3 and correct the tungsten note; no value moves (master v1.45.0) (#127),rc-056;rc-063
 economicspace,09814da,c1c188c,de10384ca68d,Re-pin sixteen values to their sources and adopt spacecost v0.6.0 (master v1.46.0) (#128),rc-032;rc-033;rc-034;rc-035;rc-036;rc-037;rc-054;rc-055;rc-057;rc-058;rc-062;rc-064;rc-065;rc-066
 economicspace,1f470d4,1a040b5,edd85046fffc,"Adopt spacecost v0.4.0 on disk, and stop reading live tables for older runs (#112)",rc-038
