@@ -1,6 +1,6 @@
 # Domain 17 — Cost of capital, contingency & insurance
 
-Backings: spacecost `reference/operational_costs.csv` rows `Cost of capital (WACC)`, `Contingency reserve`, `Launch insurance` and `Third-party liability insurance`, and economicspace `modules/calc.py` `contingency_fraction`, `apply_wacc_compounding` and `charge_insurance`.
+Backings: spacecost `reference/operational_costs.csv` rows `Cost of capital (WACC)`, `Contingency reserve`, `Launch insurance` and `Third-party liability insurance`, and spacemission `spacemission/calc.py` `contingency_fraction`, `apply_wacc_compounding` and `charge_insurance`.
 
 Created in Round 75 (2026-09-27). Blocks are appended one per round, newest last.
 

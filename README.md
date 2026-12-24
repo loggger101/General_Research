@@ -2,7 +2,7 @@
 
 The evidence registry behind the **economicspace** asteroid-mining profitability
 pipeline, its Stage 1 package **AsteroidCatalog**, Stage 2 package **spacevalue**,
-and Stage 3 reference package **spacecost**. Each source here was accessed and read: the full text is
+Stage 3 reference package **spacecost** and Stage 4 model **spacemission**. Each source here was accessed and read: the full text is
 hosted where it may be redistributed; otherwise the metadata, abstract and
 extracted numbers are kept. Since Round 74 the registry also lists every source
 those repos cite, grey sources (T4) included, so each upstream dependency is
@@ -15,7 +15,8 @@ This repo backs the cells that `economicspace/CITATIONS.md` leaves weakly
 sourced, one domain per group of cells; domains 1–5 were the weakest, the rest
 were added as rounds found uncovered cells. Each domain's FINDINGS.md names its
 cells, their values and what a source must supply. Stage 2 pricing moved from economicspace
-`modules/mineral_value.py` to spacevalue: this table and each `Backings:` line say where a cell lives now, while
+`modules/mineral_value.py` to spacevalue, and Stage 4's model from `modules/calc.py` to spacemission
+(`calc.py` below); the worksheet is now spacesheet's and the run records are spaceruns': this table and each `Backings:` line say where a cell lives now, while
 dated blocks and `access_status` notes keep the path they read.
 
 | # | domain | pipeline cell(s) it could back or replace |
@@ -32,7 +33,7 @@ dated blocks and `access_status` notes keep the path they read.
 | 10 | Launch vehicle & engine hardware / propellant performance | engine-level ground truth for `propellants.csv` and `launch_vehicles.csv` |
 | 11 | Spacecraft power & electric propulsion | power and electric-propulsion rows of `operational_costs.csv` |
 | 12 | Destination environments & physical constants | spacecost `environments.csv` (flux, gravity, escape velocity, light time, eclipse) and `units.py` constants |
-| 13 | Astrodynamics methods, ephemerides & audited software | economicspace `orbital.py` (`elements_to_state`), its verification worksheet's textbook relations, JPL ephemeris services |
+| 13 | Astrodynamics methods, ephemerides & audited software | economicspace `orbital.py` (`elements_to_state`), the textbook relations of spacesheet's verification worksheet, JPL ephemeris services |
 | 14 | Propellant & consumable prices | `propellants.csv` `ref_cost_usd_per_kg` and its component prices |
 | 15 | In-space demand & market absorption | spacevalue `catalog.py` in-space utility (market side; the engineering basis of each row is in 28–30 since Round 161), annual-demand and class-share tables; `calc.py` `demand_elasticity`, `surplus_price_fraction` |
 | 16 | Reliability, learning curves & hardware service life | `operational_costs.csv` launch reliability, spacecraft MTBF, mining success and growth, rig life, trips and salvage rows; `calc.py` `learning_curve_rate` |
@@ -41,7 +42,7 @@ dated blocks and `access_status` notes keep the path they read.
 | 19 | Asteroid excavation throughput & beneficiation | `calc.py` mining rate, rig mass, beneficiation recovery and concentration cap; `operational_costs.csv` drilling and beneficiation energy, plant throughput; spacevalue `catalog.py` in-space refining energy |
 | 20 | Mission operations, communications & ground segment | `operational_costs.csv` mission operations, DSN time, downlink and depot berthing rows |
 | 21 | Spacecraft mass & recurring-cost estimating relationships | `operational_costs.csv` recurring $/kg rows by hardware class; `calc.py` return-structure and heat-shield fractions, NRE/recurring overlap |
-| 22 | Prior-art techno-economic benchmarks | economicspace's headline answer (`campaign/results.csv` `best_obj`, `winner`): an external oracle for profitability, as domain 8 is for Δv |
+| 22 | Prior-art techno-economic benchmarks | economicspace's headline answer (spaceruns `history/results.csv` `best_obj`, `winner`): an external oracle for profitability, as domain 8 is for Δv |
 | 23 | Cost indices, dollar years & exchange rates | the `reference_year` of every spacecost table, the CPI factors in row notes, and the exchange rates behind non-US prices |
 | 24 | Aerocapture & aerobraking | `calc.py` aero-assisted returns (LEO/Mars trim, GEO aerocapture, fallback saving); `delta_v_segments.csv` aerocapture and aerobraked rows |
 | 25 | Net smelter return: refining charges & payable terms | spacevalue `cargo.py` `_mineral_implied_value` (100% of contained metal at refined prices) and the refined-metal basis of element prices |

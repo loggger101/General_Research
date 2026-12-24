@@ -1,6 +1,6 @@
 # Domain 24 — Aerocapture & aerobraking
 
-Backings: economicspace `modules/calc.py` aero-assisted return model (`use_aerocapture_return`, `aerocapture_dv_savings_m_s`, `DV_AEROBRAKE_TRIM_KM_S`, `DV_GEO_AEROCAPTURE_ARRIVAL_KM_S` and the `aero_allowed` flag per destination) and spacecost `reference/delta_v_segments.csv` rows `NEA → Earth return (aerocap)` and `NEA → LEO delivery (aerobraked)`.
+Backings: spacemission `spacemission/calc.py` aero-assisted return model (`use_aerocapture_return`, `aerocapture_dv_savings_m_s`, `DV_AEROBRAKE_TRIM_KM_S`, `DV_GEO_AEROCAPTURE_ARRIVAL_KM_S` and the `aero_allowed` flag per destination) and spacecost `reference/delta_v_segments.csv` rows `NEA → Earth return (aerocap)` and `NEA → LEO delivery (aerobraked)`.
 
 Created in Round 76 (2026-09-27). Blocks are appended one per round, newest last.
 

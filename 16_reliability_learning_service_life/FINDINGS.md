@@ -1,6 +1,6 @@
 # Domain 16 — Reliability, learning curves & hardware service life
 
-Backings: spacecost `reference/operational_costs.csv` rows `Launch vehicle reliability`, `Spacecraft mean time between failures`, the three `Mining system` / `Mining reliability` rows, `Mining rig service life`, `Mining rig maximum trips` and `Rig salvage fraction`, and economicspace `modules/calc.py` `learning_curve_rate`.
+Backings: spacecost `reference/operational_costs.csv` rows `Launch vehicle reliability`, `Spacecraft mean time between failures`, the three `Mining system` / `Mining reliability` rows, `Mining rig service life`, `Mining rig maximum trips` and `Rig salvage fraction`, and spacemission `spacemission/calc.py` `learning_curve_rate`.
 
 Created in Round 75 (2026-09-27). Blocks are appended one per round, newest last.
 
