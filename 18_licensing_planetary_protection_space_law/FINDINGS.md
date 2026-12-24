@@ -1,6 +1,6 @@
 # Domain 18 — Licensing, planetary protection & space-resource law
 
-Backings: spacecost `reference/operational_costs.csv` rows `FAA Part 450 licensing compliance` and `FAA Part 450 licensing (launch only)`, the MPL requirement behind `Third-party liability insurance`, and the licence split by `delivery_destination` in economicspace `modules/calc.py`.
+Backings: spacecost `reference/operational_costs.csv` rows `FAA Part 450 licensing compliance` and `FAA Part 450 licensing (launch only)`, the MPL requirement behind `Third-party liability insurance`, and the licence split by `delivery_destination` in spacemission `spacemission/calc.py`.
 
 Created in Round 75 (2026-09-27). Blocks are appended one per round, newest last.
 

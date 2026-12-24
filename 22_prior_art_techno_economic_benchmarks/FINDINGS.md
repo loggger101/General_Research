@@ -1,6 +1,6 @@
 # Domain 22 — Prior-art techno-economic benchmarks
 
-Backings: economicspace's end-to-end answer rather than an input cell: `campaign/results.csv` `best_obj`, `winner`, `payload_kg` and `programme_missions` per cell, and the Stage 4 cost cascade in `modules/calc.py` that produces them.
+Backings: economicspace's end-to-end answer rather than an input cell: spaceruns `history/results.csv` `best_obj`, `winner`, `payload_kg` and `programme_missions` per cell, and the Stage 4 cost cascade in spacemission `spacemission/calc.py` that produces them.
 
 Created in Round 75 (2026-09-27). Blocks are appended one per round, newest last.
 

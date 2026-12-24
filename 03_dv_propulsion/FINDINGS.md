@@ -409,7 +409,7 @@ At economicspace `modules/calc.py` `MiningConfig.station_keeping_floor_yr` is 0.
 - Current spacecost reference/delta_v_segments.csv still has 4,100 m/s for “Mars surface → low Mars orbit”; its note calls the value an unsourced estimate including gravity and drag losses. The source is a bounded configuration comparator, 150 m/s below the stored value; it does not establish a universal replacement. **rc-377** remains open.
 - Extracted: extracted_data/r511_mars_ascent_delta_v.csv.
 
-Backings: spacecost `reference/delta_v_segments.csv`, `reference/propellants.csv` (Isp, density, cost, EP sizing columns), `delivery.py` stage-mass fractions; economicspace `calc.py` `ep_target_thrust_yr`.
+Backings: spacecost `reference/delta_v_segments.csv`, `reference/propellants.csv` (Isp, density, cost, EP sizing columns), `delivery.py` stage-mass fractions; spacemission `spacemission/calc.py` `ep_target_thrust_yr`.
 
 ## R512 — Water resistojet specific-impulse range (2026-11-10)
 

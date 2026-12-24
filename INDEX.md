@@ -1359,7 +1359,7 @@ _Backings: spacecost `reference/environments.csv` (solar flux, array mass factor
 
 ## Domain 13 — Astrodynamics methods, ephemerides & audited software
 
-_Backings: economicspace `orbital.py` (`elements_to_state`, for the dashboard's orbit diagram), the textbook relations its verification worksheet cites, and the JPL ephemeris services. starred-repos (split from economicspace on 2026-10-20) is outside the pipeline._
+_Backings: economicspace `orbital.py` (`elements_to_state`, for the dashboard's orbit diagram), the textbook relations spacesheet's verification worksheet cites, and the JPL ephemeris services. starred-repos (split from economicspace on 2026-10-20) is outside the pipeline._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -2012,7 +2012,7 @@ _Backings: `operational_costs.csv` recurring $/kg rows by hardware class; `calc.
 
 ## Domain 22 — Prior-art techno-economic benchmarks
 
-_Backings: economicspace's end-to-end answer (`campaign/results.csv` `best_obj`, `winner`, `payload_kg`, `programme_missions`): an external oracle for profitability. Also relevant: `asterank_neo_service_shoemaker_helin` (d08), `lewicki2023` (d02)._
+_Backings: economicspace's end-to-end answer (spaceruns `history/results.csv` `best_obj`, `winner`, `payload_kg`, `programme_missions`): an external oracle for profitability. Also relevant: `asterank_neo_service_shoemaker_helin` (d08), `lewicki2023` (d02)._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -2198,7 +2198,7 @@ _Backings: the debris environment behind launch-insurance premium drivers (d17),
 
 ## Domain 28 — Radiation-shielding value of in-space materials
 
-_Backings: the shielding rows of economicspace `IN_SPACE_UTILITY` (silicates, oxides, rock-valued carbonates and phosphates), the shielding part of water's row, and their destination overrides._
+_Backings: the shielding rows of spacevalue `catalog.py` `IN_SPACE_UTILITY` (silicates, oxides, rock-valued carbonates and phosphates), the shielding part of water's row, and their destination overrides._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|

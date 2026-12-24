@@ -1,6 +1,6 @@
 # Domain 19 — Asteroid excavation throughput & beneficiation
 
-Backings: economicspace `modules/calc.py` mining and beneficiation fields (`mining_rate_kg_per_day_per_kg_rig`, `mining_hardware_kg`, `max_mining_duration_yr`, `station_keeping_floor_yr`, `beneficiation_recovery`, `max_concentration_ratio`) and spacecost `reference/operational_costs.csv` rows `Drilling / excavation energy`, `Beneficiation / on-site processing energy` and `In-space processing plant throughput`; since R76 also spacevalue `spacevalue/catalog.py` `IN_SPACE_PROCESSING_KWH_PER_KG` (in-space refining energy).
+Backings: spacemission `spacemission/calc.py` mining and beneficiation fields (`mining_rate_kg_per_day_per_kg_rig`, `mining_hardware_kg`, `max_mining_duration_yr`, `station_keeping_floor_yr`, `beneficiation_recovery`, `max_concentration_ratio`) and spacecost `reference/operational_costs.csv` rows `Drilling / excavation energy`, `Beneficiation / on-site processing energy` and `In-space processing plant throughput`; since R76 also spacevalue `spacevalue/catalog.py` `IN_SPACE_PROCESSING_KWH_PER_KG` (in-space refining energy).
 
 Created in Round 75 (2026-09-27). Blocks are appended one per round, newest last.
 
