@@ -435,6 +435,9 @@ CASES = [
     # check_upstream (--upstream)
     ('upstream-repo-missing', 'error', ['--upstream'], lambda r, s: delete(r.parent, 'AsteroidCatalog')),
     ('upstream-repo-missing', 'error', ['--upstream'], lambda r, s: delete(r.parent, 'spacevalue')),
+    ('upstream-repo-missing', 'error', ['--upstream'], lambda r, s: delete(r.parent, 'spacemission')),
+    ('upstream-repo-missing', 'error', ['--upstream'], lambda r, s: delete(r.parent, 'spacesheet')),
+    ('upstream-repo-missing', 'error', ['--upstream'], lambda r, s: delete(r.parent, 'spaceruns')),
     ('upstream-repo-missing', 'error', ['--upstream'], lambda r, s: delete(r.parent, 'spacecost'), {'nothing-checked'}),
     ('map-not-equivalent', 'error', ['--upstream'], lambda r, s: edit(r, MAP, s['M1'], s['M0'])),
     ('map-tree-mismatch', 'error', ['--upstream'], lambda r, s: edit(r, MAP, s['tree1'][:12], 'abcdef123456')),
@@ -445,6 +448,10 @@ CASES = [
     ('upstream-target-file-missing', 'error', ['--upstream'],
      lambda r, s: (edit(r, CANDS, ',spacecost,reference.csv,x,x,', ',spacevalue,missing.csv,x,x,'),
                    edit(r, CANDS, f'spacecost@{s["M1"]}', f'spacevalue@{s["V0"]}'))),
+    # A file that moved out of economicspace: the row still names it there.
+    ('upstream-target-file-missing', 'error', ['--upstream'],
+     lambda r, s: (edit(r, CANDS, ',spacecost,reference.csv,x,x,', ',economicspace,modules/calc.py,x,x,'),
+                   edit(r, CANDS, f'spacecost@{s["M1"]}', f'economicspace@{s["E0"]}'))),
     ('upstream-target-file-missing', 'error', ['--upstream'],  # checked in spacecost, file looked up on AsteroidCatalog main
      lambda r, s: edit(r, CLOSED, ',AsteroidCatalog,reference.csv (+ notes),', ',AsteroidCatalog,missing.csv (+ notes),')),
     ('upstream-sha-unknown', 'error', ['--upstream'], lambda r, s: edit(r, CANDS, f'spacecost@{s["M1"]}', 'spacecost@' + 'f' * 40)),
@@ -661,13 +668,15 @@ def tool_sources():
 
 
 class TestValidate(FixtureCase):
-    def test_spacevalue_candidate_checks_its_commit_and_file(self):
-        root = self.copy()
-        edit(root, CANDS, ',spacecost,reference.csv,x,x,', ',spacevalue,reference.csv,x,x,')
-        edit(root, CANDS, f'spacecost@{self.shas["M1"]}', f'spacevalue@{self.shas["V0"]}')
-        rc, out = self.run_validate(root, '--strict', '--upstream')
-        self.assertEqual(rc, 0, out)
-        self.assertIn('0 error(s), 0 warning(s)', out)
+    def test_candidate_of_every_other_repo_checks_its_commit_and_file(self):
+        for name, commit in fixture.FIRST_COMMIT.items():
+            with self.subTest(repo=name):
+                root = self.copy()
+                edit(root, CANDS, ',spacecost,reference.csv,x,x,', f',{name},reference.csv,x,x,')
+                edit(root, CANDS, f'spacecost@{self.shas["M1"]}', f'{name}@{self.shas[commit]}')
+                rc, out = self.run_validate(root, '--strict', '--upstream')
+                self.assertEqual(rc, 0, out)
+                self.assertIn('0 error(s), 0 warning(s)', out)
 
     def test_clean_fixture_passes(self):
         root = self.copy()

@@ -221,8 +221,8 @@ in the file its status belongs to) and `upstream_commit_map.csv`; that every cit
 `full_texts/` path and every cited candidate ID exists; and rejected ids. Candidate IDs use `rc-` followed by
 at least three digits. The validator
 only warns where the decision is the owner's (licence, file size, an `access_status` sha256 matching no hosted
-file). `--upstream` checks cited commits and files in the sibling clones of the four upstream repos (fetch them
-first).
+file). `--upstream` checks cited commits and files in the sibling clones of the upstream repos (`UPSTREAM_REPOS` in
+`tools/common.py`; fetch them first).
 
 Nothing fails silently: a malformed file stops its reader, a crashing check reports `check-crashed`, one that
 examined nothing `nothing-checked`, and every finding carries a code. `tools/tests` plants a defect for every code in
