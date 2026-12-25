@@ -390,3 +390,9 @@ At spacesheet cd8880e89c227da07f97697bbb52979b6112c0c8 (0.2.2):
 - rc-993: the `vol_cap` step calls the quarter of the fairing an engineering allowance that no published return vehicle sets. 0.25 is kept.
 
 Verdict: rc-915, rc-926, rc-992, rc-993 closed as applied. Extracted data: none new.
+
+## R1217 — Quarter-fairing hold share reopened (2026-12-24)
+
+rc-993 asks for the 0.25 to be named an engineering scenario in the worksheet and in the citations. R1216 closed it on the worksheet alone. At spacemission eca217ed6b96acfb7e7de9dee4441a5b410d1a3b (calc 1.50.0), CITATIONS.md has no entry for it, and `spacemission/calc.py` still types 0.25 twice, for `usable_return_m3` (introduced as "say 25%") and for the search bound `payload_ub`. The worksheet label R1216 found stands. The owner asked for the row to stay open until the citation is there.
+
+Verdict: rc-993 reopened as partly applied. Extracted data: none new.
