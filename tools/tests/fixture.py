@@ -7,7 +7,7 @@ build_template(parent) writes, under `parent`:
                         copied in from this checkout, and sources.csv and the manifest hashes come from its own
                         build_registry.py. It is a git repository with the template committed (validate.py lists
                         files with git and compares the research log with HEAD).
-    spacecost/, spacevalue/, AsteroidCatalog/, economicspace/
+    spacecost/ and every repo of FIRST_COMMIT
                         upstream clones with an origin/main ref, for `validate.py --upstream`.
 It returns the upstream commit ids the tests need. Each test copies the template and plants one defect.
 """
@@ -139,11 +139,17 @@ def git(cwd, *args):
     return proc.stdout.strip()
 
 
+# The upstream clones with one commit, and the name the tests know that commit by. Typed here, not read from
+# common.py: a repo added to UPSTREAM_REPOS alone leaves the fixture without its clone, and the clean run fails.
+FIRST_COMMIT = {'AsteroidCatalog': 'A0', 'economicspace': 'E0', 'spacevalue': 'V0', 'spacemission': 'N0',
+                'spacesheet': 'H0', 'spaceruns': 'R0'}
+
+
 def make_upstream(parent):
     """spacecost: main = M0 -> M1; O has M1's tree and subject but is off main (a rewritten copy of M1); O2 has M0's
-    tree and is off main, unmapped. AsteroidCatalog, economicspace and spacevalue: their own M0 (A0, E0, V0)."""
+    tree and is off main, unmapped. The repos of FIRST_COMMIT have their own M0 only."""
     shas = {}
-    for name in ('spacecost', 'spacevalue', 'AsteroidCatalog', 'economicspace'):
+    for name in ('spacecost', *FIRST_COMMIT):
         repo = parent / name
         repo.mkdir()
         git(repo, 'init', '-q')
@@ -163,7 +169,7 @@ def make_upstream(parent):
                         O2=git(repo, 'commit-tree', tree0, '-m', 'an unmapped commit'))
             git(repo, 'update-ref', 'refs/remotes/origin/main', m1)
         else:
-            shas[{'AsteroidCatalog': 'A0', 'economicspace': 'E0', 'spacevalue': 'V0'}[name]] = m0
+            shas[FIRST_COMMIT[name]] = m0
             git(repo, 'update-ref', 'refs/remotes/origin/main', m0)
     return shas
 

@@ -703,3 +703,9 @@ At AsteroidCatalog branch rc-round-1 commit 9d8e553db5e305aa5762ad4f7cf8ab21c040
 - rc-973: `mineralogy.py`'s docstring states the 67P vector's basis (number ratios 100 : 4.7 : 0.67 converted by molar mass and normalised over the three species) and labels T's use a retained-species scenario, beside `kwon_hasegawa_fornasier_ishiguro_agarwal_2022_large_t_type_surfaces` and the coma limits of `kelley_etal_2023_238p_jwst_water_vapor` (CO2/H2O < 0.7%) and `hsieh_etal_2025_358p_jwst_volatile_limits` (< 0.2%), called gas ratios, not phase fractions.
 
 Verdict: rc-973 closed as applied. Extracted data: none new.
+
+## R1216 — Worksheet digging energy cited row by row (2026-12-24)
+
+At spacesheet cd8880e89c227da07f97697bbb52979b6112c0c8 (0.2.2), `part_settled` prints the excavation row and the regolith-handling row of `spacecost_regolith_handling_energy_row_2026` each with its own citation, then their sum, which the digging power spends (rc-867). A frozen table without the handling row keeps the single input.
+
+Verdict: rc-867 closed as applied. Extracted data: none new.

@@ -379,3 +379,14 @@ At spacevalue branch rc-citations-batch-1 commit 07b8b3bc7534aff5a9d9d075359fe1e
 - CO2 1.56 and NH3 0.82 kg/L labelled solid densities of unrecorded source and temperature, material volume rather than a tank's, beside `span_wagner_1996_carbon_dioxide_eos` Table 34 and `macatangay_2009_iss_liquid_ammonia_inventory` p. 3. No solid-density source is registered, so rc-975 stays open.
 
 Verdict: rc-975 open. Extracted data: none new.
+
+## R1216 — Worksheet volume limits replayed; return structure and hold share labelled (2026-12-24)
+
+At spacesheet cd8880e89c227da07f97697bbb52979b6112c0c8 (0.2.2):
+
+- rc-915: `mass_and_clock` refits a concentrate whose volume at its phase densities is over a quarter of the fairing; the sheet shows the hold, each phase density's source, the ceiling and the final volume.
+- rc-926: it also replays `model_launch_liquid_volume`, leaving return propellant made at the asteroid out of the check, and the sheet shows the density, the fairing, the Earth-loaded propellant and the refit.
+- rc-992: `f_str` is labelled the return structure per kg of payload (restraint, tankage and berthing or parachute), with volatile containment a separate input. 0.15 is kept; spacemission eca217ed6b96acfb7e7de9dee4441a5b410d1a3b MODEL.md says it has no like-for-like source.
+- rc-993: the `vol_cap` step calls the quarter of the fairing an engineering allowance that no published return vehicle sets. 0.25 is kept.
+
+Verdict: rc-915, rc-926, rc-992, rc-993 closed as applied. Extracted data: none new.
