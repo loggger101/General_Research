@@ -1,6 +1,6 @@
 # Domain 25 — Net smelter return: refining charges & payable terms
 
-Backings: spacevalue `spacevalue/cargo.py` `_mineral_implied_value` (mirroring `spacevalue/catalog.py` `mineral_to_element_value`), which values every yield-priced phase as the sum of its element yields times the element prices, and the refined-metal basis of those prices (`iron` "Priced as refined steel scrap").
+Backings: spacemission `spacemission/cargo.py` `_mineral_implied_value` (mirroring spacevalue `spacevalue/catalog.py` `mineral_to_element_value`), which values every yield-priced phase as the sum of its element yields times the element prices, and the refined-metal basis of those prices (`iron` "Priced as refined steel scrap").
 
 Created in Round 76 (2026-09-27). Blocks are appended one per round, newest last.
 

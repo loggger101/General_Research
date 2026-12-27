@@ -1359,14 +1359,14 @@ _Backings: spacecost `reference/environments.csv` (solar flux, array mass factor
 
 ## Domain 13 — Astrodynamics methods, ephemerides & audited software
 
-_Backings: economicspace `orbital.py` (`elements_to_state`, for the dashboard's orbit diagram), the textbook relations spacesheet's verification worksheet cites, and the JPL ephemeris services. starred-repos (split from economicspace on 2026-10-20) is outside the pipeline._
+_Backings: spaceview `orbital.py` (`elements_to_state`, for the dashboard's orbit diagram), the textbook relations spacesheet's verification worksheet cites, and the JPL ephemeris services. starred-repos (split from economicspace on 2026-10-20) is outside the pipeline._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
 | vallado_fundamentals_astrodynamics_applications | T4 | Fundamentals of Astrodynamics and Applications (textbook), Example 7-5 — Microcosm Press, 4th ed. (edition stated upstream 2026-10-19) | registered, not pulled | verification worksheet's RELATIONS register (vis-viva, escape speed, plane change, Kepler III) |
 | jpl_horizons_api | T3 | JPL Horizons ephemeris system API — NASA/JPL Solar System Dynamics (live service) | open service | recommended oracle for bounding the two-body error in the F4 Lambert oracle; not yet used upstream |
 | jpl_de441_small_body_perturber_kernels | T3 | JPL DE441 small-body perturber SPK kernels (sb441-n16, sb441-n373) and the NAIF kernel archive — NASA/JPL Solar System Dynamics / NAIF (data files) | open service | recommended offline harness to bound the Lambert oracle two-body assumption; not yet used upstream |
-| github_python_skyfield | T4 | skyfielders/python-skyfield (GitHub repository, MIT) — open-source software repository (MIT) | read, not hosted | code adapted into economicspace's orbital.py (elements_to_state) and starred-repos' orbital.py |
+| github_python_skyfield | T4 | skyfielders/python-skyfield (GitHub repository, MIT) — open-source software repository (MIT) | read, not hosted | code adapted into spaceview's orbital.py (elements_to_state; economicspace's until 2026-12-26) and starred-repos' orbital.py |
 | github_spacekit | T4 | typpo/spacekit (GitHub repository, MIT) — open-source software repository (MIT) | read, not hosted | economicspace repository audit: nothing taken; its per-body Kepler solve is the technique behind the ui.py orbit diagram |
 | jpl_sb441_iom_perturber_manual | T2 | JPL IOM 392R-21-005 (Farnocchia): SB441 perturber-file manual - the I/O documentation for sb441-n*/n373s kernels | full text hosted | jpl_de441_small_body_perturber_kernels: authoritative kernel usage docs |
 | economicspace_runtime_measurement_records_2026 | T4 | economicspace repository documentation (versions.md cell table plus MEASURED_CELL_SECONDS in modules/calc.py), 2026 | read live via git blob at @3ba6f3a, not hosted (MIT licensed) | rc-233 restatement target record; committed runtime measurements at calc v1.22.0 |
@@ -1489,7 +1489,7 @@ _Backings: spacecost `propellants.csv` `ref_cost_usd_per_kg` and the component p
 
 ## Domain 15 — In-space demand & market absorption
 
-_Backings: spacevalue `catalog.py` `IN_SPACE_UTILITY` (market side), `IN_SPACE_ANNUAL_DEMAND_KG`, `_DEMAND_SHARE_BY_CLASS`; `calc.py` `market_model`, `demand_elasticity`, `surplus_price_fraction`. Also relevant: `hein2020` (d22), `usgs_mineral_commodity_summaries_2026` (d06), `dra5_2009_human_exploration_of_mars` (d03)._
+_Backings: spacevalue `catalog.py` `IN_SPACE_UTILITY` (market side), `IN_SPACE_ANNUAL_DEMAND_KG`, `_DEMAND_SHARE_BY_CLASS`; spacemission `settings.py` `market_model`, `demand_elasticity`, `surplus_price_fraction`. Also relevant: `hein2020` (d22), `usgs_mineral_commodity_summaries_2026` (d06), `dra5_2009_human_exploration_of_mars` (d03)._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -1696,7 +1696,7 @@ _Backings: spacevalue `catalog.py` `IN_SPACE_UTILITY` (market side), `IN_SPACE_A
 | hoffman_etal_2022_moxie_human_mars_scale | T1 | Hoffman et al., human-scale MOXIE | read, not hosted | Mars ascent oxygen scale |
 ## Domain 16 — Reliability, learning curves & hardware service life
 
-_Backings: `operational_costs.csv` launch reliability, spacecraft MTBF, mining success and growth, rig life, trips and salvage rows; `calc.py` `learning_curve_rate`._
+_Backings: `operational_costs.csv` launch reliability, spacecraft MTBF, mining success and growth, rig life, trips and salvage rows; spacemission `settings.py` `learning_curve_rate`._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -1774,7 +1774,7 @@ _Backings: `operational_costs.csv` launch reliability, spacecraft MTBF, mining s
 
 ## Domain 17 — Cost of capital, contingency & insurance
 
-_Backings: `operational_costs.csv` WACC, contingency, launch and third-party insurance rows; `calc.py` `contingency_fraction`, `apply_wacc_compounding`, `charge_insurance`._
+_Backings: `operational_costs.csv` WACC, contingency, launch and third-party insurance rows; spacemission `settings.py` `contingency_fraction`, `apply_wacc_compounding`, `charge_insurance`._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -1821,7 +1821,7 @@ _Backings: `operational_costs.csv` FAA Part 450 licensing rows, the MPL behind t
 
 ## Domain 19 — Asteroid excavation throughput & beneficiation
 
-_Backings: `calc.py` mining and beneficiation fields (mining rate, rig mass, duration, recovery, concentration cap); `operational_costs.csv` drilling and beneficiation energy and plant throughput; spacevalue `catalog.py` `IN_SPACE_PROCESSING_KWH_PER_KG`. Also relevant: `metzger_zacny_2020` (d05), `hein2020` (d22)._
+_Backings: spacemission `settings.py` mining and beneficiation fields (mining rate, rig mass, duration, recovery, concentration cap); `operational_costs.csv` drilling and beneficiation energy and plant throughput; spacevalue `catalog.py` `IN_SPACE_PROCESSING_KWH_PER_KG`. Also relevant: `metzger_zacny_2020` (d05), `hein2020` (d22)._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -1944,7 +1944,7 @@ _Backings: `operational_costs.csv` mission operations, DSN time, downlink and de
 
 ## Domain 21 — Spacecraft mass & recurring-cost estimating relationships
 
-_Backings: `operational_costs.csv` recurring $/kg rows by hardware class; `calc.py` `return_vehicle_dry_kg`, `return_structure_frac_of_payload`, `heat_shield_frac_of_payload`, `nre_recurring_overlap_fraction`. Also relevant: `nasa_oig_2020_ig-20-012_sls_program_costs_contracts` (d04)._
+_Backings: `operational_costs.csv` recurring $/kg rows by hardware class; spacemission `settings.py` `return_vehicle_dry_kg`, `return_structure_frac_of_payload`, `heat_shield_frac_of_payload`, `nre_recurring_overlap_fraction`. Also relevant: `nasa_oig_2020_ig-20-012_sls_program_costs_contracts` (d04)._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -2046,7 +2046,7 @@ _Backings: the `reference_year` of every spacecost table, the escalation factors
 
 ## Domain 24 — Aerocapture & aerobraking
 
-_Backings: `calc.py` aero-assisted return model (`use_aerocapture_return`, `aerocapture_dv_savings_m_s`, `DV_AEROBRAKE_TRIM_KM_S`, `DV_GEO_AEROCAPTURE_ARRIVAL_KM_S`) and the aerocapture and aerobraked rows of `delta_v_segments.csv`. Also relevant: `dra5_2009_human_exploration_of_mars` (d03), `stackpoole_2013_pica_pica_x_postflight_eval` (d21), `edquist_2022_mars2020_aerothermal_entry_masses` (d09)._
+_Backings: spacemission's aero-assisted return model (`settings.py` `use_aerocapture_return`, `aerocapture_dv_savings_m_s`; `trajectory.py` `DV_AEROBRAKE_TRIM_KM_S`, `DV_GEO_AEROCAPTURE_ARRIVAL_KM_S`) and the aerocapture and aerobraked rows of `delta_v_segments.csv`. Also relevant: `dra5_2009_human_exploration_of_mars` (d03), `stackpoole_2013_pica_pica_x_postflight_eval` (d21), `edquist_2022_mars2020_aerothermal_entry_masses` (d09)._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
@@ -2076,7 +2076,7 @@ _Backings: `calc.py` aero-assisted return model (`use_aerocapture_return`, `aero
 
 ## Domain 25 — Net smelter return: refining charges & payable terms
 
-_Backings: spacevalue `cargo.py` `_mineral_implied_value` (100% of contained metal at refined prices) and the refined-metal basis of element prices. Also relevant: `nat_dms2023` (d02), `jm_pgm_market_report_2026` (d06), `lbma_precious_metals_fixings` (d06)._
+_Backings: spacemission `cargo.py` `_mineral_implied_value` (100% of contained metal at refined prices) and the refined-metal basis of element prices. Also relevant: `nat_dms2023` (d02), `jm_pgm_market_report_2026` (d06), `lbma_precious_metals_fixings` (d06)._
 
 | id | tier | source (short) | access | backs / could replace |
 |---|---|---|---|---|
